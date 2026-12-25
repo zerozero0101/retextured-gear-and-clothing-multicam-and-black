@@ -19,7 +19,8 @@
       "ShopCustomizationUrl": "",
       "ShortName": "DefaultBearLowerSuite",
       "Side": [
-        "Bear"
+        "Bear",
+        "Usec"
       ],
       "Game": [
         "arena",
@@ -49,7 +50,8 @@
         "ShopCustomizationUrl": "",
         "ShortName": "DeafaultBearBody",
         "Side": [
-          "Bear"
+          "Bear",
+          "Usec"
         ],
         "BodyPart": "Body",
         "IntegratedArmorVest": false,
@@ -92,7 +94,8 @@
         "ShopCustomizationUrl": "",
         "ShortName": "DefaultBearHands",
         "Side": [
-          "Bear"
+          "Bear",
+          "Usec"
         ],
         "BodyPart": "Hands",
         "IntegratedArmorVest": false,

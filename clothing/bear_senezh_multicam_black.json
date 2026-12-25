@@ -19,7 +19,8 @@
       "ShopCustomizationUrl": "/catalog-item/69c403d5f86185a8c589ccb6?pageId=6a1c99825c6a7bf33a5499a4",
       "ShortName": "DefaultBearLowerSuite",
       "Side": [
-        "Bear"
+        "Bear",
+        "Usec"
       ],
       "Game": [
         "arena",
@@ -49,7 +50,8 @@
         "ShopCustomizationUrl": "",
         "ShortName": "DefaultBeerFeet",
         "Side": [
-          "Bear"
+          "Bear",
+          "Usec"
         ],
         "BodyPart": "Feet",
         "IntegratedArmorVest": false,

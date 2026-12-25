@@ -19,7 +19,8 @@
       "ShopCustomizationUrl": "",
       "ShortName": "bear_red_team_lower_1",
       "Side": [
-        "Bear"
+        "Bear",
+        "Usec"
       ],
       "Game": [
         "regular",
@@ -48,7 +49,8 @@
         "ShopCustomizationUrl": "",
         "ShortName": "Pants_RT_1",
         "Side": [
-          "Bear"
+          "Bear",
+          "Usec"
         ],
         "BodyPart": "Feet",
         "IntegratedArmorVest": false,

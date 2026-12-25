@@ -97,7 +97,7 @@ Ragman sells all of it:
 | BEAR Instructor II | 3 | 30 | 2,500,000 roubles | |
 | BEAR Rifleman-N | 3 | 30 | 2,000,000 roubles | |
 
-The BEAR clothing is for BEAR. The USEC clothing and the Predator can be worn by both sides.
+BEAR and USEC can both wear all of it.
 
 ## For developers
 

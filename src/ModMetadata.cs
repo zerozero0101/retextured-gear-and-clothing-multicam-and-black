@@ -4,11 +4,11 @@ namespace RetextureGearAndClothing;
 
 public record ModMetadata : IModMetadata
 {
-    public string ModGuid { get; init; } = "com.zerozero0101.retexture-gear-and-clothing";
+    public string ModGuid { get; init; } = "com.zerozero0101.retexturedgearclothing";
     public string Name { get; init; } = "Retextured Gear and Clothing - Multicam and Black";
     public string Author { get; init; } = "zerozero0101";
     public List<string>? Contributors { get; init; }
-    public SemanticVersioning.Version Version { get; init; } = new("1.0.0");
+    public SemanticVersioning.Version Version { get; init; } = new("1.0.1");
     public SemanticVersioning.Range SptVersion { get; init; } = new("~5.0.0");
     public List<string>? Incompatibilities { get; init; }
     public Dictionary<string, SemanticVersioning.Range>? ModDependencies { get; init; }

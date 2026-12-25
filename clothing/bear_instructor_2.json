@@ -19,7 +19,8 @@
       "ShopCustomizationUrl": "/catalog-item/69c4062bc34405c4ec3b3e4d?pageId=6a1c7482fd42cc88d7e32e0c",
       "ShortName": "DefaultBearLowerSuite",
       "Side": [
-        "Bear"
+        "Bear",
+        "Usec"
       ],
       "Game": [
         "regular",
@@ -49,7 +50,8 @@
         "ShopCustomizationUrl": "",
         "ShortName": "DeafaultBearBody",
         "Side": [
-          "Bear"
+          "Bear",
+          "Usec"
         ],
         "BodyPart": "Body",
         "IntegratedArmorVest": false,
@@ -92,7 +94,8 @@
         "ShopCustomizationUrl": "",
         "ShortName": "DefaultBearHands",
         "Side": [
-          "Bear"
+          "Bear",
+          "Usec"
         ],
         "BodyPart": "Hands",
         "IntegratedArmorVest": false,

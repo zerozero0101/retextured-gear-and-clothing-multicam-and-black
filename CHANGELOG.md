@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1
+
+- USEC can now wear the BEAR clothing too.
+
 ## 1.0.0
 
 First release for SPT 5.0:

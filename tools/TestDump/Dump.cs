@@ -12,7 +12,7 @@ namespace TestDump;
 
 public record ModMetadata : IModMetadata
 {
-    public string ModGuid { get; init; } = "com.zerozero0101.retexture-gear-and-clothing.testdump";
+    public string ModGuid { get; init; } = "com.zerozero0101.retexturedgearclothing.testdump";
     public string Name { get; init; } = "TestDump";
     public string Author { get; init; } = "zerozero0101";
     public List<string>? Contributors { get; init; }
