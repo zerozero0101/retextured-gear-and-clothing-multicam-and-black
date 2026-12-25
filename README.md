@@ -2,9 +2,11 @@
 
 A server mod for SPT 5.0 that adds 29 pieces of gear and 9 pieces of clothing in MultiCam Black and plain black.
 
-Every piece is a new item next to the original, with the original's stats, slots and size. Nothing in the game is replaced: the original items look and work as before.
+**This mod is purely cosmetic and fictional. LARP to your heart's content and don't take it too seriously.**
 
-The pictures are renders of the mod's models and textures, not screenshots from a raid. The light in the game is different.
+Every piece is a new item with the original's stats, slots and size. The originals are untouched.
+
+Below are some previews of the gear. The pictures are renders of the mod's models and textures, not screenshots from a raid. **The light in the game is different, try it in-game.**
 
 ![Body armor](docs/images/body-armor.jpg)
 
@@ -41,7 +43,6 @@ It needs SPT 5.0.x and no other mods. To update, delete the old `RetextureGearAn
 ## What to expect
 
 - **For the player only.** No loot pool changes, no bot loadout changes.
-- This mod is purely cosmetic and fictional, LARP to your heart's content, don't take it seriously.
 - **Helmet parts can be mixed.** A new helmet part fits wherever its original fits, and the new helmets take the original parts.
 - **Quests** that ask for an original item don't accept the copy.
 
@@ -88,16 +89,16 @@ Ragman sells all of it:
 | Clothing | Loyalty level | Player level | Price | Also needs |
 |---|---|---|---|---|
 | USEC Legionnaire MultiCam Black | 3 | 30 | 2,500,000 roubles | |
-| BEAR TIGR MultiCam Black | 3 | 30 | 2,800,000 roubles | |
-| Predator Upper MultiCam Black | 4 | 42 | 50,000 dollars | standing 0.6, achievement Snowball (all as the original) |
-| BEAR Senezh MultiCam Black | 3 | 30 | 2,000,000 roubles | |
 | USEC Standard MultiCam Black | 3 | 30 | 2,000,000 roubles | |
 | USEC Darkstone | 3 | 30 | 2,500,000 roubles | |
 | USEC K5 | 3 | 30 | 2,000,000 roubles | |
+| BEAR TIGR MultiCam Black | 3 | 30 | 2,800,000 roubles | |
+| BEAR Senezh MultiCam Black | 3 | 30 | 2,000,000 roubles | |
 | BEAR Instructor II | 3 | 30 | 2,500,000 roubles | |
 | BEAR Rifleman-N | 3 | 30 | 2,000,000 roubles | |
+| Predator Upper MultiCam Black | 4 | 42 | 50,000 dollars | standing 0.6, achievement Snowball (all as the original) |
 
-BEAR and USEC can both wear all of it.
+Clothing is available for either BEAR or USEC.
 
 ## For developers
 
