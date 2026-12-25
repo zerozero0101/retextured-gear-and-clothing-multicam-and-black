@@ -72,5 +72,33 @@
         }
       }
     }
-  ]
+  ],
+  "traderOffer": {
+    "tid": "5ac3b934156ae10c4430e83c",
+    "isActive": true,
+    "isHiddenInPVE": false,
+    "externalObtain": false,
+    "internalObtain": true,
+    "requirements": {
+      "loyaltyLevel": 3,
+      "profileLevel": 30,
+      "standing": 0,
+      "skillRequirements": [],
+      "questRequirements": [],
+      "achievementRequirements": [],
+      "itemRequirements": [
+        {
+          "id": null,
+          "count": 2000000,
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "onlyFunctional": true,
+          "type": "ItemRequirement"
+        }
+      ],
+      "requiredTid": "5ac3b934156ae10c4430e83c",
+      "prestigeLevel": 0
+    },
+    "_id": "6b2b9a00833fe406406ef041",
+    "suiteId": "6b2b9a00f812660310e4877c"
+  }
 }

@@ -41,7 +41,6 @@ PIECES = {
     "iotv_gen4_textures_multicam_black": (IOTV_TEXTURES, NOTHING, ()),
     "iotv_gen4_full_multicam_black": (EQUIPMENT + "armor_iotv/item_equipment_armor_iotv.bundle", CLOTH, ()),
     "iotv_gen4_mobility_multicam_black": (EQUIPMENT + "armor_iotv_2/item_equipment_armor_iotv_2.bundle", CLOTH, ()),
-    "mtek_flux_multicam_black": (EQUIPMENT + "helmet_flux/item_equipment_helmet_flux_multicam.bundle", HELMET, ()),
     "caiman_multicam_black": (EQUIPMENT + "helmet_galvion_caiman/item_equipment_helmet_galvion_caiman_multicam_bp2.bundle", HELMET, ()),
     "caiman_applique_multicam_black": (EQUIPMENT + "helmet_galvion_applique/item_equipment_helmet_galvion_applique_multicam_bp2.bundle", HELMET, ()),
     "caiman_mandible_multicam_black": (EQUIPMENT + "helmet_galvion_mandible/item_equipment_helmet_galvion_mandible_multicam_bp2.bundle", HELMET, ()),
@@ -60,6 +59,10 @@ PIECES = {
     "shemagh_1_black": (EQUIPMENT + "facecover_shemagh/item_equipment_facecover_shemagh.bundle", HELMET, ()),
     "shemagh_2_multicam_black": (EQUIPMENT + "facecover_shemagh_02/item_equipment_facecover_shemagh_02.bundle", HELMET, ()),
     "shemagh_2_black": (EQUIPMENT + "facecover_shemagh_02/item_equipment_facecover_shemagh_02.bundle", HELMET, ()),
+    "da_bastion_multicam_black": (EQUIPMENT + "helmet_diamond_age_bastion/item_equipment_helmet_diamond_age_bastion.bundle", HELMET, ()),
+    # Most of these two looks like the original, so they keep its surface
+    "comtac_6_multicam_black": (EQUIPMENT + "headset_comtac_6/item_equipment_headset_comtac_6.bundle", NOTHING, ()),
+    "condor_black": (EQUIPMENT + "glasses_npp/item_equipment_glasses_npp.bundle", NOTHING, ()),
     "usec_legionnaire_multicam_black": (PREFABS + "top_usec_clawgear_olive_drab.bundle", CLOTHING, ()),
     "usec_legionnaire_multicam_black_arms": (HANDS + "hands_usec_clawgear/hands_usec_clawgear_olive_drab.skin.bundle", NOTHING, ()),
     "bear_tigr_multicam_black": (PREFABS + "tshirt_bear_tiger.bundle", CLOTHING, ()),

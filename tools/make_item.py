@@ -1,11 +1,11 @@
 """Write the JSON file of a piece of gear or clothing, as a copy of an SPT item with its own ids, name and model.
 
     python tools/make_item.py gear --spt E:\\SPT --source <item id> --key <key> --name "..." --bundle <bundle key> [--replace OLD=NEW]
-        [--flea-price <roubles>] [--trader-offer <trader id>:<loyalty level>:<price>:<RUB|USD|EUR>:<stock>:<buy limit>] [--copy-offers <loyalty level>]
+        [--flea-price <roubles>] [--trader-offer <trader id>:<loyalty level>:<price>:<RUB|USD|EUR>:<stock>:<buy limit>] [--copy-offers <loyalty level>|original]
     python tools/make_item.py clothing --spt E:\\SPT --source <suite id> --key <key> --name "..." --bundle <bundle key> [--arms <bundle key>] [--both-sides]
         [--copy-suit-offer | --suit-offer <trader id>:<player level>:<loyalty level>:<roubles>]
 
---replace changes the description, --add adds a sentence to it. --copy-offers copies all offers traders have for the original, at that loyalty level.
+--replace changes the description, --add adds a sentence to it. --copy-offers copies all offers traders have for the original, at that loyalty level or at their own.
 --skip-offer leaves out those that ask for this item. --flea-price also allows an item on the flea that SPT keeps off it. Ids are made from --key: never change a key, profiles store the ids. Reads SPT's own
 files only, so changes made by other mods are not in the copy.
 """
@@ -32,7 +32,7 @@ def clothing_id(text):
 
 
 def copied_offers(args, preset):
-    """Every trader's offers for the original, except that the loyalty level is the given one."""
+    """Every trader's offers for the original, at the given loyalty level or at their own."""
     offers = []
     traders = os.path.join(args.spt, "SPT_Runtime", "SPT_Data", "database", "traders")
     for trader in sorted(os.listdir(traders)):
@@ -47,7 +47,8 @@ def copied_offers(args, preset):
             (cost,) = assort["barter_scheme"][item["_id"]]
             if any(part["_tpl"] in args.skip_offer for part in cost):
                 continue
-            offer = {"trader": trader, "loyaltyLevel": args.copy_offers, "cost": cost, "stock": item["upd"]["StackObjectsCount"], "buyLimit": item["upd"].get("BuyRestrictionMax")}
+            level = assort["loyal_level_items"][item["_id"]] if args.copy_offers == "original" else int(args.copy_offers)
+            offer = {"trader": trader, "loyaltyLevel": level, "cost": cost, "stock": item["upd"]["StackObjectsCount"], "buyLimit": item["upd"].get("BuyRestrictionMax")}
             sold = {part["slotId"].lower(): part["_tpl"] for part in assort["items"] if part.get("parentId") == item["_id"]}
             complete = {part["slotId"]: part["_tpl"] for part in (preset or {"_items": []})["_items"][1:]}
             if any(complete.get(slot) != tpl for slot, tpl in sold.items() if slot in complete) or not set(sold) <= {slot.lower() for slot in complete}:
@@ -193,7 +194,7 @@ def main(argv=None):
     ap.add_argument("--replace", action="append", default=[])
     ap.add_argument("--add")
     ap.add_argument("--flea-price", type=int)
-    ap.add_argument("--copy-offers", type=int)
+    ap.add_argument("--copy-offers")
     ap.add_argument("--skip-offer", action="append", default=[])
     ap.add_argument("--trader-offer", action="append", default=[])
     args = ap.parse_args(argv)
