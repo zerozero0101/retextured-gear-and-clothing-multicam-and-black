@@ -28,6 +28,7 @@ IOTV_TEXTURES = "assets/content/characters/character/vest/materials/item_equipme
 # How the surface shines. The share of the texture a material shows (_DefVals x) stays, the textures were made for it.
 # gloss: wanted median of gloss texture x _Glossness
 CLOTH = {"_Specularness": 1.0, "_ReflectColor": 0.18, "_SpecVals": (1.1, 2.0), "fresnel": 0.7, "gloss": 31.5}  # First Spear Strandhogg
+TAKEDOWN = {"_Specularness": 1.25, "_Glossness": 1.0, "_ReflectColor": 0.34, "_SpecVals": (1.1, 2.0), "_DefVals": (0.85, 0.7)}  # Hazard 4 Takedown (Black), its complete material
 HELMET = {"_ReflectColor": 0.27}  # less than light paint
 CLOTHING = {"_ReflectColor": 0.3}
 NOTHING = {}
@@ -50,6 +51,12 @@ PIECES = {
     "blackjack_50_multicam_black": (EQUIPMENT + "backpack_blackjack/item_equipment_backpack_blackjack.bundle", CLOTH, ()),
     "trooper_35_multicam_black": (EQUIPMENT + "backpack_trooper_35/item_equipment_backpack_trooper_35.bundle", CLOTH, ()),
     "6sh118_multicam_black": (EQUIPMENT + "backpack_6sh118/item_equipment_backpack_6sh118.bundle", CLOTH, ()),
+    # Plain black: textures, gloss textures and materials like the Takedown (Black)
+    "blackjack_50_black": (EQUIPMENT + "backpack_blackjack/item_equipment_backpack_blackjack.bundle", TAKEDOWN, ()),
+    "trooper_35_black": (EQUIPMENT + "backpack_trooper_35/item_equipment_backpack_trooper_35.bundle", TAKEDOWN, ()),
+    "6sh118_black": (EQUIPMENT + "backpack_6sh118/item_equipment_backpack_6sh118.bundle", TAKEDOWN, ()),
+    "6b45_black": (EQUIPMENT + "armor_6b45/item_equipment_armor_6b45.bundle", TAKEDOWN, ()),
+    "cpc_mod1_black": (EQUIPMENT + "rig_arscpc/cr_arscpc.bundle", TAKEDOWN, ()),
     # Its shine is in the diffuse texture and very weak, so only the reflection is lowered: to the Strandhogg's and the Zhuk's
     "blackrock_multicam_black": (EQUIPMENT + "rig_blackrock/item_equipment_rig_blackrock.bundle", {"_ReflectColor": 0.18}, ()),
     "blackrock_black": (EQUIPMENT + "rig_blackrock/item_equipment_rig_blackrock.bundle", {"_ReflectColor": 0.44}, ()),
@@ -85,16 +92,22 @@ def own_key(key):
 
 
 def set_surface(tree, surface, gloss_median):
-    """Numbers only go down to the wanted ones, except for CLOTH, which is one complete material."""
+    """Numbers only go down to the wanted ones, except for CLOTH and TAKEDOWN, which are complete materials."""
     saved = tree["m_SavedProperties"]
     floats, colours = dict(saved["m_Floats"]), dict(saved["m_Colors"])
-    reflection = min(surface["_ReflectColor"], colours["_ReflectColor"]["r"])
+    exact = "_DefVals" in surface
+    reflection = surface["_ReflectColor"] if exact else min(surface["_ReflectColor"], colours["_ReflectColor"]["r"])
     colours["_ReflectColor"].update(r=reflection, g=reflection, b=reflection)
     if "gloss" in surface:
         floats["_Specularness"] = surface["_Specularness"]
         floats["_Glossness"] = min(surface["gloss"] / gloss_median, 2.0)
         colours["_SpecVals"].update(r=surface["_SpecVals"][0], g=surface["_SpecVals"][1])
         colours["_DefVals"]["g"] = surface["fresnel"]
+    if exact:
+        floats.update({name: surface[name] for name in ("_Specularness", "_Glossness")})
+        for name in ("_SpecVals", "_DefVals"):
+            colours[name].update(r=surface[name][0], g=surface[name][1])
+        colours["_SpecColor"].update(r=1.0, g=1.0, b=1.0)
     saved["m_Floats"], saved["m_Colors"] = list(floats.items()), list(colours.items())
 
 

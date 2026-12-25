@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.0
+
+- 5 new pieces in plain black: Ars Arma CPC MOD.1 plate carrier, 6B45 body armor, and the Mystery Ranch Blackjack 50, Tasmanian Tiger Trooper 35 and 6Sh118 backpacks.
+- Fewer offers at the traders: the 6B45 body armor (MultiCam Black) and both fleece beanies are now sold for roubles only, without the barter.
+- Better preview pictures.
+
 ## 1.0.1
 
 - USEC can now wear the BEAR clothing too.

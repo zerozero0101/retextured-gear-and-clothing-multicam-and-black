@@ -1,0 +1,143 @@
+{
+  "name": "Tasmanian Tiger Trooper 35 backpack (Black)",
+  "shortName": "Trooper 35",
+  "description": "The TT Trooper Light Pack 35 is a lightweight and functional 35 liter backpack from Tasmanian Tiger with a comfortable and ergonomic PaddenBack suspension system and anatomical shoulder straps. Black version.",
+  "handbookCategory": "5b5f6f6c86f774093f2ecf0b",
+  "handbookPrice": 82765,
+  "fleaPrice": 124148,
+  "copyOf": "639346cc1c8f182ad90c8972",
+  "item": {
+    "_id": "6b2df000c389a9eb39bd08c2",
+    "_name": "item_equipment_backpack_trooper_35_trooper_35_black",
+    "_parent": "5448e53e4bdc2d60728b4567",
+    "_type": "Item",
+    "_props": {
+      "Grids": [
+        {
+          "_name": "main",
+          "_id": "6b2df0008cf18c6e60d5e7b1",
+          "_parent": "6b2df000c389a9eb39bd08c2",
+          "_props": {
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a",
+                  "5c093db286f7740a1b2617e3",
+                  "5e2af55f86f7746d4159f07c",
+                  "5c0a840b86f7742ffa4f2482",
+                  "5b7c710788a4506dec015957",
+                  "5aafbcd986f7745e590fff23",
+                  "59fb016586f7746d0d4b423a",
+                  "59fb042886f7746c5005a7b2",
+                  "5b6d9ce188a4501afc1b2b25"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "cellsH": 5,
+            "cellsV": 7,
+            "minCount": 0,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "isSortingTable": false
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        }
+      ],
+      "Slots": [],
+      "AnimationVariantsNumber": 0,
+      "BackgroundColor": "violet",
+      "CanRequireOnRagfair": false,
+      "CanSellOnRagfair": false,
+      "ConflictingItems": [],
+      "Description": "item_equipment_backpack_trooper_35",
+      "DiscardLimit": -1,
+      "DiscardingBlock": false,
+      "ExamineExperience": 10,
+      "ExamineTime": 1,
+      "ExaminedByDefault": true,
+      "ExtraSizeDown": 0,
+      "ExtraSizeForceAdd": false,
+      "ExtraSizeLeft": 0,
+      "ExtraSizeRight": 0,
+      "ExtraSizeUp": 0,
+      "Height": 7,
+      "HideEntrails": true,
+      "InsuranceDisabled": false,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsLockedafterEquip": false,
+      "IsNotDeletableFromQuestStashAfterQuestComplete": false,
+      "IsSecretExitRequirement": false,
+      "IsSpecialSlotOnly": false,
+      "IsUnbuyable": false,
+      "IsUndiscardable": false,
+      "IsUngivable": false,
+      "IsUnremovable": false,
+      "IsUnsaleable": false,
+      "ItemSound": "gear_backpack",
+      "LeftHandItem": false,
+      "LootExperience": 20,
+      "MergesWithChildren": false,
+      "Name": "item_equipment_backpack_trooper_35",
+      "NotShownInSlot": false,
+      "Prefab": {
+        "path": "assets/content/items/retexture_gear_and_clothing/trooper_35_black/trooper_35_black.bundle",
+        "rcid": ""
+      },
+      "QuestItem": false,
+      "QuestStashMaxCount": 0,
+      "RagFairCommissionModifier": 1,
+      "RagfairLevelToTrade": 0,
+      "RarityPvE": "Rare",
+      "RepairCost": 0,
+      "RepairSpeed": 0,
+      "ShortName": "item_equipment_backpack_trooper_35",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "Unlootable": false,
+      "UnlootableFromSide": [],
+      "UnlootableFromSlot": "FirstPrimaryWeapon",
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "Weight": 1.004,
+      "Width": 5,
+      "CanPutIntoDuringTheRaid": true,
+      "CantRemoveFromSlotsDuringRaid": [],
+      "ForbidMissingVitalParts": false,
+      "ForbidNonEmptyContainers": false,
+      "BlocksArmorVest": false,
+      "SearchSound": "looting_body_extended",
+      "GridLayoutName": "",
+      "LeanWeaponAgainstBody": false,
+      "mousePenalty": -1,
+      "speedPenaltyPercent": -4,
+      "weaponErgonomicPenalty": -5
+    },
+    "_proto": "544a5cde4bdc2d39388b456b"
+  },
+  "preset": null,
+  "traderOffers": [
+    {
+      "trader": "5ac3b934156ae10c4430e83c",
+      "loyaltyLevel": 4,
+      "cost": [
+        {
+          "type": "ItemRequirement",
+          "count": 2,
+          "_tpl": "5734773724597737fd047c14"
+        },
+        {
+          "type": "ItemRequirement",
+          "count": 1,
+          "_tpl": "575146b724597720a27126d5"
+        }
+      ],
+      "stock": 665000,
+      "buyLimit": 2
+    }
+  ]
+}

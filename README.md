@@ -1,6 +1,6 @@
 # Retextured Gear and Clothing - Multicam and Black
 
-A server mod for SPT 5.0 that adds 29 pieces of gear and 9 pieces of clothing in MultiCam Black and plain black.
+A server mod for SPT 5.0 that adds 34 pieces of gear and 9 pieces of clothing in MultiCam Black and plain black.
 
 **This mod is purely cosmetic and fictional. LARP to your heart's content and don't take it too seriously.**
 
@@ -54,10 +54,13 @@ LL is the loyalty level you need with the trader. No offer needs a quest. Most p
 |---|---|
 | 6B43 Zabralo-Sh body armor (MultiCam Black) | Prapor LL4: 2 x Topographic survey maps + 1 x Phase control relay, 3 per restock, without its plates; Ref LL4: 187.53 GP coins, 1 per restock |
 | 6B45 armored rig (Assault, MultiCam Black) | Flea Market; Prapor LL4: 114,999 roubles, 2 per restock, without its plates |
-| 6B45 body armor (MultiCam Black) | Flea Market; Prapor LL4: 10 dogtags of level 40+, 1 per restock; Prapor LL4: 104,323 roubles, 2 per restock, without front and back plate |
+| 6B45 body armor (Black) | Flea Market; Prapor LL4: 104,323 roubles, 2 per restock, without front and back plate |
+| 6B45 body armor (MultiCam Black) | Flea Market; Prapor LL4: 104,323 roubles, 2 per restock, without front and back plate |
+| 6Sh118 raid backpack (Black) | Prapor LL4: 1 x Cyclon rechargeable battery + 2 x Military gyrotachometer, 1 per restock |
 | 6Sh118 raid backpack (MultiCam Black) | Prapor LL4: 1 x Cyclon rechargeable battery + 2 x Military gyrotachometer, 1 per restock |
 | Altyn helmet cover (MultiCam Black) | Flea Market; Ragman LL4: 73,227 roubles, 3 per restock |
 | Altyn helmet face shield (MultiCam Black) | Flea Market; Ragman LL4: 4 x Piece of plexiglass, 3 per restock; Ragman LL4: 6 dogtags of level 20+, 3 per restock |
+| Ars Arma CPC MOD.1 plate carrier (Black) | Flea Market; Ragman LL4: 314,700 roubles, 1 per restock; Ref LL4: 69.79 GP coins, 2 per restock |
 | Atlant Armour Titan Aramid helmet (MultiCam Black) | Peacekeeper LL4: 1,055.99 dollars, 2 per restock |
 | BNTI Gzhel-K body armor (MultiCam Black) | Flea Market; Ragman LL4: 104,323 roubles, 2 per restock |
 | BlackRock chest rig (Black) | Flea Market; Ragman LL4: 56,573 roubles, 6 per restock |
@@ -70,6 +73,7 @@ LL is the loyalty level you need with the trader. No offer needs a quest. Most p
 | HighCom Striker ULACH IIIA helmet (MultiCam Black) | Ref LL4: 28.85 GP coins, 2 per restock |
 | IOTV Gen4 body armor (Full Protection Kit, MultiCam Black) | Flea Market; Ragman LL4: 1 x VPX Flash Storage Module, 2 per restock, without its plates |
 | IOTV Gen4 body armor (High Mobility Kit, MultiCam Black) | Flea Market; Ragman LL4: 316,500 roubles, 2 per restock |
+| Mystery Ranch Blackjack 50 backpack (Black) | Ragman LL4: 1 x VPX Flash Storage Module, 1 per restock |
 | Mystery Ranch Blackjack 50 backpack (MultiCam Black) | Ragman LL4: 1 x VPX Flash Storage Module, 1 per restock |
 | NPP KlASS Condor glasses (Black) | Flea Market; Prapor LL4: 21,216 roubles, 2 per restock |
 | Peltor ComTac VI headset (MultiCam Black) | Flea Market |
@@ -78,8 +82,9 @@ LL is the loyalty level you need with the trader. No offer needs a quest. Most p
 | Shemagh (Black), model of the Tan | Flea Market; Ragman LL4: 5,616 roubles, 7 per restock |
 | Shemagh (MultiCam Black), model of the Tan | Flea Market; Ragman LL4: 5,616 roubles, 7 per restock |
 | Stich Profi Stich Defense mod.2 plate carrier (Black) | Flea Market |
-| Tactical fleece beanie (Black) | Flea Market; Ragman LL4: 1 x Construction measuring tape, 4 per restock; Ragman LL4: 6,269 roubles, 10 per restock |
-| Tactical fleece beanie (MultiCam Black) | Flea Market; Ragman LL4: 1 x Construction measuring tape, 4 per restock; Ragman LL4: 6,269 roubles, 10 per restock |
+| Tactical fleece beanie (Black) | Flea Market; Ragman LL4: 6,269 roubles, 10 per restock |
+| Tactical fleece beanie (MultiCam Black) | Flea Market; Ragman LL4: 6,269 roubles, 10 per restock |
+| Tasmanian Tiger Trooper 35 backpack (Black) | Ragman LL4: 2 x Can of condensed milk + 1 x Pack of milk, 2 per restock |
 | Tasmanian Tiger Trooper 35 backpack (MultiCam Black) | Ragman LL4: 2 x Can of condensed milk + 1 x Pack of milk, 2 per restock |
 
 ## Where to get the clothing

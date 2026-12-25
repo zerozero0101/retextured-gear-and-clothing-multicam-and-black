@@ -451,21 +451,6 @@
       "loyaltyLevel": 4,
       "cost": [
         {
-          "type": "DogtagRequirement",
-          "count": 10,
-          "_tpl": "59f32c3b86f77472a31742f0",
-          "level": 40,
-          "side": "Usec"
-        }
-      ],
-      "stock": 670000,
-      "buyLimit": 1
-    },
-    {
-      "trader": "54cb50c76803fa8b248b4571",
-      "loyaltyLevel": 4,
-      "cost": [
-        {
           "type": "ItemRequirement",
           "count": 104323,
           "_tpl": "5449016a4bdc2d6f028b456f"

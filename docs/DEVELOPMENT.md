@@ -14,7 +14,8 @@ The stats come from the original at the time a file was made and don't follow la
 
 - MultiCam Black is one drawn print (`tools\multicam_black.py`) with the colours of the game's First Spear Strandhogg plate carrier (MultiCam Black), 10% darker. Webbing, straps, velcro and hard parts are black.
 - 6B45 armored rig (Assault): its orange front strap is dark olive drab.
-- Plain black has the cloth colour of the Azimut SS Zhuk chest harness (Black).
+- Plain black has the cloth colour of the Azimut SS Zhuk chest harness (Black), except for the next five.
+- 6B45 body armor, CPC MOD.1, Blackjack 50, Trooper 35 and 6Sh118 in plain black have the cloth colour, shine and material values of the Hazard 4 Takedown sling backpack (Black), 10% darker. The straps of the two vests have the strap colour of the Stich Defense mod.2 (Black), 10% darker. Buckles, rings and other hard parts are darker than the straps.
 - The shemaghs exist with the model of the Shemagh (Green), `shemagh_1`, and that of the Shemagh (Tan), `shemagh_2`.
 - Peltor ComTac VI: print on the coyote parts only. Condor glasses: only the green parts are black.
 
@@ -32,6 +33,8 @@ The stats come from the original at the time a file was made and don't follow la
 
 ## Prices that differ from the original
 
+- If the original has an offer in roubles and a barter, the copy has only the one in roubles. An offer from Ref doesn't count for this. The Altyn face shield keeps both of its barters.
+- CPC MOD.1: Ragman's offer (314,700 roubles) set by hand, next to the original's offer from Ref.
 - Gzhel-K: price of the 6B45 body armor (EMR).
 - Titan Aramid: offer of the Ops-Core FAST MT Super High Cut helmet (Urban Tan).
 - IOTV High Mobility Kit: 316,500 roubles. SPT 5 has a price of 4 billion roubles for the original.
@@ -78,10 +81,13 @@ There is no config file. Edit or delete the piece's JSON file in `gear` or `clot
 |---|---|---|
 | 6B43 Zabralo-Sh body armor (MultiCam Black) | `6b2df0005b52b27e2ddb4bba` | 6B43 Zabralo-Sh body armor (EMR) |
 | 6B45 armored rig (Assault, MultiCam Black) | `6b2df000269b79347756b4b1` | 6B45 armored rig (Assault, EMR) |
+| 6B45 body armor (Black) | `6b2df000d24094c6f22f1c28` | 6B45 body armor (EMR) |
 | 6B45 body armor (MultiCam Black) | `6b2df00008aecc5860e9f8cd` | 6B45 body armor (EMR) |
+| 6Sh118 raid backpack (Black) | `6b2df00019551bbc931b712a` | 6Sh118 raid backpack (EMR) |
 | 6Sh118 raid backpack (MultiCam Black) | `6b2df0007ef32c3c50b3cd30` | 6Sh118 raid backpack (EMR) |
 | Altyn helmet cover (MultiCam Black) | `6b2df000d30f199b6c289bec` | Altyn helmet cover (Black) |
 | Altyn helmet face shield (MultiCam Black) | `6b2df0000f339c21aefb6173` | Altyn helmet face shield |
+| Ars Arma CPC MOD.1 plate carrier (Black) | `6b2df000f8dd9a2316249df8` | Ars Arma CPC MOD.1 plate carrier (A-TACS FG) |
 | Atlant Armour Titan Aramid helmet (MultiCam Black) | `6b2df0002a3df03acff39c1c` | Atlant Armour Titan Aramid helmet (MultiCam) |
 | BNTI Gzhel-K body armor (MultiCam Black) | `6b2df000fcc0aab835d9ac21` | BNTI Gzhel-K body armor |
 | BlackRock chest rig (Black) | `6b2df000f570f5a14afeeb43` | BlackRock chest rig (Gray) |
@@ -94,6 +100,7 @@ There is no config file. Edit or delete the piece's JSON file in `gear` or `clot
 | HighCom Striker ULACH IIIA helmet (MultiCam Black) | `6b2df000eedf96527fbb7bf6` | HighCom Striker ULACH IIIA helmet (Green Stripes) |
 | IOTV Gen4 body armor (Full Protection Kit, MultiCam Black) | `6b2df00015725b325ffc9e31` | IOTV Gen4 body armor (Full Protection Kit, MultiCam) |
 | IOTV Gen4 body armor (High Mobility Kit, MultiCam Black) | `6b2df0003ccb3d816b04e60b` | IOTV Gen4 body armor (High Mobility Kit, MultiCam) |
+| Mystery Ranch Blackjack 50 backpack (Black) | `6b2df00058b2cc58b7a23bbb` | Mystery Ranch Blackjack 50 backpack (MultiCam) |
 | Mystery Ranch Blackjack 50 backpack (MultiCam Black) | `6b2df0001c33bbbabfc7a170` | Mystery Ranch Blackjack 50 backpack (MultiCam) |
 | NPP KlASS Condor glasses (Black) | `6b2df000742133a66519626a` | NPP KlASS Condor glasses |
 | Peltor ComTac VI headset (MultiCam Black) | `6b2df0003cc50f55982675c6` | Peltor ComTac VI headset (Coyote Brown) |
@@ -104,4 +111,5 @@ There is no config file. Edit or delete the piece's JSON file in `gear` or `clot
 | Stich Profi Stich Defense mod.2 plate carrier (Black) | `6b2df00026aaaf44456764b7` | Stich Profi Stich Defense mod.2 plate carrier (MultiCam) |
 | Tactical fleece beanie (Black) | `6b2df000cc5f4e818d7aae6a` | Tactical fleece beanie (Tan) |
 | Tactical fleece beanie (MultiCam Black) | `6b2df0002837c1155fbfaea1` | Tactical fleece beanie (Tan) |
+| Tasmanian Tiger Trooper 35 backpack (Black) | `6b2df000c389a9eb39bd08c2` | Tasmanian Tiger Trooper 35 backpack (Khaki) |
 | Tasmanian Tiger Trooper 35 backpack (MultiCam Black) | `6b2df0002e969bb300686d52` | Tasmanian Tiger Trooper 35 backpack (Khaki) |
