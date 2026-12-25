@@ -1,0 +1,281 @@
+{
+  "name": "MTEK FLUX Ballistic helmet (MultiCam Black)",
+  "shortName": "FLUX",
+  "description": "A version of the MTEK STRIKE helmet with extended modularity. MultiCam Black version.",
+  "handbookCategory": "5b47574386f77428ca22b330",
+  "handbookPrice": 1429,
+  "fleaPrice": 69852,
+  "copyOf": "675956062f6ddfe8ff0e2806",
+  "item": {
+    "_id": "6b2df000c7e88b301dca16fb",
+    "_name": "item_equipment_helmet_flux_multicam_mtek_flux_multicam_black",
+    "_parent": "6ae86466726040b858086332",
+    "_type": "Item",
+    "_props": {
+      "Grids": [],
+      "Slots": [
+        {
+          "_name": "mod_nvg",
+          "_id": "6b2df0002be494d5c82391ab",
+          "_parent": "6b2df000c7e88b301dca16fb",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5c0558060db834001b735271",
+                  "5a16b8a9fcdbcb00165aa6ca",
+                  "689b8883b49f27df1c0873f8",
+                  "689dbded6c7e684817080c29"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_isPlateSlot": false,
+          "_isPatronSlot": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_mount",
+          "_id": "6b2df00069adf09a78da65cd",
+          "_parent": "6b2df000c7e88b301dca16fb",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "669a6a4a525be1d2d004b8eb"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_isPlateSlot": false,
+          "_isPatronSlot": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "Helmet_top",
+          "_id": "6b2df000db45f091cd7312bc",
+          "_parent": "6b2df000c7e88b301dca16fb",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "676307c004856a0b3c0dfffd"
+                ],
+                "Plate": "676307c004856a0b3c0dfffd",
+                "armorColliders": [
+                  "ParietalHead"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false,
+                "locked": true
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": true,
+          "_isPlateSlot": true,
+          "_isPatronSlot": false,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Helmet_back",
+          "_id": "6b2df0002c54a668cb83b314",
+          "_parent": "6b2df000c7e88b301dca16fb",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "676307b4d9ec0af3d9001fa8"
+                ],
+                "Plate": "676307b4d9ec0af3d9001fa8",
+                "armorColliders": [
+                  "BackHead"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false,
+                "locked": true
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": true,
+          "_isPlateSlot": true,
+          "_isPatronSlot": false,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        }
+      ],
+      "AnimationVariantsNumber": 0,
+      "BackgroundColor": "default",
+      "CanRequireOnRagfair": false,
+      "CanSellOnRagfair": true,
+      "ConflictingItems": [
+        "657089638db3adca1009f4ca",
+        "67a4b71ad3228756b6088ee2",
+        "67a5c5b6dfdf568c9009af66",
+        "67a5c5df782ce4655104db14",
+        "67a5c5f37f52620c5b05b4d6",
+        "67a5c6068fcd9fb73f0752cf",
+        "67a5c61c7f52620c5b05b4d8",
+        "67a5c657782ce4655104db16",
+        "688b3bfa1ed594eccd0c45ee",
+        "6936ff8734029a096c06f95a",
+        "68d54d0525ac8590a8075ac3",
+        "68a9a15d73d52d47830759c9",
+        "68a9a04373d52d47830759c7",
+        "68a9a1223e1ee5a70504c126",
+        "68a9a0b01696fb8c1e0ee9cc",
+        "60a7ad3a0c5cb24b0134664a",
+        "60a7ad2a2198820d95707a2e",
+        "678f84bb9e85556ca60f0362",
+        "5bd071d786f7747e707b93a3",
+        "5bd0716d86f774171822ef4b",
+        "5bd06f5d86f77427101ad47c",
+        "62a09e08de7ac81993580532",
+        "6176a48d732a664031271438",
+        "6176a40f0b8c0312ac75a3d3",
+        "5b432b2f5acfc4771e1c6622",
+        "5b432b6c5acfc4001a599bf0",
+        "676029a6bdead929d40bc368",
+        "676029ca2749de558a0b7e67",
+        "676029e22749de558a0b7e69",
+        "676029f997f19b78f00a0197",
+        "67602a0f97f19b78f00a0199",
+        "67602a23c8e72a73250de737",
+        "67602a39c8e72a73250de739"
+      ],
+      "Description": "item_equipment_helmet_flux_multicam",
+      "DiscardLimit": -1,
+      "DiscardingBlock": false,
+      "ExamineExperience": 4,
+      "ExamineTime": 1,
+      "ExaminedByDefault": true,
+      "ExtraSizeDown": 0,
+      "ExtraSizeForceAdd": false,
+      "ExtraSizeLeft": 0,
+      "ExtraSizeRight": 0,
+      "ExtraSizeUp": 0,
+      "Height": 2,
+      "HideEntrails": false,
+      "InsuranceDisabled": false,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsLockedafterEquip": false,
+      "IsNotDeletableFromQuestStashAfterQuestComplete": false,
+      "IsSecretExitRequirement": false,
+      "IsSpecialSlotOnly": false,
+      "IsUnbuyable": false,
+      "IsUndiscardable": false,
+      "IsUngivable": false,
+      "IsUnremovable": false,
+      "IsUnsaleable": false,
+      "ItemSound": "gear_helmet",
+      "LeftHandItem": false,
+      "LootExperience": 20,
+      "MergesWithChildren": true,
+      "Name": "item_equipment_helmet_flux_multicam",
+      "NotShownInSlot": false,
+      "Prefab": {
+        "path": "assets/content/items/retexture_gear_and_clothing/mtek_flux_multicam_black/mtek_flux_multicam_black.bundle",
+        "rcid": ""
+      },
+      "QuestItem": false,
+      "QuestStashMaxCount": 0,
+      "RagFairCommissionModifier": 1,
+      "RagfairLevelToTrade": 0,
+      "RarityPvE": "Superrare",
+      "RepairCost": 106,
+      "RepairSpeed": 10,
+      "ShortName": "item_equipment_helmet_flux_multicam",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "Unlootable": false,
+      "UnlootableFromSide": [],
+      "UnlootableFromSlot": "FirstPrimaryWeapon",
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "Weight": 1,
+      "Width": 2,
+      "CanPutIntoDuringTheRaid": true,
+      "CantRemoveFromSlotsDuringRaid": [],
+      "ForbidMissingVitalParts": false,
+      "ForbidNonEmptyContainers": false,
+      "BlocksEarpiece": false,
+      "BlocksEyewear": false,
+      "BlocksFaceCover": false,
+      "BlocksHeadwear": false,
+      "ArmorMaterial": "Combined",
+      "ArmorType": "Light",
+      "BlindnessProtection": 0,
+      "BluntThroughput": 0.1548,
+      "DeafStrength": "None",
+      "Durability": 0,
+      "FaceShieldComponent": false,
+      "FaceShieldMask": "NoMask",
+      "HasHinge": false,
+      "Indestructibility": 0.9,
+      "MaterialType": "Helmet",
+      "MaxDurability": 0,
+      "MetascoreGroup": "Defence",
+      "RicochetParams": {
+        "x": 0.9,
+        "y": 0.5,
+        "z": 40
+      },
+      "armorClass": "0",
+      "armorColliders": [],
+      "armorPlateColliders": [],
+      "mousePenalty": 0,
+      "speedPenaltyPercent": 0,
+      "weaponErgonomicPenalty": 0
+    },
+    "_proto": "5645bc214bdc2d363b8b4571"
+  },
+  "preset": {
+    "_id": "6b2df0001e40b7e87b8c0fe6",
+    "_type": "Preset",
+    "_changeWeaponName": false,
+    "_name": "MTEK FLUX Ballistic helmet (MultiCam Black)",
+    "_parent": "6b2df000c9ea1c6996854561",
+    "_items": [
+      {
+        "_id": "6b2df000c9ea1c6996854561",
+        "_tpl": "6b2df000c7e88b301dca16fb"
+      },
+      {
+        "_id": "6b2df0000e73ebac8cb434cd",
+        "_tpl": "676307c004856a0b3c0dfffd",
+        "parentId": "6b2df000c9ea1c6996854561",
+        "slotId": "Helmet_top"
+      },
+      {
+        "_id": "6b2df000ce4a1ee985a41fd3",
+        "_tpl": "676307b4d9ec0af3d9001fa8",
+        "parentId": "6b2df000c9ea1c6996854561",
+        "slotId": "Helmet_back"
+      }
+    ],
+    "_encyclopedia": "6b2df000c7e88b301dca16fb"
+  },
+  "traderOffers": [
+    {
+      "trader": "5ac3b934156ae10c4430e83c",
+      "loyaltyLevel": 4,
+      "cost": [
+        {
+          "type": "ItemRequirement",
+          "count": 149401,
+          "_tpl": "5449016a4bdc2d6f028b456f"
+        }
+      ],
+      "stock": 665000,
+      "buyLimit": 3
+    }
+  ]
+}

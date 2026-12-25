@@ -1,0 +1,788 @@
+{
+  "name": "CQC Osprey MK4A plate carrier (Protection, MultiCam Black)",
+  "shortName": "Osprey MK4A (P)",
+  "description": "The Osprey plate carrier is actively used by the British army and specialists. The Protection preset is provided with the optimal number of pouches for ammunition, grenades and special equipment. MultiCam Black version.",
+  "handbookCategory": "6ae9d5780fc1f93a280be353",
+  "handbookPrice": 2461,
+  "fleaPrice": 120194,
+  "copyOf": "60a3c68c37ea821725773ef5",
+  "item": {
+    "_id": "6b2df0007ae8bbd886e8ceb9",
+    "_name": "item_equipment_platecarrier_osprey_defence_osprey_mk4a_p_multicam_black",
+    "_parent": "6ae864769f8be12373086334",
+    "_type": "Item",
+    "_props": {
+      "Grids": [
+        {
+          "_name": "1",
+          "_id": "6b2df0004470237c2bd99a77",
+          "_parent": "6b2df0007ae8bbd886e8ceb9",
+          "_props": {
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "cellsH": 1,
+            "cellsV": 3,
+            "minCount": 0,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "isSortingTable": false
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_name": "2",
+          "_id": "6b2df00086d8fa6be218054f",
+          "_parent": "6b2df0007ae8bbd886e8ceb9",
+          "_props": {
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "cellsH": 1,
+            "cellsV": 2,
+            "minCount": 0,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "isSortingTable": false
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_name": "3",
+          "_id": "6b2df00007daec84e661eb5a",
+          "_parent": "6b2df0007ae8bbd886e8ceb9",
+          "_props": {
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "cellsH": 1,
+            "cellsV": 2,
+            "minCount": 0,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "isSortingTable": false
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_name": "4",
+          "_id": "6b2df0004f6fd03287824b70",
+          "_parent": "6b2df0007ae8bbd886e8ceb9",
+          "_props": {
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "cellsH": 1,
+            "cellsV": 2,
+            "minCount": 0,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "isSortingTable": false
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_name": "5",
+          "_id": "6b2df000fef8644d62b7332e",
+          "_parent": "6b2df0007ae8bbd886e8ceb9",
+          "_props": {
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "cellsH": 1,
+            "cellsV": 3,
+            "minCount": 0,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "isSortingTable": false
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_name": "6",
+          "_id": "6b2df00027c32c30dbb4b506",
+          "_parent": "6b2df0007ae8bbd886e8ceb9",
+          "_props": {
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "cellsH": 1,
+            "cellsV": 2,
+            "minCount": 0,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "isSortingTable": false
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_name": "7",
+          "_id": "6b2df0000d22962778041660",
+          "_parent": "6b2df0007ae8bbd886e8ceb9",
+          "_props": {
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "cellsH": 1,
+            "cellsV": 2,
+            "minCount": 0,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "isSortingTable": false
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_name": "8",
+          "_id": "6b2df00032ec6e2362dfee71",
+          "_parent": "6b2df0007ae8bbd886e8ceb9",
+          "_props": {
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "cellsH": 1,
+            "cellsV": 2,
+            "minCount": 0,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "isSortingTable": false
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_name": "9",
+          "_id": "6b2df0003f56d6f8176a62c9",
+          "_parent": "6b2df0007ae8bbd886e8ceb9",
+          "_props": {
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "cellsH": 1,
+            "cellsV": 1,
+            "minCount": 0,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "isSortingTable": false
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_name": "10",
+          "_id": "6b2df000a9b4e88245451e61",
+          "_parent": "6b2df0007ae8bbd886e8ceb9",
+          "_props": {
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "cellsH": 2,
+            "cellsV": 2,
+            "minCount": 0,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "isSortingTable": false
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_name": "11",
+          "_id": "6b2df000a680cb0b7092cf0f",
+          "_parent": "6b2df0007ae8bbd886e8ceb9",
+          "_props": {
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "cellsH": 1,
+            "cellsV": 1,
+            "minCount": 0,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "isSortingTable": false
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        }
+      ],
+      "Slots": [
+        {
+          "_name": "Front_plate",
+          "_id": "6b2df0007d14b3bf6c672654",
+          "_parent": "6b2df0007ae8bbd886e8ceb9",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "656f9d5900d62bcd2e02407c",
+                  "656fa8d700d62bcd2e024084",
+                  "656fa99800d62bcd2e024088",
+                  "656fae5f7c2d57afe200c0d7",
+                  "656faf0ca0dce000a2020f77",
+                  "656fa0fb498d1b7e3e071d9c",
+                  "656fafe3498d1b7e3e071da4",
+                  "656fa76500d62bcd2e024080",
+                  "656fad8c498d1b7e3e071da0",
+                  "656fa25e94b480b8a500c0e0",
+                  "656fa61e94b480b8a500c0e8",
+                  "656fb21fa0dce000a2020f7c",
+                  "656fac30c6baea13cd07e10c",
+                  "656fb0bd7c2d57afe200c0dc",
+                  "656f9fa0498d1b7e3e071d98",
+                  "656fa53d94b480b8a500c0e4",
+                  "65573fa5655447403702a816",
+                  "64afc71497cf3a403c01ff38",
+                  "655746010177119f4a097ff7",
+                  "64afdcb83efdfea28601d041",
+                  "6943c85be2f21398e70378cc"
+                ],
+                "Plate": "656fa53d94b480b8a500c0e4",
+                "armorColliders": [],
+                "armorPlateColliders": [
+                  "Plate_Granit_SAPI_chest"
+                ],
+                "bluntDamageReduceFromSoftArmor": true,
+                "locked": false
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": true,
+          "_isPlateSlot": true,
+          "_isPatronSlot": false,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Back_plate",
+          "_id": "6b2df00010d6ff9dce7ceef3",
+          "_parent": "6b2df0007ae8bbd886e8ceb9",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "656f9d5900d62bcd2e02407c",
+                  "656fa8d700d62bcd2e024084",
+                  "656fa99800d62bcd2e024088",
+                  "656fae5f7c2d57afe200c0d7",
+                  "656faf0ca0dce000a2020f77",
+                  "656fa0fb498d1b7e3e071d9c",
+                  "656fafe3498d1b7e3e071da4",
+                  "656fa76500d62bcd2e024080",
+                  "656fa25e94b480b8a500c0e0",
+                  "656fa61e94b480b8a500c0e8",
+                  "656fad8c498d1b7e3e071da0",
+                  "656fb21fa0dce000a2020f7c",
+                  "656fac30c6baea13cd07e10c",
+                  "656fb0bd7c2d57afe200c0dc",
+                  "656f9fa0498d1b7e3e071d98",
+                  "656fa53d94b480b8a500c0e4",
+                  "65573fa5655447403702a816",
+                  "64afc71497cf3a403c01ff38",
+                  "655746010177119f4a097ff7",
+                  "64afdcb83efdfea28601d041",
+                  "6943c85be2f21398e70378cc"
+                ],
+                "Plate": "656fa53d94b480b8a500c0e4",
+                "armorColliders": [],
+                "armorPlateColliders": [
+                  "Plate_Granit_SAPI_back"
+                ],
+                "bluntDamageReduceFromSoftArmor": true,
+                "locked": false
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": true,
+          "_isPlateSlot": true,
+          "_isPatronSlot": false,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Left_side_plate",
+          "_id": "6b2df0008c72ceab95273ebc",
+          "_parent": "6b2df0007ae8bbd886e8ceb9",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6557458f83942d705f0c4962",
+                  "64afdb577bb3bfe8fe03fd1d",
+                  "64afd81707e2cf40e903a316"
+                ],
+                "Plate": "6557458f83942d705f0c4962",
+                "armorColliders": [],
+                "armorPlateColliders": [
+                  "Plate_Granit_SSAPI_side_left_high"
+                ],
+                "bluntDamageReduceFromSoftArmor": true,
+                "locked": false
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": true,
+          "_isPlateSlot": true,
+          "_isPatronSlot": false,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Right_side_plate",
+          "_id": "6b2df00094832163c12f2a71",
+          "_parent": "6b2df0007ae8bbd886e8ceb9",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6557458f83942d705f0c4962",
+                  "64afdb577bb3bfe8fe03fd1d",
+                  "64afd81707e2cf40e903a316"
+                ],
+                "Plate": "6557458f83942d705f0c4962",
+                "armorColliders": [],
+                "armorPlateColliders": [
+                  "Plate_Granit_SSAPI_side_right_high"
+                ],
+                "bluntDamageReduceFromSoftArmor": true,
+                "locked": false
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": true,
+          "_isPlateSlot": true,
+          "_isPatronSlot": false,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Soft_armor_front",
+          "_id": "6b2df0009d606fb656ef89fc",
+          "_parent": "6b2df0007ae8bbd886e8ceb9",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "65733312ca0ca984940a2d53"
+                ],
+                "Plate": "65733312ca0ca984940a2d53",
+                "armorColliders": [
+                  "RibcageUp",
+                  "RibcageLow"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false,
+                "locked": true
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": true,
+          "_isPlateSlot": true,
+          "_isPatronSlot": false,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Soft_armor_back",
+          "_id": "6b2df00093a6d1139cf1496b",
+          "_parent": "6b2df0007ae8bbd886e8ceb9",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "657333232cc8dfad2c0a3d97"
+                ],
+                "Plate": "657333232cc8dfad2c0a3d97",
+                "armorColliders": [
+                  "SpineTop",
+                  "SpineDown"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false,
+                "locked": true
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": true,
+          "_isPlateSlot": true,
+          "_isPatronSlot": false,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Soft_armor_left",
+          "_id": "6b2df000bf7b2e830c9561a3",
+          "_parent": "6b2df0007ae8bbd886e8ceb9",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "657333302cc8dfad2c0a3d9b"
+                ],
+                "Plate": "657333302cc8dfad2c0a3d9b",
+                "armorColliders": [
+                  "LeftSideChestDown"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false,
+                "locked": true
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": true,
+          "_isPlateSlot": true,
+          "_isPatronSlot": false,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "soft_armor_right",
+          "_id": "6b2df00073328188a14f7817",
+          "_parent": "6b2df0007ae8bbd886e8ceb9",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6573333eca0ca984940a2d57"
+                ],
+                "Plate": "6573333eca0ca984940a2d57",
+                "armorColliders": [
+                  "RightSideChestDown"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false,
+                "locked": true
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": true,
+          "_isPlateSlot": true,
+          "_isPatronSlot": false,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Collar",
+          "_id": "6b2df0003df9991d9519f3d9",
+          "_parent": "6b2df0007ae8bbd886e8ceb9",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6573334aca0ca984940a2d5b"
+                ],
+                "Plate": "6573334aca0ca984940a2d5b",
+                "armorColliders": [
+                  "NeckFront",
+                  "NeckBack"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false,
+                "locked": true
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": true,
+          "_isPlateSlot": true,
+          "_isPatronSlot": false,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Shoulder_l",
+          "_id": "6b2df0009d8e5b792ebe1029",
+          "_parent": "6b2df0007ae8bbd886e8ceb9",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "65733375b7a8d286530e3dd7"
+                ],
+                "Plate": "65733375b7a8d286530e3dd7",
+                "armorColliders": [
+                  "LeftUpperArm"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false,
+                "locked": true
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": true,
+          "_isPlateSlot": true,
+          "_isPatronSlot": false,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Shoulder_r",
+          "_id": "6b2df0005b1fccca0725ed12",
+          "_parent": "6b2df0007ae8bbd886e8ceb9",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6573337f2cc8dfad2c0a3da7"
+                ],
+                "Plate": "6573337f2cc8dfad2c0a3da7",
+                "armorColliders": [
+                  "RightUpperArm"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false,
+                "locked": true
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": true,
+          "_isPlateSlot": true,
+          "_isPatronSlot": false,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        }
+      ],
+      "AnimationVariantsNumber": 0,
+      "BackgroundColor": "default",
+      "CanRequireOnRagfair": false,
+      "CanSellOnRagfair": true,
+      "ConflictingItems": [],
+      "Description": "item_equipment_platecarrier_osprey_defence",
+      "DiscardLimit": -1,
+      "DiscardingBlock": false,
+      "ExamineExperience": 10,
+      "ExamineTime": 1,
+      "ExaminedByDefault": true,
+      "ExtraSizeDown": 0,
+      "ExtraSizeForceAdd": false,
+      "ExtraSizeLeft": 0,
+      "ExtraSizeRight": 0,
+      "ExtraSizeUp": 0,
+      "Height": 3,
+      "HideEntrails": true,
+      "InsuranceDisabled": false,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsLockedafterEquip": false,
+      "IsNotDeletableFromQuestStashAfterQuestComplete": false,
+      "IsSecretExitRequirement": false,
+      "IsSpecialSlotOnly": false,
+      "IsUnbuyable": false,
+      "IsUndiscardable": false,
+      "IsUngivable": false,
+      "IsUnremovable": false,
+      "IsUnsaleable": false,
+      "ItemSound": "gear_generic",
+      "LeftHandItem": false,
+      "LootExperience": 60,
+      "MergesWithChildren": false,
+      "Name": "item_equipment_platecarrier_osprey_defence",
+      "NotShownInSlot": false,
+      "Prefab": {
+        "path": "assets/content/items/retexture_gear_and_clothing/osprey_mk4a_p_multicam_black/osprey_mk4a_p_multicam_black.bundle",
+        "rcid": ""
+      },
+      "QuestItem": false,
+      "QuestStashMaxCount": 0,
+      "RagFairCommissionModifier": 1,
+      "RagfairLevelToTrade": 0,
+      "RarityPvE": "Superrare",
+      "RepairCost": 649,
+      "RepairSpeed": 0,
+      "ShortName": "item_equipment_platecarrier_osprey_defence",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "Unlootable": false,
+      "UnlootableFromSide": [],
+      "UnlootableFromSlot": "FirstPrimaryWeapon",
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "Weight": 6.9,
+      "Width": 4,
+      "CanPutIntoDuringTheRaid": true,
+      "CantRemoveFromSlotsDuringRaid": [],
+      "ForbidMissingVitalParts": false,
+      "ForbidNonEmptyContainers": false,
+      "BlocksArmorVest": true,
+      "SearchSound": "looting_body_extended",
+      "ArmorMaterial": "Aramid",
+      "ArmorType": "Light",
+      "BluntThroughput": 0.1638,
+      "MetascoreGroup": "Utility",
+      "RigLayoutName": "osprey_deffence",
+      "armorClass": 0,
+      "armorZone": [],
+      "mousePenalty": -1,
+      "speedPenaltyPercent": -3,
+      "weaponErgonomicPenalty": -2
+    },
+    "_proto": "544a5caa4bdc2d1a388b4568"
+  },
+  "preset": {
+    "_id": "6b2df0009aa105b1e611510b",
+    "_type": "Preset",
+    "_changeWeaponName": false,
+    "_name": "CQC Osprey MK4A plate carrier (Protection, MultiCam Black)",
+    "_parent": "6b2df000959250ec42d6028f",
+    "_items": [
+      {
+        "_id": "6b2df000959250ec42d6028f",
+        "_tpl": "6b2df0007ae8bbd886e8ceb9"
+      },
+      {
+        "_id": "6b2df0006bc2839829c527f6",
+        "_tpl": "65733312ca0ca984940a2d53",
+        "parentId": "6b2df000959250ec42d6028f",
+        "slotId": "Soft_armor_front"
+      },
+      {
+        "_id": "6b2df000eec84eefcb8e773b",
+        "_tpl": "657333232cc8dfad2c0a3d97",
+        "parentId": "6b2df000959250ec42d6028f",
+        "slotId": "Soft_armor_back"
+      },
+      {
+        "_id": "6b2df000578e7689e3ce31bc",
+        "_tpl": "657333302cc8dfad2c0a3d9b",
+        "parentId": "6b2df000959250ec42d6028f",
+        "slotId": "Soft_armor_left"
+      },
+      {
+        "_id": "6b2df00006e6f8a06114f2fd",
+        "_tpl": "6573333eca0ca984940a2d57",
+        "parentId": "6b2df000959250ec42d6028f",
+        "slotId": "soft_armor_right"
+      },
+      {
+        "_id": "6b2df000e122b696a0b6edf8",
+        "_tpl": "6573334aca0ca984940a2d5b",
+        "parentId": "6b2df000959250ec42d6028f",
+        "slotId": "Collar"
+      },
+      {
+        "_id": "6b2df0007707d793f51e722f",
+        "_tpl": "65733375b7a8d286530e3dd7",
+        "parentId": "6b2df000959250ec42d6028f",
+        "slotId": "Shoulder_l"
+      },
+      {
+        "_id": "6b2df0009de785567d5af0a0",
+        "_tpl": "6573337f2cc8dfad2c0a3da7",
+        "parentId": "6b2df000959250ec42d6028f",
+        "slotId": "Shoulder_r"
+      },
+      {
+        "_id": "6b2df00088178e4f49bd1f9b",
+        "_tpl": "656fa53d94b480b8a500c0e4",
+        "parentId": "6b2df000959250ec42d6028f",
+        "slotId": "Front_plate"
+      },
+      {
+        "_id": "6b2df000d3348412c0fa65e2",
+        "_tpl": "656fa53d94b480b8a500c0e4",
+        "parentId": "6b2df000959250ec42d6028f",
+        "slotId": "Back_plate"
+      },
+      {
+        "_id": "6b2df000bb283c1a968b1a06",
+        "_tpl": "6557458f83942d705f0c4962",
+        "parentId": "6b2df000959250ec42d6028f",
+        "slotId": "Left_side_plate"
+      },
+      {
+        "_id": "6b2df000e76e51d725ee86ce",
+        "_tpl": "6557458f83942d705f0c4962",
+        "parentId": "6b2df000959250ec42d6028f",
+        "slotId": "Right_side_plate"
+      }
+    ],
+    "_encyclopedia": "6b2df0007ae8bbd886e8ceb9"
+  },
+  "traderOffers": [
+    {
+      "trader": "5935c25fb3acc3127c3d8cd9",
+      "loyaltyLevel": 4,
+      "cost": [
+        {
+          "type": "ItemRequirement",
+          "count": 3,
+          "_tpl": "590c37d286f77443be3d7827"
+        }
+      ],
+      "stock": 610000,
+      "buyLimit": 1
+    }
+  ]
+}

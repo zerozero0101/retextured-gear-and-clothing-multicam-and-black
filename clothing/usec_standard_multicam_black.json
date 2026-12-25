@@ -1,0 +1,103 @@
+{
+  "name": "USEC Standard MultiCam Black",
+  "description": "Combat pants",
+  "suite": {
+    "_id": "6b2b9a00e06369d4dc2897da",
+    "_name": "DefaultUsecLowerSuite_usec_standard_multicam_black",
+    "_parent": "5cd944d01388ce000a659df9",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": true,
+      "Description": "DefaultUsecLowerSuite",
+      "Name": "DefaultUsecLowerSuite",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [
+        "eod_tue_edition",
+        "unheard_edition",
+        "unheard_steam_edition"
+      ],
+      "ShopCustomizationUrl": "",
+      "ShortName": "DefaultUsecLowerSuite",
+      "Side": [
+        "Bear",
+        "Usec"
+      ],
+      "Game": [],
+      "DisableForMannequin": false,
+      "Feet": "6b2b9a00a052f6fb003c2048"
+    }
+  },
+  "models": [
+    {
+      "_id": "6b2b9a00a052f6fb003c2048",
+      "_name": "DefaulUsecFeet_usec_standard_multicam_black",
+      "_parent": "5cc0869814c02e000a4cad94",
+      "_type": "Item",
+      "_props": {
+        "AvailableAsDefault": false,
+        "Description": "DefaultUsecFeet",
+        "Name": "DefaultUsecFeet",
+        "ProfileVersions": [],
+        "ProfileVersionsIgnoresSide": [
+          "eod_tue_edition",
+          "unheard_edition",
+          "unheard_steam_edition"
+        ],
+        "ShopCustomizationUrl": "",
+        "ShortName": "DefaultUsecFeet",
+        "Side": [
+          "Bear",
+          "Usec"
+        ],
+        "BodyPart": "Feet",
+        "IntegratedArmorVest": false,
+        "Prefab": {
+          "path": "assets/content/characters/retexture_gear_and_clothing/usec_standard_multicam_black.bundle",
+          "rcid": ""
+        },
+        "WatchPosition": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "WatchPrefab": {
+          "path": "",
+          "rcid": ""
+        },
+        "WatchRotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    }
+  ],
+  "traderOffer": {
+    "tid": "5ac3b934156ae10c4430e83c",
+    "isActive": true,
+    "isHiddenInPVE": false,
+    "externalObtain": false,
+    "internalObtain": true,
+    "requirements": {
+      "loyaltyLevel": 3,
+      "profileLevel": 30,
+      "standing": 0,
+      "skillRequirements": [],
+      "questRequirements": [],
+      "achievementRequirements": [],
+      "itemRequirements": [
+        {
+          "id": null,
+          "count": 2000000,
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "onlyFunctional": true,
+          "type": "ItemRequirement"
+        }
+      ],
+      "requiredTid": "5ac3b934156ae10c4430e83c",
+      "prestigeLevel": 0
+    },
+    "_id": "6b2b9a005caac2cf67c33d47",
+    "suiteId": "6b2b9a00e06369d4dc2897da"
+  }
+}

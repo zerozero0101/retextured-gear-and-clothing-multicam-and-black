@@ -1,0 +1,121 @@
+{
+  "name": "BEAR Instructor II",
+  "description": "Polo",
+  "suite": {
+    "_id": "6b2b9a004519c1d9c65ba8e4",
+    "_name": "bear_kit_upper_instructor_bear_instructor_2",
+    "_parent": "5cd944ca1388ce03a44dc2a4",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "DefaultBearLowerSuite",
+      "Name": "DefaultBearLowerSuite",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [
+        "eod_tue_edition",
+        "unheard_edition",
+        "unheard_steam_edition"
+      ],
+      "ShopCustomizationUrl": "/catalog-item/69c4062bc34405c4ec3b3e4d?pageId=6a1c7482fd42cc88d7e32e0c",
+      "ShortName": "DefaultBearLowerSuite",
+      "Side": [
+        "Bear"
+      ],
+      "Game": [
+        "regular",
+        "arena"
+      ],
+      "Body": "6b2b9a005b89d9d55b4de142",
+      "Hands": "6b2b9a00f87034a96c7ca719"
+    },
+    "_proto": "5cd946231388ce000d572fe3"
+  },
+  "models": [
+    {
+      "_id": "6b2b9a005b89d9d55b4de142",
+      "_name": "bear_upper_instructor_bear_instructor_2",
+      "_parent": "5cc0868e14c02e000c6bea68",
+      "_type": "Item",
+      "_props": {
+        "AvailableAsDefault": false,
+        "Description": "DeafaultBearBody",
+        "Name": "DeafaultBearBody",
+        "ProfileVersions": [],
+        "ProfileVersionsIgnoresSide": [
+          "eod_tue_edition",
+          "unheard_edition",
+          "unheard_steam_edition"
+        ],
+        "ShopCustomizationUrl": "",
+        "ShortName": "DeafaultBearBody",
+        "Side": [
+          "Bear"
+        ],
+        "BodyPart": "Body",
+        "IntegratedArmorVest": false,
+        "Prefab": {
+          "path": "assets/content/characters/convenience/tshirt_bear_instructor_grey.bundle",
+          "rcid": ""
+        },
+        "WatchPosition": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "WatchPrefab": {
+          "path": "",
+          "rcid": ""
+        },
+        "WatchRotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "_proto": "5cc0858d14c02e000c6bea66"
+    },
+    {
+      "_id": "6b2b9a00f87034a96c7ca719",
+      "_name": "bear_hands_instructor_bear_instructor_2",
+      "_parent": "5cc086a314c02e000c6bea69",
+      "_type": "Item",
+      "_props": {
+        "AvailableAsDefault": false,
+        "Description": "DefaultBearHands",
+        "Name": "DefaultBearHands",
+        "ProfileVersions": [],
+        "ProfileVersionsIgnoresSide": [
+          "eod_tue_edition",
+          "unheard_edition",
+          "unheard_steam_edition"
+        ],
+        "ShopCustomizationUrl": "",
+        "ShortName": "DefaultBearHands",
+        "Side": [
+          "Bear"
+        ],
+        "BodyPart": "Hands",
+        "IntegratedArmorVest": false,
+        "Prefab": {
+          "path": "assets/content/hands/convenience/hands_bear_instructor_grey.skin.bundle",
+          "rcid": ""
+        },
+        "WatchPosition": {
+          "x": -0.05255,
+          "y": 0.00924,
+          "z": 0.03802
+        },
+        "WatchPrefab": {
+          "path": "assets/content/hands/bear/bear_watch_traserp66.bundle",
+          "rcid": ""
+        },
+        "WatchRotation": {
+          "x": -16.016,
+          "y": -3.656,
+          "z": 3.794
+        }
+      },
+      "_proto": "5cc0876314c02e000c6bea6b"
+    }
+  ]
+}

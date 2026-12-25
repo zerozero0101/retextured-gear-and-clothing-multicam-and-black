@@ -1,0 +1,151 @@
+{
+  "name": "USEC Legionnaire MultiCam Black",
+  "description": "Combat shirt",
+  "suite": {
+    "_id": "6b2b9a00be04388b8205dc54",
+    "_name": "usec_kit_upper_ClawGear_Olive_Drab_usec_legionnaire_multicam_black",
+    "_parent": "5cd944ca1388ce03a44dc2a4",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "usec_kit_upper_ClawGear_Olive_Drab",
+      "Name": "usec_kit_upper_ClawGear_Olive_Drab",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [
+        "eod_tue_edition",
+        "unheard_edition",
+        "unheard_steam_edition"
+      ],
+      "ShopCustomizationUrl": "",
+      "ShortName": "usec_kit_upper_ClawGear_Olive_Drab",
+      "Side": [
+        "Bear",
+        "Usec"
+      ],
+      "Game": [
+        "arena",
+        "regular"
+      ],
+      "Body": "6b2b9a00ff13f47747d4c1f8",
+      "Hands": "6b2b9a00ebeb92920fb67341"
+    },
+    "_proto": "5cde9ec17d6c8b04723cf479"
+  },
+  "models": [
+    {
+      "_id": "6b2b9a00ff13f47747d4c1f8",
+      "_name": "Top_usec_ClawGear_Olive_Drab_usec_legionnaire_multicam_black",
+      "_parent": "5cc0868e14c02e000c6bea68",
+      "_type": "Item",
+      "_props": {
+        "AvailableAsDefault": false,
+        "Description": "Top_RT_1",
+        "Name": "Top_RT_1",
+        "ProfileVersions": [],
+        "ProfileVersionsIgnoresSide": [
+          "eod_tue_edition",
+          "unheard_edition",
+          "unheard_steam_edition"
+        ],
+        "ShopCustomizationUrl": "",
+        "ShortName": "Top_RT_1",
+        "Side": [
+          "Bear",
+          "Usec"
+        ],
+        "BodyPart": "Body",
+        "IntegratedArmorVest": false,
+        "Prefab": {
+          "path": "assets/content/characters/retexture_gear_and_clothing/usec_legionnaire_multicam_black.bundle",
+          "rcid": ""
+        },
+        "WatchPosition": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "WatchPrefab": {
+          "path": "",
+          "rcid": ""
+        },
+        "WatchRotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    },
+    {
+      "_id": "6b2b9a00ebeb92920fb67341",
+      "_name": "Hands_usec_ClawGear_Olive_Drab_usec_legionnaire_multicam_black",
+      "_parent": "5cc086a314c02e000c6bea69",
+      "_type": "Item",
+      "_props": {
+        "AvailableAsDefault": false,
+        "Description": "DefaultUsecHands",
+        "Name": "DefaultUsecHands",
+        "ProfileVersions": [],
+        "ProfileVersionsIgnoresSide": [
+          "eod_tue_edition",
+          "unheard_edition",
+          "unheard_steam_edition"
+        ],
+        "ShopCustomizationUrl": "",
+        "ShortName": "DefaultUsecHands",
+        "Side": [
+          "Bear",
+          "Usec"
+        ],
+        "BodyPart": "Hands",
+        "IntegratedArmorVest": false,
+        "Prefab": {
+          "path": "assets/content/hands/retexture_gear_and_clothing/usec_legionnaire_multicam_black_arms.skin.bundle",
+          "rcid": ""
+        },
+        "WatchPosition": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "WatchPrefab": {
+          "path": "",
+          "rcid": ""
+        },
+        "WatchRotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "_proto": "5cde95fa7d6c8b04737c2d13"
+    }
+  ],
+  "traderOffer": {
+    "tid": "5ac3b934156ae10c4430e83c",
+    "isActive": true,
+    "isHiddenInPVE": false,
+    "externalObtain": false,
+    "internalObtain": true,
+    "requirements": {
+      "loyaltyLevel": 3,
+      "profileLevel": 30,
+      "standing": 0,
+      "skillRequirements": [],
+      "questRequirements": [],
+      "achievementRequirements": [],
+      "itemRequirements": [
+        {
+          "id": null,
+          "count": 2500000,
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "onlyFunctional": true,
+          "type": "ItemRequirement"
+        }
+      ],
+      "requiredTid": "5ac3b934156ae10c4430e83c",
+      "prestigeLevel": 0
+    },
+    "_id": "6b2b9a0088f52895e0c6b03d",
+    "suiteId": "6b2b9a00be04388b8205dc54"
+  }
+}

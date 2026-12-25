@@ -1,0 +1,141 @@
+{
+  "name": "Predator Upper MultiCam Black",
+  "description": "Combat shirt",
+  "suite": {
+    "_id": "6b2b9a00c2ceee9c0dbaf35a",
+    "_name": "pmc_kit_blackknight_quest_predator_multicam_black",
+    "_parent": "5cd944ca1388ce03a44dc2a4",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "Blackknight_Suite",
+      "Name": "Blackknight_Suite",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "Blackknight_Suite",
+      "Side": [
+        "Bear",
+        "Usec"
+      ],
+      "Game": [
+        "arena",
+        "regular"
+      ],
+      "Body": "6b2b9a00860532d61ae61913",
+      "Hands": "6b2b9a000d8753cecfeae2bd"
+    }
+  },
+  "models": [
+    {
+      "_id": "6b2b9a00860532d61ae61913",
+      "_name": "pmc_upper_blackknight_quest_predator_multicam_black",
+      "_parent": "5cc0868e14c02e000c6bea68",
+      "_type": "Item",
+      "_props": {
+        "AvailableAsDefault": false,
+        "Description": "DefaultUsecBody",
+        "Name": "DefaultUsecBody",
+        "ProfileVersions": [],
+        "ProfileVersionsIgnoresSide": [],
+        "ShopCustomizationUrl": "",
+        "ShortName": "DefaultUsecBody",
+        "Side": [
+          "Usec",
+          "Bear"
+        ],
+        "BodyPart": "Body",
+        "IntegratedArmorVest": false,
+        "Prefab": {
+          "path": "assets/content/characters/retexture_gear_and_clothing/predator_multicam_black.bundle",
+          "rcid": ""
+        },
+        "WatchPosition": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "WatchPrefab": {
+          "path": "",
+          "rcid": ""
+        },
+        "WatchRotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "_proto": "5cde95d97d6c8b647a3769b0"
+    },
+    {
+      "_id": "6b2b9a000d8753cecfeae2bd",
+      "_name": "pmc_hands_blackknight_quest_predator_multicam_black",
+      "_parent": "5cc086a314c02e000c6bea69",
+      "_type": "Item",
+      "_props": {
+        "AvailableAsDefault": false,
+        "Description": "DefaultBearHands",
+        "Name": "DefaultBearHands",
+        "ProfileVersions": [],
+        "ProfileVersionsIgnoresSide": [],
+        "ShopCustomizationUrl": "",
+        "ShortName": "DefaultBearHands",
+        "Side": [
+          "Bear",
+          "Usec"
+        ],
+        "BodyPart": "Hands",
+        "IntegratedArmorVest": false,
+        "Prefab": {
+          "path": "assets/content/hands/retexture_gear_and_clothing/predator_multicam_black_arms.skin.bundle",
+          "rcid": ""
+        },
+        "WatchPosition": {
+          "x": -0.08181,
+          "y": -0.00469,
+          "z": -0.04067
+        },
+        "WatchPrefab": {
+          "path": "assets/content/hands/usec/usec_watch_garmintactix.bundle",
+          "rcid": ""
+        },
+        "WatchRotation": {
+          "x": 178.442,
+          "y": 9.906,
+          "z": -0.028
+        }
+      },
+      "_proto": "5cc0876314c02e000c6bea6b"
+    }
+  ],
+  "traderOffer": {
+    "_id": "6b2b9a00f84eb54b86e2f7e4",
+    "tid": "5ac3b934156ae10c4430e83c",
+    "suiteId": "6b2b9a00c2ceee9c0dbaf35a",
+    "isActive": true,
+    "isHiddenInPVE": false,
+    "externalObtain": false,
+    "internalObtain": true,
+    "requirements": {
+      "loyaltyLevel": 4,
+      "profileLevel": 42,
+      "standing": 0.6,
+      "skillRequirements": [],
+      "questRequirements": [],
+      "achievementRequirements": [
+        "6529097eccf6aa5f8737b3d0"
+      ],
+      "itemRequirements": [
+        {
+          "id": null,
+          "count": 50000,
+          "_tpl": "5696686a4bdc2da3298b456a",
+          "onlyFunctional": false,
+          "type": "ItemRequirement"
+        }
+      ],
+      "requiredTid": "5ac3b934156ae10c4430e83c",
+      "prestigeLevel": 0
+    }
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "name": "Altyn helmet face shield (MultiCam Black)",
+  "shortName": "Altyn FS",
+  "description": "A special armored face shield for the Altyn heavy assault helmet. Increases the chances of surviving the impacts of bullets and shrapnel. MultiCam Black version.",
+  "handbookCategory": "6ae9ccf8741d6092a70efdda",
+  "handbookPrice": 67363,
+  "fleaPrice": 117801,
+  "copyOf": "5aa7e373e5b5b000137b76f0",
+  "item": {
+    "_id": "6b2df0000f339c21aefb6173",
+    "_name": "item_equipment_helmet_altyn_face_shield_altyn_shield_multicam_black",
+    "_parent": "6ae875046ff1388359032d4c",
+    "_type": "Item",
+    "_props": {
+      "Grids": [],
+      "Slots": [],
+      "AnimationVariantsNumber": 0,
+      "BackgroundColor": "default",
+      "CanRequireOnRagfair": false,
+      "CanSellOnRagfair": true,
+      "ConflictingItems": [
+        "5e54f79686f7744022011103",
+        "5b432c305acfc40019478128",
+        "689b880fff8b4adc420f5b56",
+        "689b404db49f27df1c0873f6",
+        "60363c0c92ec1c31037959f5",
+        "6a83168651cfbe231b091a0f",
+        "59e7715586f7742ee5789605"
+      ],
+      "Description": "item_equipment_helmet_altyn_face_shield",
+      "DiscardLimit": -1,
+      "DiscardingBlock": false,
+      "ExamineExperience": 10,
+      "ExamineTime": 1,
+      "ExaminedByDefault": true,
+      "ExtraSizeDown": 0,
+      "ExtraSizeForceAdd": false,
+      "ExtraSizeLeft": 0,
+      "ExtraSizeRight": 0,
+      "ExtraSizeUp": 0,
+      "Height": 1,
+      "HideEntrails": false,
+      "InsuranceDisabled": false,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsLockedafterEquip": false,
+      "IsNotDeletableFromQuestStashAfterQuestComplete": false,
+      "IsSecretExitRequirement": false,
+      "IsSpecialSlotOnly": false,
+      "IsUnbuyable": false,
+      "IsUndiscardable": false,
+      "IsUngivable": false,
+      "IsUnremovable": false,
+      "IsUnsaleable": false,
+      "ItemSound": "gear_goggles",
+      "LeftHandItem": false,
+      "LootExperience": 20,
+      "MergesWithChildren": false,
+      "Name": "item_equipment_helmet_altyn_face_shield",
+      "NotShownInSlot": false,
+      "Prefab": {
+        "path": "assets/content/items/retexture_gear_and_clothing/altyn_shield_multicam_black/altyn_shield_multicam_black.bundle",
+        "rcid": ""
+      },
+      "QuestItem": false,
+      "QuestStashMaxCount": 0,
+      "RagFairCommissionModifier": 1,
+      "RagfairLevelToTrade": 0,
+      "RarityPvE": "Superrare",
+      "RepairCost": 138,
+      "RepairSpeed": 0,
+      "ShortName": "item_equipment_helmet_altyn_face_shield",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "Unlootable": false,
+      "UnlootableFromSide": [],
+      "UnlootableFromSlot": "FirstPrimaryWeapon",
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "Weight": 1.4,
+      "Width": 2,
+      "CanPutIntoDuringTheRaid": true,
+      "CantRemoveFromSlotsDuringRaid": [],
+      "ForbidMissingVitalParts": false,
+      "ForbidNonEmptyContainers": false,
+      "BlocksEarpiece": false,
+      "BlocksEyewear": true,
+      "BlocksFaceCover": false,
+      "BlocksHeadwear": false,
+      "ArmorMaterial": "Combined",
+      "ArmorType": "None",
+      "BlindnessProtection": 0.25,
+      "BluntThroughput": 0.0792,
+      "DeafStrength": "None",
+      "Durability": 50,
+      "FaceShieldComponent": true,
+      "FaceShieldMask": "Wide",
+      "HasHinge": true,
+      "Indestructibility": 0.9,
+      "MaterialType": "GlassVisor",
+      "MaxDurability": 50,
+      "MetascoreGroup": "Defence",
+      "RicochetParams": {
+        "x": 0.3,
+        "y": 0.85,
+        "z": 75
+      },
+      "armorClass": "5",
+      "armorColliders": [
+        "HeadCommon",
+        "Eyes",
+        "Jaw"
+      ],
+      "armorPlateColliders": [],
+      "mousePenalty": -8,
+      "speedPenaltyPercent": 0,
+      "weaponErgonomicPenalty": -8
+    },
+    "_proto": "557ff21e4bdc2d89578b4586"
+  },
+  "preset": null,
+  "traderOffers": [
+    {
+      "trader": "5ac3b934156ae10c4430e83c",
+      "loyaltyLevel": 4,
+      "cost": [
+        {
+          "type": "ItemRequirement",
+          "count": 4,
+          "_tpl": "59e366c186f7741778269d85"
+        }
+      ],
+      "stock": 660000,
+      "buyLimit": 3
+    },
+    {
+      "trader": "5ac3b934156ae10c4430e83c",
+      "loyaltyLevel": 4,
+      "cost": [
+        {
+          "type": "DogtagRequirement",
+          "count": 6,
+          "_tpl": "59f32c3b86f77472a31742f0",
+          "level": 20,
+          "side": "Any"
+        }
+      ],
+      "stock": 660000,
+      "buyLimit": 3
+    }
+  ]
+}

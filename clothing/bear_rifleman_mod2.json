@@ -1,0 +1,76 @@
+{
+  "name": "BEAR Rifleman-N",
+  "description": "Tactical pants",
+  "suite": {
+    "_id": "6b2b9a00f812660310e4877c",
+    "_name": "bear_red_team_lower_1_bear_rifleman_mod2",
+    "_parent": "5cd944d01388ce000a659df9",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "bear_red_team_lower_1",
+      "Name": "bear_red_team_lower_1",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [
+        "eod_tue_edition",
+        "unheard_edition",
+        "unheard_steam_edition"
+      ],
+      "ShopCustomizationUrl": "",
+      "ShortName": "bear_red_team_lower_1",
+      "Side": [
+        "Bear"
+      ],
+      "Game": [
+        "regular",
+        "arena"
+      ],
+      "DisableForMannequin": false,
+      "Feet": "6b2b9a006793531c9f9b0272"
+    }
+  },
+  "models": [
+    {
+      "_id": "6b2b9a006793531c9f9b0272",
+      "_name": "Pants_RT_1_bear_rifleman_mod2",
+      "_parent": "5cc0869814c02e000a4cad94",
+      "_type": "Item",
+      "_props": {
+        "AvailableAsDefault": false,
+        "Description": "Pants_RT_1",
+        "Name": "Pants_RT_1",
+        "ProfileVersions": [],
+        "ProfileVersionsIgnoresSide": [
+          "eod_tue_edition",
+          "unheard_edition",
+          "unheard_steam_edition"
+        ],
+        "ShopCustomizationUrl": "",
+        "ShortName": "Pants_RT_1",
+        "Side": [
+          "Bear"
+        ],
+        "BodyPart": "Feet",
+        "IntegratedArmorVest": false,
+        "Prefab": {
+          "path": "assets/content/characters/convenience/pants_rt_1_black_boots.bundle",
+          "rcid": ""
+        },
+        "WatchPosition": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "WatchPrefab": {
+          "path": "",
+          "rcid": ""
+        },
+        "WatchRotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    }
+  ]
+}

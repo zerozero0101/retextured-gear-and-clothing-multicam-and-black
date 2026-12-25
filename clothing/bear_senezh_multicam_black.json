@@ -1,0 +1,106 @@
+{
+  "name": "BEAR Senezh MultiCam Black",
+  "description": "Tactical pants",
+  "suite": {
+    "_id": "6b2b9a0095987eb95937a04a",
+    "_name": "bear_kit_lower_sso_bear_senezh_multicam_black",
+    "_parent": "5cd944d01388ce000a659df9",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "DefaultBearLowerSuite",
+      "Name": "DefaultBearLowerSuite",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [
+        "eod_tue_edition",
+        "unheard_edition",
+        "unheard_steam_edition"
+      ],
+      "ShopCustomizationUrl": "/catalog-item/69c403d5f86185a8c589ccb6?pageId=6a1c99825c6a7bf33a5499a4",
+      "ShortName": "DefaultBearLowerSuite",
+      "Side": [
+        "Bear"
+      ],
+      "Game": [
+        "arena",
+        "regular"
+      ],
+      "DisableForMannequin": false,
+      "Feet": "6b2b9a00ffdaa5cab285042e"
+    },
+    "_proto": "5cd946231388ce000d572fe3"
+  },
+  "models": [
+    {
+      "_id": "6b2b9a00ffdaa5cab285042e",
+      "_name": "bear_lower_sso_bear_senezh_multicam_black",
+      "_parent": "5cc0869814c02e000a4cad94",
+      "_type": "Item",
+      "_props": {
+        "AvailableAsDefault": false,
+        "Description": "DefaultBeerFeet",
+        "Name": "DefaultBeerFeet",
+        "ProfileVersions": [],
+        "ProfileVersionsIgnoresSide": [
+          "eod_tue_edition",
+          "unheard_edition",
+          "unheard_steam_edition"
+        ],
+        "ShopCustomizationUrl": "",
+        "ShortName": "DefaultBeerFeet",
+        "Side": [
+          "Bear"
+        ],
+        "BodyPart": "Feet",
+        "IntegratedArmorVest": false,
+        "Prefab": {
+          "path": "assets/content/characters/retexture_gear_and_clothing/bear_senezh_multicam_black.bundle",
+          "rcid": ""
+        },
+        "WatchPosition": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "WatchPrefab": {
+          "path": "",
+          "rcid": ""
+        },
+        "WatchRotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "_proto": "5cc085bb14c02e000e67a5c5"
+    }
+  ],
+  "traderOffer": {
+    "tid": "5ac3b934156ae10c4430e83c",
+    "isActive": true,
+    "isHiddenInPVE": false,
+    "externalObtain": false,
+    "internalObtain": true,
+    "requirements": {
+      "loyaltyLevel": 3,
+      "profileLevel": 30,
+      "standing": 0,
+      "skillRequirements": [],
+      "questRequirements": [],
+      "achievementRequirements": [],
+      "itemRequirements": [
+        {
+          "id": null,
+          "count": 2000000,
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "onlyFunctional": true,
+          "type": "ItemRequirement"
+        }
+      ],
+      "requiredTid": "5ac3b934156ae10c4430e83c",
+      "prestigeLevel": 0
+    },
+    "_id": "6b2b9a00cac369c59fd5d8a0",
+    "suiteId": "6b2b9a0095987eb95937a04a"
+  }
+}

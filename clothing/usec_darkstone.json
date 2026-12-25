@@ -1,0 +1,124 @@
+{
+  "name": "USEC Darkstone",
+  "description": "Tactical jacket",
+  "suite": {
+    "_id": "6b2b9a004293c244bf1d9722",
+    "_name": "usec_kit_upper_beltstaff_usec_darkstone",
+    "_parent": "5cd944ca1388ce03a44dc2a4",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "DefaultUsecUpperSuite",
+      "Name": "DefaultUsecUpperSuite",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [
+        "eod_tue_edition",
+        "unheard_edition",
+        "unheard_steam_edition"
+      ],
+      "ShopCustomizationUrl": "",
+      "ShortName": "DefaultUsecUpperSuite",
+      "Side": [
+        "Bear",
+        "Usec"
+      ],
+      "Game": [
+        "arena",
+        "regular"
+      ],
+      "Body": "6b2b9a002db2b7bf2b75f2c5",
+      "Hands": "6b2b9a0029e4a6ea093c4e3d"
+    },
+    "_proto": "5cde9ec17d6c8b04723cf479"
+  },
+  "models": [
+    {
+      "_id": "6b2b9a002db2b7bf2b75f2c5",
+      "_name": "usec_top_beltstaff_usec_darkstone",
+      "_parent": "5cc0868e14c02e000c6bea68",
+      "_type": "Item",
+      "_props": {
+        "AvailableAsDefault": false,
+        "Description": "DefaultUsecBody",
+        "Name": "DefaultUsecBody",
+        "ProfileVersions": [],
+        "ProfileVersionsIgnoresSide": [
+          "eod_tue_edition",
+          "unheard_edition",
+          "unheard_steam_edition"
+        ],
+        "ShopCustomizationUrl": "",
+        "ShortName": "DefaultUsecBody",
+        "Side": [
+          "Bear",
+          "Usec"
+        ],
+        "BodyPart": "Body",
+        "IntegratedArmorVest": false,
+        "Prefab": {
+          "path": "assets/content/characters/convenience/top_usec_beltstaff_black.bundle",
+          "rcid": ""
+        },
+        "WatchPosition": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "WatchPrefab": {
+          "path": "",
+          "rcid": ""
+        },
+        "WatchRotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "_proto": "5cde95d97d6c8b647a3769b0"
+    },
+    {
+      "_id": "6b2b9a0029e4a6ea093c4e3d",
+      "_name": "usec_hands_beltstaff_usec_darkstone",
+      "_parent": "5cc086a314c02e000c6bea69",
+      "_type": "Item",
+      "_props": {
+        "AvailableAsDefault": false,
+        "Description": "DefaultUsecHands",
+        "Name": "DefaultUsecHands",
+        "ProfileVersions": [],
+        "ProfileVersionsIgnoresSide": [
+          "eod_tue_edition",
+          "unheard_edition",
+          "unheard_steam_edition"
+        ],
+        "ShopCustomizationUrl": "",
+        "ShortName": "DefaultUsecHands",
+        "Side": [
+          "Bear",
+          "Usec"
+        ],
+        "BodyPart": "Hands",
+        "IntegratedArmorVest": false,
+        "Prefab": {
+          "path": "assets/content/hands/convenience/hands_usec_beltstaff_black.skin.bundle",
+          "rcid": ""
+        },
+        "WatchPosition": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "WatchPrefab": {
+          "path": "",
+          "rcid": ""
+        },
+        "WatchRotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "_proto": "5cde95fa7d6c8b04737c2d13"
+    }
+  ]
+}

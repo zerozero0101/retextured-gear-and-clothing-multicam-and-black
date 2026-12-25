@@ -1,0 +1,603 @@
+{
+  "name": "IOTV Gen4 body armor (Full Protection Kit, MultiCam Black)",
+  "shortName": "Gen4 Full",
+  "description": "The Improved Outer Tactical Vest (IOTV) Gen IV is designed to permit maximum freedom of movement required to assume correct firing positions with the agility to execute and maneuver tasks. Optimal design characteristics ensure the best possible weight distribution of both the ballistic body armor system as well as additional load bearing equipment, thus providing enhanced comfort, wear duration, and mobility. Full protection kit. MultiCam Black version.",
+  "handbookCategory": "5b5f701386f774093f2ecf0f",
+  "handbookPrice": 4209,
+  "fleaPrice": 425758,
+  "copyOf": "5b44cd8b86f774503d30cba2",
+  "item": {
+    "_id": "6b2df00015725b325ffc9e31",
+    "_name": "item_equipment_armor_iotv_iotv_gen4_full_multicam_black",
+    "_parent": "5448e54d4bdc2dcc718b4568",
+    "_type": "Item",
+    "_props": {
+      "Grids": [],
+      "Slots": [
+        {
+          "_name": "Front_plate",
+          "_id": "6b2df00051b2633bd86db763",
+          "_parent": "6b2df00015725b325ffc9e31",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "656f9d5900d62bcd2e02407c",
+                  "656fa8d700d62bcd2e024084",
+                  "656fa99800d62bcd2e024088",
+                  "656fae5f7c2d57afe200c0d7",
+                  "656faf0ca0dce000a2020f77",
+                  "656fa0fb498d1b7e3e071d9c",
+                  "656fafe3498d1b7e3e071da4",
+                  "656fa76500d62bcd2e024080",
+                  "656fa25e94b480b8a500c0e0",
+                  "656fad8c498d1b7e3e071da0",
+                  "656fa61e94b480b8a500c0e8",
+                  "656fb21fa0dce000a2020f7c",
+                  "656fac30c6baea13cd07e10c",
+                  "656fb0bd7c2d57afe200c0dc",
+                  "656f9fa0498d1b7e3e071d98",
+                  "656fa53d94b480b8a500c0e4",
+                  "655746010177119f4a097ff7",
+                  "64afdcb83efdfea28601d041",
+                  "6943c85be2f21398e70378cc"
+                ],
+                "Plate": "656fa8d700d62bcd2e024084",
+                "armorColliders": [],
+                "armorPlateColliders": [
+                  "Plate_Granit_SAPI_chest"
+                ],
+                "bluntDamageReduceFromSoftArmor": true,
+                "locked": false
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": true,
+          "_isPlateSlot": true,
+          "_isPatronSlot": false,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Back_plate",
+          "_id": "6b2df000a07e01d23498018b",
+          "_parent": "6b2df00015725b325ffc9e31",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "656f9d5900d62bcd2e02407c",
+                  "656fa99800d62bcd2e024088",
+                  "656fa8d700d62bcd2e024084",
+                  "656fae5f7c2d57afe200c0d7",
+                  "656faf0ca0dce000a2020f77",
+                  "656fa0fb498d1b7e3e071d9c",
+                  "656fafe3498d1b7e3e071da4",
+                  "656fa76500d62bcd2e024080",
+                  "656fa25e94b480b8a500c0e0",
+                  "656fad8c498d1b7e3e071da0",
+                  "656fa61e94b480b8a500c0e8",
+                  "656fb21fa0dce000a2020f7c",
+                  "656fac30c6baea13cd07e10c",
+                  "656fb0bd7c2d57afe200c0dc",
+                  "656f9fa0498d1b7e3e071d98",
+                  "656fa53d94b480b8a500c0e4",
+                  "655746010177119f4a097ff7",
+                  "64afdcb83efdfea28601d041",
+                  "6943c85be2f21398e70378cc"
+                ],
+                "Plate": "656fa8d700d62bcd2e024084",
+                "armorColliders": [],
+                "armorPlateColliders": [
+                  "Plate_Granit_SAPI_back"
+                ],
+                "bluntDamageReduceFromSoftArmor": true,
+                "locked": false
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": true,
+          "_isPlateSlot": true,
+          "_isPatronSlot": false,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Left_side_plate",
+          "_id": "6b2df000cf2f2d690c5de9cf",
+          "_parent": "6b2df00015725b325ffc9e31",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6557458f83942d705f0c4962",
+                  "64afdb577bb3bfe8fe03fd1d"
+                ],
+                "Plate": "6557458f83942d705f0c4962",
+                "armorColliders": [],
+                "armorPlateColliders": [
+                  "Plate_Granit_SSAPI_side_left_high"
+                ],
+                "bluntDamageReduceFromSoftArmor": true,
+                "locked": false
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": true,
+          "_isPlateSlot": true,
+          "_isPatronSlot": false,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Right_side_plate",
+          "_id": "6b2df00076765c6d70233e25",
+          "_parent": "6b2df00015725b325ffc9e31",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6557458f83942d705f0c4962",
+                  "64afdb577bb3bfe8fe03fd1d"
+                ],
+                "Plate": "6557458f83942d705f0c4962",
+                "armorColliders": [],
+                "armorPlateColliders": [
+                  "Plate_Granit_SSAPI_side_right_high"
+                ],
+                "bluntDamageReduceFromSoftArmor": true,
+                "locked": false
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": true,
+          "_isPlateSlot": true,
+          "_isPatronSlot": false,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Soft_armor_front",
+          "_id": "6b2df000b11f29966e791a0e",
+          "_parent": "6b2df00015725b325ffc9e31",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6575c2adefc786cd9101a5d9"
+                ],
+                "Plate": "6575c2adefc786cd9101a5d9",
+                "armorColliders": [
+                  "RibcageLow",
+                  "RibcageUp"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false,
+                "locked": true
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": true,
+          "_isPlateSlot": true,
+          "_isPatronSlot": false,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Soft_armor_back",
+          "_id": "6b2df00005f9e908c92a3cf4",
+          "_parent": "6b2df00015725b325ffc9e31",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6575c2be52b7f8c76a05ee25"
+                ],
+                "Plate": "6575c2be52b7f8c76a05ee25",
+                "armorColliders": [
+                  "SpineDown",
+                  "SpineTop"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false,
+                "locked": true
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": true,
+          "_isPlateSlot": true,
+          "_isPatronSlot": false,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Soft_armor_left",
+          "_id": "6b2df00033133a0e11700642",
+          "_parent": "6b2df00015725b325ffc9e31",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6575c2cd52b7f8c76a05ee29"
+                ],
+                "Plate": "6575c2cd52b7f8c76a05ee29",
+                "armorColliders": [
+                  "LeftSideChestDown"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false,
+                "locked": true
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": true,
+          "_isPlateSlot": true,
+          "_isPatronSlot": false,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "soft_armor_right",
+          "_id": "6b2df0000cd8bf1097611f77",
+          "_parent": "6b2df00015725b325ffc9e31",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6575c2d852b7f8c76a05ee2d"
+                ],
+                "Plate": "6575c2d852b7f8c76a05ee2d",
+                "armorColliders": [
+                  "RightSideChestDown"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false,
+                "locked": true
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": true,
+          "_isPlateSlot": true,
+          "_isPatronSlot": false,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Collar",
+          "_id": "6b2df000b64c9a35cb174bca",
+          "_parent": "6b2df00015725b325ffc9e31",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6575c2e4efc786cd9101a5dd"
+                ],
+                "Plate": "6575c2e4efc786cd9101a5dd",
+                "armorColliders": [
+                  "NeckFront",
+                  "NeckBack"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false,
+                "locked": true
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": true,
+          "_isPlateSlot": true,
+          "_isPatronSlot": false,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Shoulder_l",
+          "_id": "6b2df000733d232063eb681e",
+          "_parent": "6b2df00015725b325ffc9e31",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6575c2f7efc786cd9101a5e1"
+                ],
+                "Plate": "6575c2f7efc786cd9101a5e1",
+                "armorColliders": [
+                  "LeftUpperArm"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false,
+                "locked": true
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": true,
+          "_isPlateSlot": true,
+          "_isPatronSlot": false,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Shoulder_r",
+          "_id": "6b2df000255d48733ab0bdec",
+          "_parent": "6b2df00015725b325ffc9e31",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6575c30352b7f8c76a05ee31"
+                ],
+                "Plate": "6575c30352b7f8c76a05ee31",
+                "armorColliders": [
+                  "RightUpperArm"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false,
+                "locked": true
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": true,
+          "_isPlateSlot": true,
+          "_isPatronSlot": false,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Groin",
+          "_id": "6b2df000af0474a1cd8c96d4",
+          "_parent": "6b2df00015725b325ffc9e31",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6575c31b52b7f8c76a05ee35"
+                ],
+                "Plate": "6575c31b52b7f8c76a05ee35",
+                "armorColliders": [
+                  "Pelvis"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false,
+                "locked": true
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": true,
+          "_isPlateSlot": true,
+          "_isPatronSlot": false,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Groin_back",
+          "_id": "6b2df0008cd767a1975db348",
+          "_parent": "6b2df00015725b325ffc9e31",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6575c326c6700bd6b40e8a80"
+                ],
+                "Plate": "6575c326c6700bd6b40e8a80",
+                "armorColliders": [
+                  "PelvisBack"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false,
+                "locked": true
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": true,
+          "_isPlateSlot": true,
+          "_isPatronSlot": false,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        }
+      ],
+      "AnimationVariantsNumber": 0,
+      "BackgroundColor": "blue",
+      "CanRequireOnRagfair": false,
+      "CanSellOnRagfair": true,
+      "ConflictingItems": [],
+      "Description": "iotv_full",
+      "DiscardLimit": -1,
+      "DiscardingBlock": false,
+      "ExamineExperience": 2,
+      "ExamineTime": 1,
+      "ExaminedByDefault": true,
+      "ExtraSizeDown": 0,
+      "ExtraSizeForceAdd": false,
+      "ExtraSizeLeft": 0,
+      "ExtraSizeRight": 0,
+      "ExtraSizeUp": 0,
+      "Height": 4,
+      "HideEntrails": false,
+      "InsuranceDisabled": false,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsLockedafterEquip": false,
+      "IsNotDeletableFromQuestStashAfterQuestComplete": false,
+      "IsSecretExitRequirement": false,
+      "IsSpecialSlotOnly": false,
+      "IsUnbuyable": false,
+      "IsUndiscardable": false,
+      "IsUngivable": false,
+      "IsUnremovable": false,
+      "IsUnsaleable": false,
+      "ItemSound": "gear_armor",
+      "LeftHandItem": false,
+      "LootExperience": 80,
+      "MergesWithChildren": false,
+      "Name": "iotv_full",
+      "NotShownInSlot": false,
+      "Prefab": {
+        "path": "assets/content/items/retexture_gear_and_clothing/iotv_gen4_full_multicam_black/iotv_gen4_full_multicam_black.bundle",
+        "rcid": ""
+      },
+      "QuestItem": false,
+      "QuestStashMaxCount": 0,
+      "RagFairCommissionModifier": 1,
+      "RagfairLevelToTrade": 0,
+      "RarityPvE": "Not_exist",
+      "RepairCost": 1360,
+      "RepairSpeed": 10,
+      "ShortName": "iotv_full",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "Unlootable": false,
+      "UnlootableFromSide": [],
+      "UnlootableFromSlot": "FirstPrimaryWeapon",
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "Weight": 9.08,
+      "Width": 4,
+      "CanPutIntoDuringTheRaid": true,
+      "CantRemoveFromSlotsDuringRaid": [],
+      "ForbidMissingVitalParts": false,
+      "ForbidNonEmptyContainers": false,
+      "BlocksEarpiece": false,
+      "BlocksEyewear": false,
+      "BlocksFaceCover": false,
+      "BlocksHeadwear": false,
+      "ArmorMaterial": "Aramid",
+      "ArmorType": "Heavy",
+      "BlindnessProtection": 0,
+      "BluntThroughput": 0.2619,
+      "DeafStrength": "None",
+      "Durability": 0,
+      "FaceShieldComponent": false,
+      "FaceShieldMask": "NoMask",
+      "HasHinge": false,
+      "Indestructibility": 0.9,
+      "MaterialType": "BodyArmor",
+      "MaxDurability": 0,
+      "MetascoreGroup": "Defence",
+      "RicochetParams": {
+        "x": 0,
+        "y": 0,
+        "z": 80
+      },
+      "armorClass": "0",
+      "armorColliders": [],
+      "armorPlateColliders": [],
+      "mousePenalty": -4,
+      "speedPenaltyPercent": -7,
+      "weaponErgonomicPenalty": -6
+    },
+    "_proto": "545cdb794bdc2d3a198b456a"
+  },
+  "preset": {
+    "_id": "6b2df0007d99dfbb9c9a4f3b",
+    "_type": "Preset",
+    "_changeWeaponName": false,
+    "_name": "IOTV Gen4 body armor (Full Protection Kit, MultiCam Black)",
+    "_parent": "6b2df000f981bcb74f1750bb",
+    "_items": [
+      {
+        "_id": "6b2df000f981bcb74f1750bb",
+        "_tpl": "6b2df00015725b325ffc9e31"
+      },
+      {
+        "_id": "6b2df000b83bfa21c9844354",
+        "_tpl": "6575c2adefc786cd9101a5d9",
+        "parentId": "6b2df000f981bcb74f1750bb",
+        "slotId": "Soft_armor_front"
+      },
+      {
+        "_id": "6b2df00012c1740c98b8ee66",
+        "_tpl": "6575c2be52b7f8c76a05ee25",
+        "parentId": "6b2df000f981bcb74f1750bb",
+        "slotId": "Soft_armor_back"
+      },
+      {
+        "_id": "6b2df000e35ffbcd3b619bfb",
+        "_tpl": "6575c2cd52b7f8c76a05ee29",
+        "parentId": "6b2df000f981bcb74f1750bb",
+        "slotId": "Soft_armor_left"
+      },
+      {
+        "_id": "6b2df0002a58ec90b073f01a",
+        "_tpl": "6575c2d852b7f8c76a05ee2d",
+        "parentId": "6b2df000f981bcb74f1750bb",
+        "slotId": "soft_armor_right"
+      },
+      {
+        "_id": "6b2df000b60cba97a005e4a1",
+        "_tpl": "6575c2e4efc786cd9101a5dd",
+        "parentId": "6b2df000f981bcb74f1750bb",
+        "slotId": "Collar"
+      },
+      {
+        "_id": "6b2df000b77d594aa3e86b75",
+        "_tpl": "6575c2f7efc786cd9101a5e1",
+        "parentId": "6b2df000f981bcb74f1750bb",
+        "slotId": "Shoulder_l"
+      },
+      {
+        "_id": "6b2df0009970648a08d014cc",
+        "_tpl": "6575c30352b7f8c76a05ee31",
+        "parentId": "6b2df000f981bcb74f1750bb",
+        "slotId": "Shoulder_r"
+      },
+      {
+        "_id": "6b2df00054e75b0e84e09620",
+        "_tpl": "6575c31b52b7f8c76a05ee35",
+        "parentId": "6b2df000f981bcb74f1750bb",
+        "slotId": "Groin"
+      },
+      {
+        "_id": "6b2df000f91b2e397a3eca6b",
+        "_tpl": "6575c326c6700bd6b40e8a80",
+        "parentId": "6b2df000f981bcb74f1750bb",
+        "slotId": "Groin_back"
+      },
+      {
+        "_id": "6b2df00014b7844abcf0ac61",
+        "_tpl": "656fa8d700d62bcd2e024084",
+        "parentId": "6b2df000f981bcb74f1750bb",
+        "slotId": "Front_plate"
+      },
+      {
+        "_id": "6b2df000dd277e0e41e6fc8c",
+        "_tpl": "656fa8d700d62bcd2e024084",
+        "parentId": "6b2df000f981bcb74f1750bb",
+        "slotId": "Back_plate"
+      },
+      {
+        "_id": "6b2df0004c27ae54b099d35a",
+        "_tpl": "6557458f83942d705f0c4962",
+        "parentId": "6b2df000f981bcb74f1750bb",
+        "slotId": "Left_side_plate"
+      },
+      {
+        "_id": "6b2df0009ef11a544b5071b1",
+        "_tpl": "6557458f83942d705f0c4962",
+        "parentId": "6b2df000f981bcb74f1750bb",
+        "slotId": "Right_side_plate"
+      }
+    ],
+    "_encyclopedia": "6b2df00015725b325ffc9e31"
+  },
+  "traderOffers": [
+    {
+      "trader": "5ac3b934156ae10c4430e83c",
+      "loyaltyLevel": 4,
+      "cost": [
+        {
+          "type": "ItemRequirement",
+          "count": 1,
+          "_tpl": "5c05300686f7746dce784e5d"
+        }
+      ],
+      "stock": 660000,
+      "buyLimit": 2,
+      "without": [
+        "Front_plate",
+        "Back_plate",
+        "Left_side_plate",
+        "Right_side_plate"
+      ]
+    }
+  ]
+}

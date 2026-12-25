@@ -1,0 +1,149 @@
+{
+  "name": "BEAR TIGR MultiCam Black",
+  "description": "Combat shirt",
+  "suite": {
+    "_id": "6b2b9a00f49bacc013502faf",
+    "_name": "bear_kit_upper_tiger_bear_tigr_multicam_black",
+    "_parent": "5cd944ca1388ce03a44dc2a4",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "DefaultBearLowerSuite",
+      "Name": "DefaultBearLowerSuite",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [
+        "eod_tue_edition",
+        "unheard_edition",
+        "unheard_steam_edition"
+      ],
+      "ShopCustomizationUrl": "",
+      "ShortName": "DefaultBearLowerSuite",
+      "Side": [
+        "Bear"
+      ],
+      "Game": [
+        "arena",
+        "regular"
+      ],
+      "Body": "6b2b9a008e90ea7a58c42562",
+      "Hands": "6b2b9a00b61c8e08504ee592"
+    },
+    "_proto": "5cd946231388ce000d572fe3"
+  },
+  "models": [
+    {
+      "_id": "6b2b9a008e90ea7a58c42562",
+      "_name": "bear_upper_tiger_bear_tigr_multicam_black",
+      "_parent": "5cc0868e14c02e000c6bea68",
+      "_type": "Item",
+      "_props": {
+        "AvailableAsDefault": false,
+        "Description": "DeafaultBearBody",
+        "Name": "DeafaultBearBody",
+        "ProfileVersions": [],
+        "ProfileVersionsIgnoresSide": [
+          "eod_tue_edition",
+          "unheard_edition",
+          "unheard_steam_edition"
+        ],
+        "ShopCustomizationUrl": "",
+        "ShortName": "DeafaultBearBody",
+        "Side": [
+          "Bear"
+        ],
+        "BodyPart": "Body",
+        "IntegratedArmorVest": false,
+        "Prefab": {
+          "path": "assets/content/characters/retexture_gear_and_clothing/bear_tigr_multicam_black.bundle",
+          "rcid": ""
+        },
+        "WatchPosition": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "WatchPrefab": {
+          "path": "",
+          "rcid": ""
+        },
+        "WatchRotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "_proto": "5cc0858d14c02e000c6bea66"
+    },
+    {
+      "_id": "6b2b9a00b61c8e08504ee592",
+      "_name": "bear_hands_tiger_bear_tigr_multicam_black",
+      "_parent": "5cc086a314c02e000c6bea69",
+      "_type": "Item",
+      "_props": {
+        "AvailableAsDefault": false,
+        "Description": "DefaultBearHands",
+        "Name": "DefaultBearHands",
+        "ProfileVersions": [],
+        "ProfileVersionsIgnoresSide": [
+          "eod_tue_edition",
+          "unheard_edition",
+          "unheard_steam_edition"
+        ],
+        "ShopCustomizationUrl": "",
+        "ShortName": "DefaultBearHands",
+        "Side": [
+          "Bear"
+        ],
+        "BodyPart": "Hands",
+        "IntegratedArmorVest": false,
+        "Prefab": {
+          "path": "assets/content/hands/retexture_gear_and_clothing/bear_tigr_multicam_black_arms.bundle",
+          "rcid": ""
+        },
+        "WatchPosition": {
+          "x": -0.04393,
+          "y": 0.00112,
+          "z": 0.04387
+        },
+        "WatchPrefab": {
+          "path": "assets/content/hands/bear/bear_watch.bundle",
+          "rcid": ""
+        },
+        "WatchRotation": {
+          "x": -12.87897,
+          "y": -7.947479,
+          "z": 6.991665
+        }
+      },
+      "_proto": "5cc0876314c02e000c6bea6b"
+    }
+  ],
+  "traderOffer": {
+    "tid": "5ac3b934156ae10c4430e83c",
+    "isActive": true,
+    "isHiddenInPVE": false,
+    "externalObtain": false,
+    "internalObtain": true,
+    "requirements": {
+      "loyaltyLevel": 3,
+      "profileLevel": 30,
+      "standing": 0,
+      "skillRequirements": [],
+      "questRequirements": [],
+      "achievementRequirements": [],
+      "itemRequirements": [
+        {
+          "id": null,
+          "count": 2800000,
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "onlyFunctional": true,
+          "type": "ItemRequirement"
+        }
+      ],
+      "requiredTid": "5ac3b934156ae10c4430e83c",
+      "prestigeLevel": 0
+    },
+    "_id": "6b2b9a00016115b066926bd7",
+    "suiteId": "6b2b9a00f49bacc013502faf"
+  }
+}

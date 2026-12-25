@@ -1,0 +1,310 @@
+{
+  "name": "Atlant Armour Titan Aramid helmet (MultiCam Black)",
+  "shortName": "Titan Aramid",
+  "description": "The Titan Aramid ballistic helmet in the form factor copying the Crye Precision AirFrame helmet. Made entirely of aramid, providing an optimal balance between protection and mobility. Equipped with accessory rails and a mount for additional devices. Manufactured by Atlant Armour. MultiCam Black version.",
+  "handbookCategory": "5b47574386f77428ca22b330",
+  "handbookPrice": 4373,
+  "fleaPrice": 6560,
+  "copyOf": "69ce70df606696c00301a760",
+  "item": {
+    "_id": "6b2df0002a3df03acff39c1c",
+    "_name": "item_equipment_helmet_atlant_armor_titan_multicam_bp03_titan_aramid_multicam_black",
+    "_parent": "6ae86466726040b858086332",
+    "_type": "Item",
+    "_props": {
+      "Grids": [],
+      "Slots": [
+        {
+          "_name": "mod_nvg",
+          "_id": "6b2df00059fd33d42050d552",
+          "_parent": "6b2df0002a3df03acff39c1c",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5c0558060db834001b735271",
+                  "5a16b8a9fcdbcb00165aa6ca",
+                  "689b8883b49f27df1c0873f8",
+                  "689dbded6c7e684817080c29"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_isPlateSlot": false,
+          "_isPatronSlot": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_mount",
+          "_id": "6b2df000de1d5b4bebc16e11",
+          "_parent": "6b2df0002a3df03acff39c1c",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5a398b75c4a282000a51a266",
+                  "5a398ab9c4a282000c5a9842"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_isPlateSlot": false,
+          "_isPatronSlot": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "Helmet_top",
+          "_id": "6b2df000344ec3527c5562ac",
+          "_parent": "6b2df0002a3df03acff39c1c",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "657f9897f4c82973640b235e"
+                ],
+                "Plate": "657f9897f4c82973640b235e",
+                "armorColliders": [
+                  "ParietalHead"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false,
+                "locked": true
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": true,
+          "_isPlateSlot": true,
+          "_isPatronSlot": false,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Helmet_back",
+          "_id": "6b2df0009c2150657383fa49",
+          "_parent": "6b2df0002a3df03acff39c1c",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "657f98fbada5fadd1f07a585"
+                ],
+                "Plate": "657f98fbada5fadd1f07a585",
+                "armorColliders": [
+                  "BackHead"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false,
+                "locked": true
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": true,
+          "_isPlateSlot": true,
+          "_isPatronSlot": false,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "mod_equipment_001",
+          "_id": "6b2df000170d5a353fff683f",
+          "_parent": "6b2df0002a3df03acff39c1c",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5c178a942e22164bef5ceca3",
+                  "69caa20ff3190e7dfe0c197f",
+                  "69cbd3188eeaa243ed09710e",
+                  "69cbd33bc293038df7002951",
+                  "69cbd35600ebef208805cc04",
+                  "5c1793902e221602b21d3de2",
+                  "69caa229512d14715e0fccdf",
+                  "69cbd32a05c5beb41b0781b3",
+                  "69cbd346d0e5ec2c8a0429c2",
+                  "69cbd36d8eeaa243ed097112"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_isPlateSlot": false,
+          "_isPatronSlot": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        }
+      ],
+      "AnimationVariantsNumber": 0,
+      "BackgroundColor": "default",
+      "CanRequireOnRagfair": false,
+      "CanSellOnRagfair": false,
+      "ConflictingItems": [
+        "657089638db3adca1009f4ca",
+        "67a4b71ad3228756b6088ee2",
+        "67a5c5b6dfdf568c9009af66",
+        "67a5c5df782ce4655104db14",
+        "67a5c5f37f52620c5b05b4d6",
+        "67a5c6068fcd9fb73f0752cf",
+        "67a5c61c7f52620c5b05b4d8",
+        "67a5c657782ce4655104db16",
+        "688b3bfa1ed594eccd0c45ee",
+        "6936ff8734029a096c06f95a",
+        "68d54d0525ac8590a8075ac3",
+        "68a9a15d73d52d47830759c9",
+        "68a9a04373d52d47830759c7",
+        "68a9a1223e1ee5a70504c126",
+        "68a9a0b01696fb8c1e0ee9cc",
+        "60a7ad3a0c5cb24b0134664a",
+        "60a7ad2a2198820d95707a2e",
+        "5bd071d786f7747e707b93a3",
+        "5bd0716d86f774171822ef4b",
+        "5bd06f5d86f77427101ad47c",
+        "62a09e08de7ac81993580532",
+        "6176a48d732a664031271438",
+        "6176a40f0b8c0312ac75a3d3",
+        "5b432b2f5acfc4771e1c6622",
+        "5b432b6c5acfc4001a599bf0",
+        "676029a6bdead929d40bc368",
+        "676029ca2749de558a0b7e67",
+        "676029e22749de558a0b7e69",
+        "676029f997f19b78f00a0197",
+        "67602a0f97f19b78f00a0199",
+        "67602a23c8e72a73250de737",
+        "67602a39c8e72a73250de739"
+      ],
+      "Description": "item_equipment_helmet_atlant_armor_titan_multicam_bp03",
+      "DiscardLimit": -1,
+      "DiscardingBlock": false,
+      "ExamineExperience": 4,
+      "ExamineTime": 1,
+      "ExaminedByDefault": true,
+      "ExtraSizeDown": 0,
+      "ExtraSizeForceAdd": false,
+      "ExtraSizeLeft": 0,
+      "ExtraSizeRight": 0,
+      "ExtraSizeUp": 0,
+      "Height": 2,
+      "HideEntrails": false,
+      "InsuranceDisabled": false,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsLockedafterEquip": false,
+      "IsNotDeletableFromQuestStashAfterQuestComplete": false,
+      "IsSecretExitRequirement": false,
+      "IsSpecialSlotOnly": false,
+      "IsUnbuyable": false,
+      "IsUndiscardable": false,
+      "IsUngivable": false,
+      "IsUnremovable": false,
+      "IsUnsaleable": false,
+      "ItemSound": "gear_helmet",
+      "LeftHandItem": false,
+      "LootExperience": 20,
+      "MergesWithChildren": true,
+      "Name": "item_equipment_helmet_atlant_armor_titan_multicam_bp03",
+      "NotShownInSlot": false,
+      "Prefab": {
+        "path": "assets/content/items/retexture_gear_and_clothing/helmet_atlant_armor_titan_multicam_black/item_equipment_helmet_atlant_armor_titan_multicam_black.bundle",
+        "rcid": ""
+      },
+      "QuestItem": false,
+      "QuestStashMaxCount": 0,
+      "RagFairCommissionModifier": 1,
+      "RagfairLevelToTrade": 0,
+      "RarityPvE": "Not_exist",
+      "RepairCost": 626,
+      "RepairSpeed": 10,
+      "ShortName": "item_equipment_helmet_atlant_armor_titan_multicam_bp03",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "Unlootable": false,
+      "UnlootableFromSide": [],
+      "UnlootableFromSlot": "FirstPrimaryWeapon",
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "Weight": 1.58,
+      "Width": 2,
+      "CanPutIntoDuringTheRaid": true,
+      "CantRemoveFromSlotsDuringRaid": [],
+      "ForbidMissingVitalParts": false,
+      "ForbidNonEmptyContainers": false,
+      "BlocksEarpiece": false,
+      "BlocksEyewear": false,
+      "BlocksFaceCover": false,
+      "BlocksHeadwear": false,
+      "ArmorMaterial": "Combined",
+      "ArmorType": "Light",
+      "BlindnessProtection": 0,
+      "BluntThroughput": 0.1314,
+      "DeafStrength": "None",
+      "Durability": 0,
+      "FaceShieldComponent": false,
+      "FaceShieldMask": "NoMask",
+      "HasHinge": false,
+      "Indestructibility": 0.9,
+      "MaterialType": "Helmet",
+      "MaxDurability": 0,
+      "MetascoreGroup": "Defence",
+      "RicochetParams": {
+        "x": 0.9,
+        "y": 0.5,
+        "z": 75
+      },
+      "armorClass": "0",
+      "armorColliders": [],
+      "armorPlateColliders": [],
+      "mousePenalty": 0,
+      "speedPenaltyPercent": 0,
+      "weaponErgonomicPenalty": -2
+    },
+    "_proto": "5645bc214bdc2d363b8b4571"
+  },
+  "preset": {
+    "_id": "6b2df000ded160bc5063049b",
+    "_type": "Preset",
+    "_changeWeaponName": false,
+    "_name": "Atlant Armour Titan Aramid helmet (MultiCam Black)",
+    "_parent": "6b2df00012fa4bde17dec098",
+    "_items": [
+      {
+        "_id": "6b2df00012fa4bde17dec098",
+        "_tpl": "6b2df0002a3df03acff39c1c"
+      },
+      {
+        "_id": "6b2df000f59ed9689853d7b9",
+        "_tpl": "657f9897f4c82973640b235e",
+        "parentId": "6b2df00012fa4bde17dec098",
+        "slotId": "Helmet_top"
+      },
+      {
+        "_id": "6b2df00059a95a2780839a38",
+        "_tpl": "657f98fbada5fadd1f07a585",
+        "parentId": "6b2df00012fa4bde17dec098",
+        "slotId": "Helmet_back"
+      }
+    ],
+    "_encyclopedia": "6b2df0002a3df03acff39c1c"
+  },
+  "traderOffers": [
+    {
+      "trader": "5935c25fb3acc3127c3d8cd9",
+      "loyaltyLevel": 4,
+      "cost": [
+        {
+          "type": "ItemRequirement",
+          "count": 1055.99,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ],
+      "stock": 610000,
+      "buyLimit": 2
+    }
+  ]
+}
