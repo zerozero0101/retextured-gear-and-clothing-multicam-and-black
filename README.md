@@ -52,33 +52,33 @@ LL is the loyalty level you need with the trader. No offer needs a quest. Most p
 | Item | Sold |
 |---|---|
 | 6B43 Zabralo-Sh body armor (MultiCam Black) | Prapor LL4: 2 x Topographic survey maps + 1 x Phase control relay, 3 per restock, without its plates; Ref LL4: 187.53 GP coins, 1 per restock |
-| 6B45 armored rig (Assault, MultiCam Black) | flea; Prapor LL4: 114,999 roubles, 2 per restock, without its plates |
-| 6B45 body armor (MultiCam Black) | flea; Prapor LL4: 10 dogtags of level 40+, 1 per restock; Prapor LL4: 104,323 roubles, 2 per restock, without front and back plate |
+| 6B45 armored rig (Assault, MultiCam Black) | Flea Market; Prapor LL4: 114,999 roubles, 2 per restock, without its plates |
+| 6B45 body armor (MultiCam Black) | Flea Market; Prapor LL4: 10 dogtags of level 40+, 1 per restock; Prapor LL4: 104,323 roubles, 2 per restock, without front and back plate |
 | 6Sh118 raid backpack (MultiCam Black) | Prapor LL4: 1 x Cyclon rechargeable battery + 2 x Military gyrotachometer, 1 per restock |
-| Altyn helmet cover (MultiCam Black) | flea; Ragman LL4: 73,227 roubles, 3 per restock |
-| Altyn helmet face shield (MultiCam Black) | flea; Ragman LL4: 4 x Piece of plexiglass, 3 per restock; Ragman LL4: 6 dogtags of level 20+, 3 per restock |
+| Altyn helmet cover (MultiCam Black) | Flea Market; Ragman LL4: 73,227 roubles, 3 per restock |
+| Altyn helmet face shield (MultiCam Black) | Flea Market; Ragman LL4: 4 x Piece of plexiglass, 3 per restock; Ragman LL4: 6 dogtags of level 20+, 3 per restock |
 | Atlant Armour Titan Aramid helmet (MultiCam Black) | Peacekeeper LL4: 1,055.99 dollars, 2 per restock |
-| BNTI Gzhel-K body armor (MultiCam Black) | flea; Ragman LL4: 104,323 roubles, 2 per restock |
-| BlackRock chest rig (Black) | flea; Ragman LL4: 56,573 roubles, 6 per restock |
-| BlackRock chest rig (MultiCam Black) | flea; Ragman LL4: 56,573 roubles, 6 per restock |
-| CQC Osprey MK4A plate carrier (Protection, MultiCam Black) | flea; Peacekeeper LL4: 3 x SAS drive, 1 per restock |
-| Diamond Age Bastion helmet (MultiCam Black) | flea; Ragman LL3: 82,768 roubles, 2 per restock |
+| BNTI Gzhel-K body armor (MultiCam Black) | Flea Market; Ragman LL4: 104,323 roubles, 2 per restock |
+| BlackRock chest rig (Black) | Flea Market; Ragman LL4: 56,573 roubles, 6 per restock |
+| BlackRock chest rig (MultiCam Black) | Flea Market; Ragman LL4: 56,573 roubles, 6 per restock |
+| CQC Osprey MK4A plate carrier (Protection, MultiCam Black) | Flea Market; Peacekeeper LL4: 3 x SAS drive, 1 per restock |
+| Diamond Age Bastion helmet (MultiCam Black) | Flea Market; Ragman LL3: 82,768 roubles, 2 per restock |
 | Galvion Caiman Hybrid Ballistic Applique (MultiCam Black) | Ref LL4: 12.6 GP coins, 2 per restock |
 | Galvion Caiman Hybrid Ballistic Mandible Guard (MultiCam Black) | Ref LL4: 6.29 GP coins, 2 per restock |
 | Galvion Caiman Hybrid helmet (MultiCam Black) | Ref LL4: 16.25 GP coins, 2 per restock |
 | HighCom Striker ULACH IIIA helmet (MultiCam Black) | Ref LL4: 28.85 GP coins, 2 per restock |
-| IOTV Gen4 body armor (Full Protection Kit, MultiCam Black) | flea; Ragman LL4: 1 x VPX Flash Storage Module, 2 per restock, without its plates |
-| IOTV Gen4 body armor (High Mobility Kit, MultiCam Black) | flea; Ragman LL4: 316,500 roubles, 2 per restock |
+| IOTV Gen4 body armor (Full Protection Kit, MultiCam Black) | Flea Market; Ragman LL4: 1 x VPX Flash Storage Module, 2 per restock, without its plates |
+| IOTV Gen4 body armor (High Mobility Kit, MultiCam Black) | Flea Market; Ragman LL4: 316,500 roubles, 2 per restock |
 | Mystery Ranch Blackjack 50 backpack (MultiCam Black) | Ragman LL4: 1 x VPX Flash Storage Module, 1 per restock |
-| NPP KlASS Condor glasses (Black) | flea; Prapor LL4: 21,216 roubles, 2 per restock |
-| Peltor ComTac VI headset (MultiCam Black) | flea |
-| Shemagh (Black), model of the Green | flea; Ragman LL4: 5,919 roubles, 10 per restock |
-| Shemagh (MultiCam Black), model of the Green | flea; Ragman LL4: 5,919 roubles, 10 per restock |
-| Shemagh (Black), model of the Tan | flea; Ragman LL4: 5,616 roubles, 7 per restock |
-| Shemagh (MultiCam Black), model of the Tan | flea; Ragman LL4: 5,616 roubles, 7 per restock |
-| Stich Profi Stich Defense mod.2 plate carrier (Black) | flea |
-| Tactical fleece beanie (Black) | flea; Ragman LL4: 1 x Construction measuring tape, 4 per restock; Ragman LL4: 6,269 roubles, 10 per restock |
-| Tactical fleece beanie (MultiCam Black) | flea; Ragman LL4: 1 x Construction measuring tape, 4 per restock; Ragman LL4: 6,269 roubles, 10 per restock |
+| NPP KlASS Condor glasses (Black) | Flea Market; Prapor LL4: 21,216 roubles, 2 per restock |
+| Peltor ComTac VI headset (MultiCam Black) | Flea Market |
+| Shemagh (Black), model of the Green | Flea Market; Ragman LL4: 5,919 roubles, 10 per restock |
+| Shemagh (MultiCam Black), model of the Green | Flea Market; Ragman LL4: 5,919 roubles, 10 per restock |
+| Shemagh (Black), model of the Tan | Flea Market; Ragman LL4: 5,616 roubles, 7 per restock |
+| Shemagh (MultiCam Black), model of the Tan | Flea Market; Ragman LL4: 5,616 roubles, 7 per restock |
+| Stich Profi Stich Defense mod.2 plate carrier (Black) | Flea Market |
+| Tactical fleece beanie (Black) | Flea Market; Ragman LL4: 1 x Construction measuring tape, 4 per restock; Ragman LL4: 6,269 roubles, 10 per restock |
+| Tactical fleece beanie (MultiCam Black) | Flea Market; Ragman LL4: 1 x Construction measuring tape, 4 per restock; Ragman LL4: 6,269 roubles, 10 per restock |
 | Tasmanian Tiger Trooper 35 backpack (MultiCam Black) | Ragman LL4: 2 x Can of condensed milk + 1 x Pack of milk, 2 per restock |
 
 ## Where to get the clothing
