@@ -1,11 +1,11 @@
 """Write the JSON file of a piece of gear or clothing, as a copy of an SPT item with its own ids, name and model.
 
     python tools/make_item.py gear --spt E:\\SPT --source <item id> --key <key> --name "..." --bundle <bundle key> [--replace OLD=NEW]
-        [--flea-price <roubles>] [--trader-offer <trader id>:<loyalty level>:<price>:<RUB|USD|EUR>:<stock>:<buy limit>] [--copy-offers <loyalty level>|original] [--set <property>=<JSON value>]
-    python tools/make_item.py clothing --spt E:\\SPT --source <suite id> --key <key> --name "..." --bundle <bundle key> [--arms <bundle key>] [--both-sides]
+        [--flea-price <roubles>] [--trader-offer <trader id>:<loyalty level>:<price>:<RUB|USD|EUR|GP>:<stock>:<buy limit>] [--copy-offers <loyalty level>|original] [--set <property>=<JSON value>]
+    python tools/make_item.py clothing --spt E:\\SPT --source <suite id> --key <key> --name "..." --bundle <bundle key> [--arms <bundle key>] [--both-sides] [--model <model id>]
         [--copy-suit-offer [--no-standing] | --suit-offer <trader id>:<player level>:<loyalty level>:<roubles>]
 
---replace changes the description, --add adds a sentence to it. --copy-offers copies all offers traders have for the original, at that loyalty level or at their own.
+--model takes another model for the same body part, for models without a suite of their own, such as a boss's pants. --replace changes the description, --add adds a sentence to it. --copy-offers copies all offers traders have for the original, at that loyalty level or at their own.
 --skip-offer leaves out those that ask for this item. --flea-price also allows an item on the flea that SPT keeps off it. Ids are made from --key: never change a key, profiles store the ids. Reads SPT's own
 files only, so changes made by other mods are not in the copy.
 """
@@ -14,7 +14,7 @@ import hashlib
 import json
 import os
 
-CURRENCIES = {"RUB": "5449016a4bdc2d6f028b456f", "USD": "5696686a4bdc2da3298b456a", "EUR": "569668774bdc2da2298b4568"}
+CURRENCIES = {"RUB": "5449016a4bdc2d6f028b456f", "USD": "5696686a4bdc2da3298b456a", "EUR": "569668774bdc2da2298b4568", "GP": "5d235b4d86f7742e017bc88a"}
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
@@ -176,11 +176,13 @@ def clothing(args, load, texts):
     parts = [("Body", "clothing", args.bundle), ("Hands", "hands", args.arms)] if args.arms else [("Feet", "clothing", args.bundle)]
     models = []
     for part, kind, bundle in parts:
-        model = copy(suite["_props"][part], kind)
+        model = copy(args.model or suite["_props"][part], kind)
+        if model["_props"]["BodyPart"] != part:
+            raise SystemExit(f"{args.model} is not a model for {part}")
         model["_props"]["Prefab"] = {"path": bundle, "rcid": ""}
         suite["_props"][part] = model["_id"]
         models.append(model)
-    data = {"name": args.name, "description": texts[f"{args.source} Description"], "suite": suite, "models": models}
+    data = {"name": args.name, "description": args.description or texts[f"{args.source} Description"], "suite": suite, "models": models}
     if args.copy_suit_offer or args.suit_offer:
         data["traderOffer"] = suit_offer(args, load, suite)
     return data
@@ -196,6 +198,8 @@ def main(argv=None):
     ap.add_argument("--bundle", required=True)
     ap.add_argument("--arms")
     ap.add_argument("--both-sides", action="store_true")
+    ap.add_argument("--model")
+    ap.add_argument("--description", help="for clothing, instead of the original's")
     ap.add_argument("--copy-suit-offer", action="store_true")
     ap.add_argument("--no-standing", action="store_true", help="with --copy-suit-offer: drop the standing, the trader's loyalty level already asks for more")
     ap.add_argument("--suit-offer")

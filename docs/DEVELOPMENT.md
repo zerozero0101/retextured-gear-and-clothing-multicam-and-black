@@ -16,10 +16,11 @@ The stats come from the original at the time a file was made and don't follow la
 - 6B45 armored rig (Assault): its orange front strap is dark olive drab.
 - Plain black on the BlackRock, shemaghs and beanie has the cloth colour of the Azimut SS Zhuk chest harness (Black).
 - Plain black on the backpacks and vests (Blackjack 50, Trooper 35, 6Sh118, CPC MOD.1, 6B45, Stich Defense mod.2, Osprey MK4A) has the cloth, straps, shine and material values of the Oakley Mechanism backpack (Black). Folds, wear and stitches are the original's. Buckles are darker than the straps.
-- Black vests: straps with a warm colour keep it, darker. Buckles have the black of the CPC MOD.1's inner rubber. Magazines, radios and other attached gear keep the original look.
+- Black vests: straps with a warm colour keep it, darker. Buckles have the black of the CPC MOD.1's inner rubber. Magazines, radios and other attached gear keep the original look, except the magazines of the Stich Defense mod.2, which have the colour and shine of those on the original CPC MOD.1.
 - CPC MOD.1 in MultiCam Black: the print also covers the straps.
 - Velcro patches on the clothing and the helmets are plain, never camo.
 - GPNVG-18: the black of the L3Harris PVS-31A, with its white phosphor colour for the image and the glow. The front lenses are new domes with the glass of the Vudu scope's rear lens in other colours. `NoiseIntensity` is 0.015 (original 0.02) and `MaskSize` 1.1 (original 0.99).
+- PVS-31A (Red Fiction): the original with its lens paint in red on both sides, the same glass domes on the front lenses in red, and a red light. The image colour is the original's. `NoiseIntensity` is 0.015 (original 0.02) and `MaskSize` 1.435 (original 1.25), which halves the dark edge.
 - The shemaghs exist with the model of the Shemagh (Green), `shemagh_1`, and that of the Shemagh (Tan), `shemagh_2`.
 - Peltor ComTac VI: smaller print, on the coyote parts only. Condor glasses: only the green parts are black.
 
@@ -34,11 +35,13 @@ The stats come from the original at the time a file was made and don't follow la
 | Predator Upper MultiCam Black | Predator Upper | print on the camo, plain cloth dark grey, plain black velcro, right arm strap and left arm map band black |
 | Senezh MultiCam Black | Senezh (pants) | print on the camo, with the cloth of the TIGR; black boots |
 | Standard MultiCam Black | Standard (pants) | print on the camo, with the cloth of the Legionnaire pants; black boots, parts around the knee dark grey, straps, holster and belt in the strap colour of the Titan Aramid |
+| BOSS Jeans | the boss Glukhar's pants | whole model 10% darker; waist and hips reshaped to the player's body, waistband 2.7 cm higher |
 
 ## Prices that differ from the original
 
 - If the original has an offer in roubles and a barter, the copy has only the one in roubles. An offer from Ref doesn't count for this. The Altyn face shield keeps both of its barters.
 - GPNVG-18: without the original's three barters.
+- PVS-31A (Red Fiction): the offers of our GPNVG-18, set by hand. No trader sells the original.
 - ULACH: Ragman's offer (209,300 roubles) set by hand, next to the original's offer from Ref.
 - Predator Upper: without the standing the original asks for (`--no-standing`).
 - CPC MOD.1: Ragman's offer (314,700 roubles) set by hand, next to the original's offer from Ref.
@@ -54,11 +57,11 @@ The stats come from the original at the time a file was made and don't follow la
 
        python tools\make_item.py gear --spt C:\SPT --source 66b6295178bbc0200425f995 --key stich_defense_mod2_black --name "Stich Profi Stich Defense mod.2 plate carrier (Black)" --bundle assets/content/items/retexture_gear_and_clothing/rig_stich_defence_mod_2_black/item_equipment_rig_stich_defence_mod_2_black.bundle --replace "MultiCam camouflage version=Black version"
 
-Trader offers are optional: `--copy-offers <loyalty level>` takes those of the original (`original` instead of a number keeps their own levels), `--skip-offer <item id>` leaves out the ones that ask for that item, `--trader-offer <trader id>:<loyalty level>:<price>:<RUB|USD|EUR>:<stock>:<buy limit>` writes one by hand. In the file, `cost` lists what the trader asks for and `without` the slots that are empty in that offer. `--flea-price <roubles>` sets the flea price and allows the item on the flea. `--set <property>=<JSON>` gives the copy another value for a property of the original.
+Trader offers are optional: `--copy-offers <loyalty level>` takes those of the original (`original` instead of a number keeps their own levels), `--skip-offer <item id>` leaves out the ones that ask for that item, `--trader-offer <trader id>:<loyalty level>:<price>:<RUB|USD|EUR|GP>:<stock>:<buy limit>` writes one by hand. In the file, `cost` lists what the trader asks for and `without` the slots that are empty in that offer. `--flea-price <roubles>` sets the flea price and allows the item on the flea. `--set <property>=<JSON>` gives the copy another value for a property of the original.
 
 `tools\make_multicam_black_items.py` writes the files of most MultiCam Black pieces.
 
-For clothing, `--suit-offer <trader id>:<player level>:<loyalty level>:<roubles>` or `--copy-suit-offer` writes `traderOffer`. `--no-standing` leaves out the standing of a copied offer.
+For clothing, `--suit-offer <trader id>:<player level>:<loyalty level>:<roubles>` or `--copy-suit-offer` writes `traderOffer`. `--no-standing` leaves out the standing of a copied offer. `--model <id>` gives the copy the model of other clothing, for example a boss's, and `--description` another description.
 
 Ids are made from `--key`. Never change those, profiles store the ids.
 
@@ -69,9 +72,11 @@ Ids are made from `--key`. Never change those, profiles store the ids.
     python tools\build_multicam_black_bundles.py --spt C:\SPT
     python tools\build_texture_bundles.py --spt C:\SPT
     python tools\build_gpnvg_bundle.py --spt C:\SPT
+    python tools\build_pvs31a_bundle.py --spt C:\SPT
     python tools\build_rifleman_bundle.py --spt C:\SPT
     python tools\build_usec_bundles.py --spt C:\SPT
     python tools\build_instructor_bundles.py --spt C:\SPT
+    python tools\build_boss_jeans_bundle.py --spt C:\SPT
 
 The Python commands need UnityPy, Pillow, numpy and scipy. They write `dist\bundles` and `dist\bundles.json`.
 
@@ -111,6 +116,7 @@ There is no config file. Edit or delete the piece's JSON file in `gear` or `clot
 | IOTV Gen4 body armor (Full Protection Kit, MultiCam Black) | `6b2df00015725b325ffc9e31` | IOTV Gen4 body armor (Full Protection Kit, MultiCam) |
 | IOTV Gen4 body armor (High Mobility Kit, MultiCam Black) | `6b2df0003ccb3d816b04e60b` | IOTV Gen4 body armor (High Mobility Kit, MultiCam) |
 | L3Harris GPNVG-18 night vision goggles (Black) | `6b2df000cbc3c1b327aa69f4` | L3Harris GPNVG-18 night vision goggles |
+| L3Harris PVS-31A (Red Fiction) | `6b2df00082d4f5899830b24c` | L3Harris PVS-31A night vision goggles |
 | Mystery Ranch Blackjack 50 backpack (Black) | `6b2df00058b2cc58b7a23bbb` | Mystery Ranch Blackjack 50 backpack (MultiCam) |
 | Mystery Ranch Blackjack 50 backpack (MultiCam Black) | `6b2df0001c33bbbabfc7a170` | Mystery Ranch Blackjack 50 backpack (MultiCam) |
 | NPP KlASS Condor glasses (Black) | `6b2df000742133a66519626a` | NPP KlASS Condor glasses |

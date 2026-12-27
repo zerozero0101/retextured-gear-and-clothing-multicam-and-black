@@ -10,6 +10,8 @@ import make_item
 from build_texture_bundles import PIECES, own_key
 
 RAGMAN = "5ac3b934156ae10c4430e83c"
+PEACEKEEPER = "5935c25fb3acc3127c3d8cd9"
+REF = "6617beeaa9cfa777ca915b7c"
 ALTYN_SHIELD = "5aa7e373e5b5b000137b76f0"
 MCB = "MultiCam Black"
 SLIM_DIARY = "590c651286f7741e566b6461"
@@ -53,6 +55,12 @@ GEAR = {
         "5c0558060db834001b735271", "L3Harris GPNVG-18 night vision goggles (Black)",
         ["--add", "Black version with white phosphor tubes.", "--set", 'Color={"r": 95, "g": 255, "b": 236, "a": 254}', "--set", "NoiseIntensity=0.015", "--set", "MaskSize=1.1"],
         OWN_LEVELS + [part for barter in ("59f32bb586f774757e1e8442", "5d1b376e86f774252519444e", "5c052fb986f7746b2101e909") for part in ("--skip-offer", barter)],
+    ),
+    # A request, not a real version. Noise and dark edge like the GPNVG-18 (Black). No trader sells the original: same offers as that one
+    "pvs31a_red": (
+        "689b889473ebd6871805edd6", "L3Harris PVS-31A (Red Fiction)",
+        ["--add", "Fictional version with red coated lenses.", "--set", "NoiseIntensity=0.015", "--set", "MaskSize=1.435"],
+        ["--trader-offer", f"{PEACEKEEPER}:4:1851.62:USD:610000:1", "--trader-offer", f"{REF}:3:71.29:GP:155000:2"],
     ),
 }
 # key: source, name, offer. The game sells clothing only to the sides it names, so the USEC pieces name both

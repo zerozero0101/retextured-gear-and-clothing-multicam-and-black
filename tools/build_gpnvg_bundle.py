@@ -87,7 +87,7 @@ def lens_axes(mesh, world):
     return axes
 
 
-def domes(axes):
+def domes(axes, radius=RADIUS):
     """Vertices, normals, tangents, brightness (black at the edge, as on the Vudu) and triangles of all lenses, in world space."""
     vertices, normals, tangents, light, triangles = [], [], [], [], []
     for base, axis in axes:
@@ -100,7 +100,7 @@ def domes(axes):
                 a = 2 * np.pi * i / SEGMENTS
                 out = side * np.cos(a) + up * np.sin(a)
                 tilt = np.radians(TILT) * ring ** 1.2
-                vertices.append(base + out * RADIUS * ring + axis * (EDGE + (APEX - EDGE) * (1 - ring ** 2)))
+                vertices.append(base + out * radius * ring + axis * (EDGE + (APEX - EDGE) * (1 - ring ** 2)))
                 normals.append(axis * np.cos(tilt) + out * np.sin(tilt))
                 tangents.append(side)
                 light.append(0 if ring == 1 else 255)
@@ -188,13 +188,14 @@ def add_object(env, original, path_id, data):
     return new
 
 
-def add_lens_material(env, spt):
+def add_lens_material(env, spt, key=KEY, renderers=(GLASS,), colours=LENS_COLOURS):
+    """A copy of the Vudu's glass as the second material of these renderers."""
     vudu = open_original(spt, VUDU)
     shader = by_name(vudu, "Shader")
     add_object(env, shader, SHADER_ID, shader.get_raw_data())
     material = next(o for o in vudu.objects if o.type.name == "Material" and o.peek_name().endswith("glass_LOD0"))
     tree = material.read_typetree()
-    tree["m_Name"] = f"{KEY}_front_lens"
+    tree["m_Name"] = f"{key}_front_lens"
     if tree["m_Shader"] != {"m_FileID": 0, "m_PathID": shader.path_id}:
         raise SystemExit("the Vudu's glass has another shader now")
     tree["m_Shader"] = {"m_FileID": 0, "m_PathID": SHADER_ID}
@@ -205,16 +206,16 @@ def add_lens_material(env, spt):
             wanted = there[value["m_Texture"]["m_FileID"] - 1].path
             value["m_Texture"]["m_FileID"] = [e.path for e in here].index(wanted) + 1
     for name, value in tree["m_SavedProperties"]["m_Colors"]:
-        if name in LENS_COLOURS:
-            value.update(zip("rgb", LENS_COLOURS[name]))
+        if name in colours:
+            value.update(zip("rgb", colours[name]))
     own = next(o for o in env.objects if o.type.name == "Material")
     add_object(env, own, LENS_ID, b"").save_typetree(tree)
 
-    game_object = next(o.path_id for o in env.objects if o.type.name == "GameObject" and o.peek_name() == GLASS)
+    game_objects = [o.path_id for o in env.objects if o.type.name == "GameObject" and o.peek_name() in renderers]
     for obj in env.objects:
         if obj.type.name == "MeshRenderer":
             renderer = obj.read_typetree()
-            if renderer["m_GameObject"]["m_PathID"] == game_object:
+            if renderer["m_GameObject"]["m_PathID"] in game_objects:
                 renderer["m_Materials"].append({"m_FileID": 0, "m_PathID": LENS_ID})
                 obj.save_typetree(renderer)
         elif obj.type.name == "AssetBundle":

@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.3.0
+
+New gear:
+
+- L3Harris PVS-31A (Red Fiction): a fictional version with red coated lenses and a red glow. The image stays white phosphor, with a little less noise and a thinner dark edge. Same traders and prices as the GPNVG-18 (Black).
+
+New clothing:
+
+- BOSS Jeans: Glukhar's jeans with holster and boots, fitted to the player's body and 10% darker. Ragman sells them at loyalty level 3 and level 30 for 2,000,000 roubles.
+
+New look:
+
+- Stich Defense mod.2 (Black): its magazines are now black.
+
 ## 1.2.0
 
 New gear:

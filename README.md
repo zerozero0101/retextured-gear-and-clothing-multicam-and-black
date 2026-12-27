@@ -1,6 +1,6 @@
 # Retextured Gear and Clothing - Multicam and Black
 
-A server mod for SPT 5.0 that adds 37 pieces of gear and 9 pieces of clothing in MultiCam Black and plain black.
+A server mod for SPT 5.0 that adds 38 pieces of gear and 10 pieces of clothing, mostly in MultiCam Black and plain black.
 
 **This mod is purely cosmetic and fictional. LARP to your heart's content and don't take it too seriously.**
 
@@ -45,6 +45,7 @@ It needs SPT 5.0.x and no other mods. To update, delete the old `RetextureGearAn
 - **For the player only.** No loot pool changes, no bot loadout changes.
 - **Helmet parts can be mixed.** A new helmet part fits wherever its original fits, and the new helmets take the original parts.
 - **White phosphor night vision.** The GPNVG-18 (Black) has a white phosphor image instead of green, with a little less noise and a thinner dark edge.
+- **Red lenses, just for fun.** The PVS-31A (Red Fiction) has red coated lenses and a red glow on the face. The image stays white phosphor, also with less noise and a thinner dark edge.
 - **Quests** that ask for an original item don't accept the copy.
 
 ## Where to get the gear
@@ -77,6 +78,7 @@ LL is the loyalty level you need with the trader. No offer needs a quest. Most p
 | IOTV Gen4 body armor (Full Protection Kit, MultiCam Black) | Flea Market; Ragman LL4: 1 x VPX Flash Storage Module, 2 per restock, without its plates |
 | IOTV Gen4 body armor (High Mobility Kit, MultiCam Black) | Flea Market; Ragman LL4: 316,500 roubles, 2 per restock |
 | L3Harris GPNVG-18 night vision goggles (Black) | Peacekeeper LL4: 1,851.62 dollars, 1 per restock; Ref LL3: 71.29 GP coins, 2 per restock |
+| L3Harris PVS-31A (Red Fiction) | Peacekeeper LL4: 1,851.62 dollars, 1 per restock; Ref LL3: 71.29 GP coins, 2 per restock |
 | Mystery Ranch Blackjack 50 backpack (Black) | Ragman LL4: 1 x VPX Flash Storage Module, 1 per restock |
 | Mystery Ranch Blackjack 50 backpack (MultiCam Black) | Ragman LL4: 1 x VPX Flash Storage Module, 1 per restock |
 | NPP KlASS Condor glasses (Black) | Flea Market; Prapor LL4: 21,216 roubles, 2 per restock |
@@ -105,6 +107,7 @@ Ragman sells all of it:
 | Senezh MultiCam Black | 3 | 30 | 2,000,000 roubles | |
 | Instructor II | 3 | 30 | 2,500,000 roubles | |
 | Rifleman-N | 3 | 30 | 2,000,000 roubles | |
+| BOSS Jeans | 3 | 30 | 2,000,000 roubles | |
 | Predator Upper MultiCam Black | 4 | 42 | 50,000 dollars | achievement Snowball |
 
 Clothing is available for either faction.

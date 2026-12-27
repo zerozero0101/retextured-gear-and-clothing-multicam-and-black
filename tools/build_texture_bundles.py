@@ -88,6 +88,7 @@ PIECES = {
 NAMED = {
     "stich_defense_mod2_black": OWN_GEAR + "rig_stich_defence_mod_2_black/item_equipment_rig_stich_defence_mod_2_black.bundle",  # named before the others
     "gpnvg18_black": OWN_GEAR + "gpnvg18_black/gpnvg18_black.bundle",  # made by build_gpnvg_bundle.py
+    "pvs31a_red": OWN_GEAR + "pvs31a_red/pvs31a_red.bundle",  # made by build_pvs31a_bundle.py
 }
 REPLACED = {"iotv_gen4_full_multicam_black": "iotv_gen4_textures_multicam_black", "iotv_gen4_mobility_multicam_black": "iotv_gen4_textures_multicam_black"}
 
