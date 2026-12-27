@@ -1,6 +1,6 @@
 # Retextured Gear and Clothing - Multicam and Black
 
-A server mod for SPT 5.0 that adds 34 pieces of gear and 9 pieces of clothing in MultiCam Black and plain black.
+A server mod for SPT 5.0 that adds 37 pieces of gear and 9 pieces of clothing in MultiCam Black and plain black.
 
 **This mod is purely cosmetic and fictional. LARP to your heart's content and don't take it too seriously.**
 
@@ -23,9 +23,9 @@ Below are some previews of the gear. The pictures are renders of the mod's model
 </details>
 
 <details>
-<summary>Headwear, headset and glasses</summary>
+<summary>Headwear, headset, night vision and glasses</summary>
 
-![Headwear, headset and glasses](docs/images/headwear.jpg)
+![Headwear, headset, night vision and glasses](docs/images/headwear.jpg)
 </details>
 
 <details>
@@ -44,6 +44,7 @@ It needs SPT 5.0.x and no other mods. To update, delete the old `RetextureGearAn
 
 - **For the player only.** No loot pool changes, no bot loadout changes.
 - **Helmet parts can be mixed.** A new helmet part fits wherever its original fits, and the new helmets take the original parts.
+- **White phosphor night vision.** The GPNVG-18 (Black) has a white phosphor image instead of green, with a little less noise and a thinner dark edge.
 - **Quests** that ask for an original item don't accept the copy.
 
 ## Where to get the gear
@@ -61,18 +62,21 @@ LL is the loyalty level you need with the trader. No offer needs a quest. Most p
 | Altyn helmet cover (MultiCam Black) | Flea Market; Ragman LL4: 73,227 roubles, 3 per restock |
 | Altyn helmet face shield (MultiCam Black) | Flea Market; Ragman LL4: 4 x Piece of plexiglass, 3 per restock; Ragman LL4: 6 dogtags of level 20+, 3 per restock |
 | Ars Arma CPC MOD.1 plate carrier (Black) | Flea Market; Ragman LL4: 314,700 roubles, 1 per restock; Ref LL4: 69.79 GP coins, 2 per restock |
+| Ars Arma CPC MOD.1 plate carrier (MultiCam Black) | Flea Market; Ragman LL4: 314,700 roubles, 1 per restock; Ref LL4: 69.79 GP coins, 2 per restock |
 | Atlant Armour Titan Aramid helmet (MultiCam Black) | Peacekeeper LL4: 1,055.99 dollars, 2 per restock |
 | BNTI Gzhel-K body armor (MultiCam Black) | Flea Market; Ragman LL4: 104,323 roubles, 2 per restock |
 | BlackRock chest rig (Black) | Flea Market; Ragman LL4: 56,573 roubles, 6 per restock |
 | BlackRock chest rig (MultiCam Black) | Flea Market; Ragman LL4: 56,573 roubles, 6 per restock |
+| CQC Osprey MK4A plate carrier (Protection, Black) | Flea Market; Peacekeeper LL4: 3 x SAS drive, 1 per restock |
 | CQC Osprey MK4A plate carrier (Protection, MultiCam Black) | Flea Market; Peacekeeper LL4: 3 x SAS drive, 1 per restock |
 | Diamond Age Bastion helmet (MultiCam Black) | Flea Market; Ragman LL3: 82,768 roubles, 2 per restock |
 | Galvion Caiman Hybrid Ballistic Applique (MultiCam Black) | Ref LL4: 12.6 GP coins, 2 per restock |
 | Galvion Caiman Hybrid Ballistic Mandible Guard (MultiCam Black) | Ref LL4: 6.29 GP coins, 2 per restock |
 | Galvion Caiman Hybrid helmet (MultiCam Black) | Ref LL4: 16.25 GP coins, 2 per restock |
-| HighCom Striker ULACH IIIA helmet (MultiCam Black) | Ref LL4: 28.85 GP coins, 2 per restock |
+| HighCom Striker ULACH IIIA helmet (MultiCam Black) | Ragman LL4: 209,300 roubles, 2 per restock; Ref LL4: 28.85 GP coins, 2 per restock |
 | IOTV Gen4 body armor (Full Protection Kit, MultiCam Black) | Flea Market; Ragman LL4: 1 x VPX Flash Storage Module, 2 per restock, without its plates |
 | IOTV Gen4 body armor (High Mobility Kit, MultiCam Black) | Flea Market; Ragman LL4: 316,500 roubles, 2 per restock |
+| L3Harris GPNVG-18 night vision goggles (Black) | Peacekeeper LL4: 1,851.62 dollars, 1 per restock; Ref LL3: 71.29 GP coins, 2 per restock |
 | Mystery Ranch Blackjack 50 backpack (Black) | Ragman LL4: 1 x VPX Flash Storage Module, 1 per restock |
 | Mystery Ranch Blackjack 50 backpack (MultiCam Black) | Ragman LL4: 1 x VPX Flash Storage Module, 1 per restock |
 | NPP KlASS Condor glasses (Black) | Flea Market; Prapor LL4: 21,216 roubles, 2 per restock |
@@ -93,17 +97,17 @@ Ragman sells all of it:
 
 | Clothing | Loyalty level | Player level | Price | Also needs |
 |---|---|---|---|---|
-| USEC Legionnaire MultiCam Black | 3 | 30 | 2,500,000 roubles | |
-| USEC Standard MultiCam Black | 3 | 30 | 2,000,000 roubles | |
-| USEC Darkstone | 3 | 30 | 2,500,000 roubles | |
-| USEC K5 | 3 | 30 | 2,000,000 roubles | |
-| BEAR TIGR MultiCam Black | 3 | 30 | 2,800,000 roubles | |
-| BEAR Senezh MultiCam Black | 3 | 30 | 2,000,000 roubles | |
-| BEAR Instructor II | 3 | 30 | 2,500,000 roubles | |
-| BEAR Rifleman-N | 3 | 30 | 2,000,000 roubles | |
-| Predator Upper MultiCam Black | 4 | 42 | 50,000 dollars | standing 0.6, achievement Snowball (all as the original) |
+| Legionnaire MultiCam Black | 3 | 30 | 2,500,000 roubles | |
+| Standard MultiCam Black | 3 | 30 | 2,000,000 roubles | |
+| Darkstone | 3 | 30 | 2,500,000 roubles | |
+| K5 | 3 | 30 | 2,000,000 roubles | |
+| TIGR MultiCam Black | 3 | 30 | 2,800,000 roubles | |
+| Senezh MultiCam Black | 3 | 30 | 2,000,000 roubles | |
+| Instructor II | 3 | 30 | 2,500,000 roubles | |
+| Rifleman-N | 3 | 30 | 2,000,000 roubles | |
+| Predator Upper MultiCam Black | 4 | 42 | 50,000 dollars | achievement Snowball |
 
-Clothing is available for either BEAR or USEC.
+Clothing is available for either faction.
 
 ## For developers
 
@@ -111,4 +115,4 @@ Clothing is available for either BEAR or USEC.
 
 ## License
 
-The code is under the [MIT license](LICENSE). The models and textures are based on game files of Escape from Tarkov, which belong to Battlestate Games, and are not covered by that license. This is a fan project without any connection to Battlestate Games or the SPT team.
+The code is under the [MIT license](LICENSE). The models and textures are based on game files that belong to Battlestate Games, and are not covered by that license. This is a fan project without any connection to Battlestate Games or the SPT team.

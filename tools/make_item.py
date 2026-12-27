@@ -1,9 +1,9 @@
 """Write the JSON file of a piece of gear or clothing, as a copy of an SPT item with its own ids, name and model.
 
     python tools/make_item.py gear --spt E:\\SPT --source <item id> --key <key> --name "..." --bundle <bundle key> [--replace OLD=NEW]
-        [--flea-price <roubles>] [--trader-offer <trader id>:<loyalty level>:<price>:<RUB|USD|EUR>:<stock>:<buy limit>] [--copy-offers <loyalty level>|original]
+        [--flea-price <roubles>] [--trader-offer <trader id>:<loyalty level>:<price>:<RUB|USD|EUR>:<stock>:<buy limit>] [--copy-offers <loyalty level>|original] [--set <property>=<JSON value>]
     python tools/make_item.py clothing --spt E:\\SPT --source <suite id> --key <key> --name "..." --bundle <bundle key> [--arms <bundle key>] [--both-sides]
-        [--copy-suit-offer | --suit-offer <trader id>:<player level>:<loyalty level>:<roubles>]
+        [--copy-suit-offer [--no-standing] | --suit-offer <trader id>:<player level>:<loyalty level>:<roubles>]
 
 --replace changes the description, --add adds a sentence to it. --copy-offers copies all offers traders have for the original, at that loyalty level or at their own.
 --skip-offer leaves out those that ask for this item. --flea-price also allows an item on the flea that SPT keeps off it. Ids are made from --key: never change a key, profiles store the ids. Reads SPT's own
@@ -102,6 +102,11 @@ def gear(args, load, texts):
 
     if args.flea_price:
         item["_props"]["CanSellOnRagfair"] = True
+    for change in args.set:
+        name, value = change.split("=", 1)
+        if name not in item["_props"]:
+            raise SystemExit(f"{args.source} has no {name}")
+        item["_props"][name] = json.loads(value)
 
     preset = next((p for p in load("globals.json")["ItemPresets"].values() if p.get("_encyclopedia") == args.source), None)
     if preset:
@@ -143,6 +148,8 @@ def suit_offer(args, load, suite):
         paths = [f"traders/{t}/suits.json" for t in os.listdir(traders) if os.path.exists(os.path.join(traders, t, "suits.json"))]
         # SPT lists some offers twice, with the same conditions
         offer = [offer for path in paths for offer in load(path) if offer["suiteId"] == args.source][-1]
+        if args.no_standing:
+            offer["requirements"]["standing"] = 0
     else:
         trader, level, loyalty, price = args.suit_offer.split(":")
         cost = {"id": None, "count": int(price), "_tpl": CURRENCIES["RUB"], "onlyFunctional": True, "type": "ItemRequirement"}
@@ -190,11 +197,13 @@ def main(argv=None):
     ap.add_argument("--arms")
     ap.add_argument("--both-sides", action="store_true")
     ap.add_argument("--copy-suit-offer", action="store_true")
+    ap.add_argument("--no-standing", action="store_true", help="with --copy-suit-offer: drop the standing, the trader's loyalty level already asks for more")
     ap.add_argument("--suit-offer")
     ap.add_argument("--replace", action="append", default=[])
     ap.add_argument("--add")
     ap.add_argument("--flea-price", type=int)
     ap.add_argument("--copy-offers")
+    ap.add_argument("--set", action="append", default=[], help="give the copy another value for a property of the original")
     ap.add_argument("--skip-offer", action="append", default=[])
     ap.add_argument("--trader-offer", action="append", default=[])
     args = ap.parse_args(argv)

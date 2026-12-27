@@ -1,5 +1,25 @@
 # Changelog
 
+## 1.2.0
+
+New gear:
+
+- L3Harris GPNVG-18 night vision goggles (Black): white phosphor image and glow, a little less noise, a thinner dark edge, and blue coated front lenses.
+- Ars Arma CPC MOD.1 plate carrier (MultiCam Black).
+- CQC Osprey MK4A plate carrier (Protection, Black).
+
+New looks:
+
+- Plain black is now the same black on the Blackjack 50, Trooper 35 and 6Sh118 backpacks, the CPC MOD.1, the 6B45 and the Stich Defense mod.2, with darker buckles. The gear attached to the vests keeps its original look.
+- Senezh and Standard MultiCam Black pants: better cloth, and a cleaner camo on the Standard.
+- Velcro is plain on the Legionnaire, TIGR and Predator uppers and on the Caiman helmet and its applique.
+- ComTac VI: smaller and denser camo.
+
+Traders:
+
+- HighCom Striker ULACH IIIA: Ragman now sells it for roubles too.
+- Predator Upper: no longer needs standing 0.6 with Ragman. Loyalty level 4, level 42 and the achievement Snowball stay.
+
 ## 1.1.0
 
 - 5 new pieces in plain black: Ars Arma CPC MOD.1 plate carrier, 6B45 body armor, and the Mystery Ranch Blackjack 50, Tasmanian Tiger Trooper 35 and 6Sh118 backpacks.
@@ -8,7 +28,7 @@
 
 ## 1.0.1
 
-- USEC can now wear the BEAR clothing too.
+- Either faction can now wear all of the clothing.
 
 ## 1.0.0
 

@@ -29,6 +29,9 @@ IOTV_TEXTURES = "assets/content/characters/character/vest/materials/item_equipme
 # gloss: wanted median of gloss texture x _Glossness
 CLOTH = {"_Specularness": 1.0, "_ReflectColor": 0.18, "_SpecVals": (1.1, 2.0), "fresnel": 0.7, "gloss": 31.5}  # First Spear Strandhogg
 TAKEDOWN = {"_Specularness": 1.25, "_Glossness": 1.0, "_ReflectColor": 0.34, "_SpecVals": (1.1, 2.0), "_DefVals": (0.85, 0.7)}  # Hazard 4 Takedown (Black), its complete material
+BLACK = {"_Specularness": 1.0, "_Glossness": 0.73, "_ReflectColor": 0.2, "_SpecVals": (1.1, 2.0), "_DefVals": (0.55, 0.7)}  # Oakley Mechanism (Black), its complete material: the standard black
+TIGR = {"_Specularness": 1.58, "_Glossness": 1.0, "_ReflectColor": 0.24, "_SpecVals": (1.1, 2.0), "_DefVals": (0.8, 0.7)}  # BEAR TIGR (top), its complete material
+LEGIONNAIRE_MC = {"_Specularness": 1.0, "_Glossness": 1.0, "_ReflectColor": 0.24, "_SpecVals": (1.1, 2.0), "_DefVals": (0.9, 0.7)}  # USEC Legionnaire MC (pants), its complete material
 HELMET = {"_ReflectColor": 0.27}  # less than light paint
 CLOTHING = {"_ReflectColor": 0.3}
 NOTHING = {}
@@ -51,12 +54,15 @@ PIECES = {
     "blackjack_50_multicam_black": (EQUIPMENT + "backpack_blackjack/item_equipment_backpack_blackjack.bundle", CLOTH, ()),
     "trooper_35_multicam_black": (EQUIPMENT + "backpack_trooper_35/item_equipment_backpack_trooper_35.bundle", CLOTH, ()),
     "6sh118_multicam_black": (EQUIPMENT + "backpack_6sh118/item_equipment_backpack_6sh118.bundle", CLOTH, ()),
-    # Plain black: textures, gloss textures and materials like the Takedown (Black)
-    "blackjack_50_black": (EQUIPMENT + "backpack_blackjack/item_equipment_backpack_blackjack.bundle", TAKEDOWN, ()),
-    "trooper_35_black": (EQUIPMENT + "backpack_trooper_35/item_equipment_backpack_trooper_35.bundle", TAKEDOWN, ()),
-    "6sh118_black": (EQUIPMENT + "backpack_6sh118/item_equipment_backpack_6sh118.bundle", TAKEDOWN, ()),
-    "6b45_black": (EQUIPMENT + "armor_6b45/item_equipment_armor_6b45.bundle", TAKEDOWN, ()),
-    "cpc_mod1_black": (EQUIPMENT + "rig_arscpc/cr_arscpc.bundle", TAKEDOWN, ()),
+    # Plain black: textures, gloss textures and materials like the Mechanism (BLACK) or the Takedown (Black)
+    "blackjack_50_black": (EQUIPMENT + "backpack_blackjack/item_equipment_backpack_blackjack.bundle", BLACK, ()),
+    "trooper_35_black": (EQUIPMENT + "backpack_trooper_35/item_equipment_backpack_trooper_35.bundle", BLACK, ()),
+    "6sh118_black": (EQUIPMENT + "backpack_6sh118/item_equipment_backpack_6sh118.bundle", BLACK, ()),
+    "6b45_black": (EQUIPMENT + "armor_6b45/item_equipment_armor_6b45.bundle", BLACK, ()),
+    "osprey_mk4a_p_black": (EQUIPMENT + "rig_custom_osprey_defence/item_equipment_rig_custom_osprey_defence.bundle", BLACK, ("tourniquet", "magazine")),
+    "stich_defense_mod2_black": (EQUIPMENT + "rig_stich_defence_mod_2/item_equipment_rig_stich_defence_mod_2.bundle", BLACK, ("item_equipment_rig_stich_defence_mod_3_patch",)),
+    "cpc_mod1_black": (EQUIPMENT + "rig_arscpc/cr_arscpc.bundle", BLACK, ()),
+    "cpc_mod1_multicam_black": (EQUIPMENT + "rig_arscpc/cr_arscpc.bundle", BLACK, ()),  # the black one with the print on its cloth and straps
     # Its shine is in the diffuse texture and very weak, so only the reflection is lowered: to the Strandhogg's and the Zhuk's
     "blackrock_multicam_black": (EQUIPMENT + "rig_blackrock/item_equipment_rig_blackrock.bundle", {"_ReflectColor": 0.18}, ()),
     "blackrock_black": (EQUIPMENT + "rig_blackrock/item_equipment_rig_blackrock.bundle", {"_ReflectColor": 0.44}, ()),
@@ -76,13 +82,19 @@ PIECES = {
     "bear_tigr_multicam_black_arms": (HANDS + "hands_bear_tiger/hands_bear_tiger.bundle", NOTHING, ()),
     "predator_multicam_black": (PREFABS + "top_boss_blackknight_quest.bundle", NOTHING, ()),  # skin has the same material
     "predator_multicam_black_arms": (HANDS + "hands_boss_blackknight_quest/hands_boss_blackknight_quest.skin.bundle", NOTHING, ()),
-    "bear_senezh_multicam_black": (PREFABS + "pants_bear_sso.bundle", CLOTHING, ()),
-    "usec_standard_multicam_black": (PREFABS + "pants_usec_cryeac.bundle", CLOTHING, ()),
+    "bear_senezh_multicam_black": (PREFABS + "pants_bear_sso.bundle", TIGR, ()),  # cloth redrawn like the BEAR TIGR: colour, normal and gloss
+    "usec_standard_multicam_black": (PREFABS + "pants_usec_cryeac.bundle", LEGIONNAIRE_MC, ()),  # cloth redrawn like the USEC Legionnaire MC pants: colour, normal and gloss
+}
+NAMED = {
+    "stich_defense_mod2_black": OWN_GEAR + "rig_stich_defence_mod_2_black/item_equipment_rig_stich_defence_mod_2_black.bundle",  # named before the others
+    "gpnvg18_black": OWN_GEAR + "gpnvg18_black/gpnvg18_black.bundle",  # made by build_gpnvg_bundle.py
 }
 REPLACED = {"iotv_gen4_full_multicam_black": "iotv_gen4_textures_multicam_black", "iotv_gen4_mobility_multicam_black": "iotv_gen4_textures_multicam_black"}
 
 
 def own_key(key):
+    if key in NAMED:
+        return NAMED[key]
     source = PIECES[key][0]
     if source.startswith(HANDS):
         return f"{OWN_HANDS}{key}{'.skin' if source.endswith('.skin.bundle') else ''}.bundle"
@@ -92,7 +104,7 @@ def own_key(key):
 
 
 def set_surface(tree, surface, gloss_median):
-    """Numbers only go down to the wanted ones, except for CLOTH and TAKEDOWN, which are complete materials."""
+    """Numbers only go down to the wanted ones, except for CLOTH, BLACK, TAKEDOWN, TIGR and LEGIONNAIRE_MC, which are complete materials."""
     saved = tree["m_SavedProperties"]
     floats, colours = dict(saved["m_Floats"]), dict(saved["m_Colors"])
     exact = "_DefVals" in surface

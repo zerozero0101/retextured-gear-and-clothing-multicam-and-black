@@ -19,6 +19,7 @@ OWN_LEVELS = ["--copy-offers", "original"]
 # key: source, name, change of the description, offers
 GEAR = {
     "osprey_mk4a_p_multicam_black": ("60a3c68c37ea821725773ef5", f"CQC Osprey MK4A plate carrier (Protection, {MCB})", ["--add", f"{MCB} version."], OFFERS),
+    "osprey_mk4a_p_black": ("60a3c68c37ea821725773ef5", "CQC Osprey MK4A plate carrier (Protection, Black)", ["--add", "Black version."], OFFERS),
     "6b43_multicam_black": ("545cdb794bdc2d3a198b456a", f"6B43 Zabralo-Sh body armor ({MCB})", ["--add", f"{MCB} version."], OFFERS),
     "6b45_assault_multicam_black": ("68948b118c57a8a52301d7ae", f"6B45 armored rig (Assault, {MCB})", ["--replace", f"EMR camouflage version={MCB} version"], OFFERS),
     "6b45_multicam_black": ("68948a95d8f2b85fb705e2a6", f"6B45 body armor ({MCB})", ["--add", f"{MCB} version."], OFFERS),
@@ -47,12 +48,18 @@ GEAR = {
     # No trader sells the original
     "comtac_6_multicam_black": ("66b5f6985891c84aab75ca76", f"Peltor ComTac VI headset ({MCB})", ["--replace", f"Coyote Brown version={MCB} version"], []),
     "condor_black": ("603409c80ca681766b6a0fb2", "NPP KlASS Condor glasses (Black)", ["--add", "Black version."], OWN_LEVELS + ["--skip-offer", SLIM_DIARY]),
+    # White phosphor like the PVS-31A, less noise, half the dark edge. Dollars and Ref only, without the three barters
+    "gpnvg18_black": (
+        "5c0558060db834001b735271", "L3Harris GPNVG-18 night vision goggles (Black)",
+        ["--add", "Black version with white phosphor tubes.", "--set", 'Color={"r": 95, "g": 255, "b": 236, "a": 254}', "--set", "NoiseIntensity=0.015", "--set", "MaskSize=1.1"],
+        OWN_LEVELS + [part for barter in ("59f32bb586f774757e1e8442", "5d1b376e86f774252519444e", "5c052fb986f7746b2101e909") for part in ("--skip-offer", barter)],
+    ),
 }
 # key: source, name, offer. The game sells clothing only to the sides it names, so the USEC pieces name both
 CLOTHING = {
     "usec_legionnaire_multicam_black": ("68dbb43cb59e2c0b7e08e4e1", f"USEC Legionnaire {MCB}", ["--both-sides", "--suit-offer", f"{RAGMAN}:30:3:2500000"]),
     "bear_tigr_multicam_black": ("5e9dcb8386f774054b6f79a9", f"BEAR TIGR {MCB}", ["--suit-offer", f"{RAGMAN}:30:3:2800000"]),
-    "predator_multicam_black": ("64ef3fa81a5f313cb144bf89", f"Predator Upper {MCB}", ["--copy-suit-offer"]),
+    "predator_multicam_black": ("64ef3fa81a5f313cb144bf89", f"Predator Upper {MCB}", ["--copy-suit-offer", "--no-standing"]),
     "bear_senezh_multicam_black": ("6945419bbea259180a06f6b2", f"BEAR Senezh {MCB}", ["--suit-offer", f"{RAGMAN}:30:3:2000000"]),
     "usec_standard_multicam_black": ("5cde9e957d6c8b0474535da7", f"USEC Standard {MCB}", ["--both-sides", "--suit-offer", f"{RAGMAN}:30:3:2000000"]),
 }

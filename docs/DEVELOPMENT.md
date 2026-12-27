@@ -14,26 +14,33 @@ The stats come from the original at the time a file was made and don't follow la
 
 - MultiCam Black is one drawn print (`tools\multicam_black.py`) with the colours of the game's First Spear Strandhogg plate carrier (MultiCam Black), 10% darker. Webbing, straps, velcro and hard parts are black.
 - 6B45 armored rig (Assault): its orange front strap is dark olive drab.
-- Plain black has the cloth colour of the Azimut SS Zhuk chest harness (Black), except for the next five.
-- 6B45 body armor, CPC MOD.1, Blackjack 50, Trooper 35 and 6Sh118 in plain black have the cloth colour, shine and material values of the Hazard 4 Takedown sling backpack (Black), 10% darker. The straps of the two vests have the strap colour of the Stich Defense mod.2 (Black), 10% darker. Buckles, rings and other hard parts are darker than the straps.
+- Plain black on the BlackRock, shemaghs and beanie has the cloth colour of the Azimut SS Zhuk chest harness (Black).
+- Plain black on the backpacks and vests (Blackjack 50, Trooper 35, 6Sh118, CPC MOD.1, 6B45, Stich Defense mod.2, Osprey MK4A) has the cloth, straps, shine and material values of the Oakley Mechanism backpack (Black). Folds, wear and stitches are the original's. Buckles are darker than the straps.
+- Black vests: straps with a warm colour keep it, darker. Buckles have the black of the CPC MOD.1's inner rubber. Magazines, radios and other attached gear keep the original look.
+- CPC MOD.1 in MultiCam Black: the print also covers the straps.
+- Velcro patches on the clothing and the helmets are plain, never camo.
+- GPNVG-18: the black of the L3Harris PVS-31A, with its white phosphor colour for the image and the glow. The front lenses are new domes with the glass of the Vudu scope's rear lens in other colours. `NoiseIntensity` is 0.015 (original 0.02) and `MaskSize` 1.1 (original 0.99).
 - The shemaghs exist with the model of the Shemagh (Green), `shemagh_1`, and that of the Shemagh (Tan), `shemagh_2`.
-- Peltor ComTac VI: print on the coyote parts only. Condor glasses: only the green parts are black.
+- Peltor ComTac VI: smaller print, on the coyote parts only. Condor glasses: only the green parts are black.
 
 | Clothing | Copy of | Look |
 |---|---|---|
-| BEAR Rifleman-N | BEAR Rifleman (pants) | olive cloth in the black of the BEAR Classic top, 5% darker; boots 15% darker |
-| BEAR Instructor II | BEAR Instructor (top) | green sleeves in the grey of its T-shirt, gloves 25% darker than that, blue of the watch in dark olive drab; also on the arms in first person |
-| USEC Darkstone | USEC Sandstone (top) | sand cloth in the black of the BEAR Classic top, 32% lighter, buttons and zipper darker; also on the arms in first person |
-| USEC K5 | USEC K4 (pants) | grey-blue cloth in the neutral black of BEAR Rifleman-N, brown shoe leather in the black of the toe cap |
-| USEC Legionnaire MultiCam Black | USEC Legionnaire Olive (top) | print on the camo, gloves in neutral black without the stains, lighter skin in their holes, back of the rolled sleeve dark grey |
-| BEAR TIGR MultiCam Black | BEAR TIGR (top) | print on the camo, plain cloth and green glove parts dark grey, the glove parts 15% darker than the cloth |
-| Predator Upper MultiCam Black | Predator Upper | print on the camo, plain cloth dark grey, right arm strap and left arm map band black |
-| BEAR Senezh MultiCam Black | BEAR Senezh (pants) | print on the camo, boots in the black of BEAR Standard |
-| USEC Standard MultiCam Black | USEC Standard (pants) | print on the camo, black boots, parts around the knee dark grey, straps, holster and belt in the strap colour of the Titan Aramid |
+| Rifleman-N | Rifleman (pants) | olive cloth in the black of the Classic top, 5% darker; boots 15% darker |
+| Instructor II | Instructor (top) | green sleeves in the grey of its T-shirt, gloves 25% darker than that, blue of the watch in dark olive drab; also on the arms in first person |
+| Darkstone | Sandstone (top) | sand cloth in the black of the Classic top, 32% lighter, buttons and zipper darker; also on the arms in first person |
+| K5 | K4 (pants) | grey-blue cloth in the neutral black of Rifleman-N, brown shoe leather in the black of the toe cap |
+| Legionnaire MultiCam Black | Legionnaire Olive (top) | print on the camo, plain black velcro, gloves in neutral black without the stains, lighter skin in their holes, back of the rolled sleeve dark grey |
+| TIGR MultiCam Black | TIGR (top) | print on the camo, plain cloth and green glove parts dark grey, the glove parts 15% darker than the cloth, grey velcro, dark zipper pull |
+| Predator Upper MultiCam Black | Predator Upper | print on the camo, plain cloth dark grey, plain black velcro, right arm strap and left arm map band black |
+| Senezh MultiCam Black | Senezh (pants) | print on the camo, with the cloth of the TIGR; black boots |
+| Standard MultiCam Black | Standard (pants) | print on the camo, with the cloth of the Legionnaire pants; black boots, parts around the knee dark grey, straps, holster and belt in the strap colour of the Titan Aramid |
 
 ## Prices that differ from the original
 
 - If the original has an offer in roubles and a barter, the copy has only the one in roubles. An offer from Ref doesn't count for this. The Altyn face shield keeps both of its barters.
+- GPNVG-18: without the original's three barters.
+- ULACH: Ragman's offer (209,300 roubles) set by hand, next to the original's offer from Ref.
+- Predator Upper: without the standing the original asks for (`--no-standing`).
 - CPC MOD.1: Ragman's offer (314,700 roubles) set by hand, next to the original's offer from Ref.
 - Gzhel-K: price of the 6B45 body armor (EMR).
 - Titan Aramid: offer of the Ops-Core FAST MT Super High Cut helmet (Urban Tan).
@@ -47,11 +54,11 @@ The stats come from the original at the time a file was made and don't follow la
 
        python tools\make_item.py gear --spt C:\SPT --source 66b6295178bbc0200425f995 --key stich_defense_mod2_black --name "Stich Profi Stich Defense mod.2 plate carrier (Black)" --bundle assets/content/items/retexture_gear_and_clothing/rig_stich_defence_mod_2_black/item_equipment_rig_stich_defence_mod_2_black.bundle --replace "MultiCam camouflage version=Black version"
 
-Trader offers are optional: `--copy-offers <loyalty level>` takes those of the original (`original` instead of a number keeps their own levels), `--skip-offer <item id>` leaves out the ones that ask for that item, `--trader-offer <trader id>:<loyalty level>:<price>:<RUB|USD|EUR>:<stock>:<buy limit>` writes one by hand. In the file, `cost` lists what the trader asks for and `without` the slots that are empty in that offer. `--flea-price <roubles>` sets the flea price and allows the item on the flea.
+Trader offers are optional: `--copy-offers <loyalty level>` takes those of the original (`original` instead of a number keeps their own levels), `--skip-offer <item id>` leaves out the ones that ask for that item, `--trader-offer <trader id>:<loyalty level>:<price>:<RUB|USD|EUR>:<stock>:<buy limit>` writes one by hand. In the file, `cost` lists what the trader asks for and `without` the slots that are empty in that offer. `--flea-price <roubles>` sets the flea price and allows the item on the flea. `--set <property>=<JSON>` gives the copy another value for a property of the original.
 
 `tools\make_multicam_black_items.py` writes the files of most MultiCam Black pieces.
 
-For clothing, `--suit-offer <trader id>:<player level>:<loyalty level>:<roubles>` or `--copy-suit-offer` writes `traderOffer`.
+For clothing, `--suit-offer <trader id>:<player level>:<loyalty level>:<roubles>` or `--copy-suit-offer` writes `traderOffer`. `--no-standing` leaves out the standing of a copied offer.
 
 Ids are made from `--key`. Never change those, profiles store the ids.
 
@@ -61,6 +68,7 @@ Ids are made from `--key`. Never change those, profiles store the ids.
     python tools\build_stich_mod2_bundle.py --spt C:\SPT
     python tools\build_multicam_black_bundles.py --spt C:\SPT
     python tools\build_texture_bundles.py --spt C:\SPT
+    python tools\build_gpnvg_bundle.py --spt C:\SPT
     python tools\build_rifleman_bundle.py --spt C:\SPT
     python tools\build_usec_bundles.py --spt C:\SPT
     python tools\build_instructor_bundles.py --spt C:\SPT
@@ -88,10 +96,12 @@ There is no config file. Edit or delete the piece's JSON file in `gear` or `clot
 | Altyn helmet cover (MultiCam Black) | `6b2df000d30f199b6c289bec` | Altyn helmet cover (Black) |
 | Altyn helmet face shield (MultiCam Black) | `6b2df0000f339c21aefb6173` | Altyn helmet face shield |
 | Ars Arma CPC MOD.1 plate carrier (Black) | `6b2df000f8dd9a2316249df8` | Ars Arma CPC MOD.1 plate carrier (A-TACS FG) |
+| Ars Arma CPC MOD.1 plate carrier (MultiCam Black) | `6b2df0001c6ecc212f91e5bd` | Ars Arma CPC MOD.1 plate carrier (A-TACS FG) |
 | Atlant Armour Titan Aramid helmet (MultiCam Black) | `6b2df0002a3df03acff39c1c` | Atlant Armour Titan Aramid helmet (MultiCam) |
 | BNTI Gzhel-K body armor (MultiCam Black) | `6b2df000fcc0aab835d9ac21` | BNTI Gzhel-K body armor |
 | BlackRock chest rig (Black) | `6b2df000f570f5a14afeeb43` | BlackRock chest rig (Gray) |
 | BlackRock chest rig (MultiCam Black) | `6b2df0003eb0668d70c5e7b6` | BlackRock chest rig (Gray) |
+| CQC Osprey MK4A plate carrier (Protection, Black) | `6b2df000e38adf7f9403ce80` | CQC Osprey MK4A plate carrier (Protection, MTP) |
 | CQC Osprey MK4A plate carrier (Protection, MultiCam Black) | `6b2df0007ae8bbd886e8ceb9` | CQC Osprey MK4A plate carrier (Protection, MTP) |
 | Diamond Age Bastion helmet (MultiCam Black) | `6b2df0002d45e0c7f364ed32` | Diamond Age Bastion helmet (Black) |
 | Galvion Caiman Hybrid Ballistic Applique (MultiCam Black) | `6b2df000158400a2d77bc9b0` | Galvion Caiman Hybrid Ballistic Applique (MultiCam) |
@@ -100,6 +110,7 @@ There is no config file. Edit or delete the piece's JSON file in `gear` or `clot
 | HighCom Striker ULACH IIIA helmet (MultiCam Black) | `6b2df000eedf96527fbb7bf6` | HighCom Striker ULACH IIIA helmet (Green Stripes) |
 | IOTV Gen4 body armor (Full Protection Kit, MultiCam Black) | `6b2df00015725b325ffc9e31` | IOTV Gen4 body armor (Full Protection Kit, MultiCam) |
 | IOTV Gen4 body armor (High Mobility Kit, MultiCam Black) | `6b2df0003ccb3d816b04e60b` | IOTV Gen4 body armor (High Mobility Kit, MultiCam) |
+| L3Harris GPNVG-18 night vision goggles (Black) | `6b2df000cbc3c1b327aa69f4` | L3Harris GPNVG-18 night vision goggles |
 | Mystery Ranch Blackjack 50 backpack (Black) | `6b2df00058b2cc58b7a23bbb` | Mystery Ranch Blackjack 50 backpack (MultiCam) |
 | Mystery Ranch Blackjack 50 backpack (MultiCam Black) | `6b2df0001c33bbbabfc7a170` | Mystery Ranch Blackjack 50 backpack (MultiCam) |
 | NPP KlASS Condor glasses (Black) | `6b2df000742133a66519626a` | NPP KlASS Condor glasses |

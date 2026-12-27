@@ -286,6 +286,19 @@
       ],
       "stock": 150000,
       "buyLimit": 2
+    },
+    {
+      "trader": "5ac3b934156ae10c4430e83c",
+      "loyaltyLevel": 4,
+      "cost": [
+        {
+          "type": "ItemRequirement",
+          "count": 209300.0,
+          "_tpl": "5449016a4bdc2d6f028b456f"
+        }
+      ],
+      "stock": 600000,
+      "buyLimit": 2
     }
   ]
 }
