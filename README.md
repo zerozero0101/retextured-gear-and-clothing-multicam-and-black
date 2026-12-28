@@ -1,6 +1,6 @@
 # Retextured Gear and Clothing - Multicam and Black
 
-A server mod for SPT 5.0 that adds 38 pieces of gear and 10 pieces of clothing, mostly in MultiCam Black and plain black.
+A server mod for SPT 5.0 that adds 38 pieces of gear and 13 pieces of clothing, mostly in MultiCam Black and plain black.
 
 **This mod is purely cosmetic and fictional. LARP to your heart's content and don't take it too seriously.**
 
@@ -108,6 +108,9 @@ Ragman sells all of it:
 | Instructor II | 3 | 30 | 2,500,000 roubles | |
 | Rifleman-N | 3 | 30 | 2,000,000 roubles | |
 | BOSS Jeans | 3 | 30 | 2,000,000 roubles | |
+| Champion Lower MultiCam Black | 3 | 30 | 2,000,000 roubles | |
+| Champion Lower Black | 3 | 30 | 2,000,000 roubles | |
+| Tactical Shorts (Clean) | 3 | 30 | 2,000,000 roubles | |
 | Predator Upper MultiCam Black | 4 | 42 | 50,000 dollars | achievement Snowball |
 
 Clothing is available for either faction.

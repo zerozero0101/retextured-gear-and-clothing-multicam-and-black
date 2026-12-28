@@ -1,0 +1,99 @@
+{
+  "name": "Tactical Shorts (Clean)",
+  "description": "Tactical shorts",
+  "suite": {
+    "_id": "6b2b9a0032a96678193d4bd3",
+    "_name": "pmc_kit_lower_bp_bd_shorts_tactical_shorts",
+    "_parent": "5cd944d01388ce000a659df9",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "DefaultBearLowerSuite",
+      "Name": "DefaultBearLowerSuite",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "DefaultBearLowerSuite",
+      "Side": [
+        "Bear",
+        "Usec"
+      ],
+      "Game": [
+        "arena",
+        "regular"
+      ],
+      "DisableForMannequin": true,
+      "Feet": "6b2b9a00f8597ba2679c8045"
+    },
+    "_proto": "5cd946231388ce000d572fe3"
+  },
+  "models": [
+    {
+      "_id": "6b2b9a00f8597ba2679c8045",
+      "_name": "Pants_BP_BD_Shorts_tactical_shorts",
+      "_parent": "5cc0869814c02e000a4cad94",
+      "_type": "Item",
+      "_props": {
+        "AvailableAsDefault": false,
+        "Description": "Pants_BP_BD_Shorts",
+        "Name": "Pants_BP_BD_Shorts",
+        "ProfileVersions": [],
+        "ProfileVersionsIgnoresSide": [],
+        "ShopCustomizationUrl": "",
+        "ShortName": "Pants_BP_BD_Shorts",
+        "Side": [
+          "Bear",
+          "Usec"
+        ],
+        "BodyPart": "Feet",
+        "IntegratedArmorVest": false,
+        "Prefab": {
+          "path": "assets/content/characters/retexture_gear_and_clothing/tactical_shorts.bundle",
+          "rcid": ""
+        },
+        "WatchPosition": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "WatchPrefab": {
+          "path": "",
+          "rcid": ""
+        },
+        "WatchRotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    }
+  ],
+  "traderOffer": {
+    "tid": "5ac3b934156ae10c4430e83c",
+    "isActive": true,
+    "isHiddenInPVE": false,
+    "externalObtain": false,
+    "internalObtain": true,
+    "requirements": {
+      "loyaltyLevel": 3,
+      "profileLevel": 30,
+      "standing": 0,
+      "skillRequirements": [],
+      "questRequirements": [],
+      "achievementRequirements": [],
+      "itemRequirements": [
+        {
+          "id": null,
+          "count": 2000000,
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "onlyFunctional": true,
+          "type": "ItemRequirement"
+        }
+      ],
+      "requiredTid": "5ac3b934156ae10c4430e83c",
+      "prestigeLevel": 0
+    },
+    "_id": "6b2b9a00c73a09880627b262",
+    "suiteId": "6b2b9a0032a96678193d4bd3"
+  }
+}

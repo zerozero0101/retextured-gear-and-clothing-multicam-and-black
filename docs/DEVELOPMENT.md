@@ -15,7 +15,7 @@ The stats come from the original at the time a file was made and don't follow la
 - MultiCam Black is one drawn print (`tools\multicam_black.py`) with the colours of the game's First Spear Strandhogg plate carrier (MultiCam Black), 10% darker. Webbing, straps, velcro and hard parts are black.
 - 6B45 armored rig (Assault): its orange front strap is dark olive drab.
 - Plain black on the BlackRock, shemaghs and beanie has the cloth colour of the Azimut SS Zhuk chest harness (Black).
-- Plain black on the backpacks and vests (Blackjack 50, Trooper 35, 6Sh118, CPC MOD.1, 6B45, Stich Defense mod.2, Osprey MK4A) has the cloth, straps, shine and material values of the Oakley Mechanism backpack (Black). Folds, wear and stitches are the original's. Buckles are darker than the straps.
+- Plain black on the backpacks and vests (Blackjack 50, Trooper 35, 6Sh118, CPC MOD.1, 6B45, Stich Defense mod.2, Osprey MK4A) has the cloth, straps, shine and material values of the Oakley Mechanism backpack (Black). Folds, wear and stitches are the original's. Buckles are darker than the straps. After that the backpacks were made 20% lighter and the cloth and straps of the vests 15%, without touching the deep shadows and creases.
 - Black vests: straps with a warm colour keep it, darker. Buckles have the black of the CPC MOD.1's inner rubber. Magazines, radios and other attached gear keep the original look, except the magazines of the Stich Defense mod.2, which have the colour and shine of those on the original CPC MOD.1.
 - CPC MOD.1 in MultiCam Black: the print also covers the straps.
 - Velcro patches on the clothing and the helmets are plain, never camo.
@@ -36,6 +36,9 @@ The stats come from the original at the time a file was made and don't follow la
 | Senezh MultiCam Black | Senezh (pants) | print on the camo, with the cloth of the TIGR; black boots |
 | Standard MultiCam Black | Standard (pants) | print on the camo, with the cloth of the Legionnaire pants; black boots, parts around the knee dark grey, straps, holster and belt in the strap colour of the Titan Aramid |
 | BOSS Jeans | the boss Glukhar's pants | whole model 10% darker; waist and hips reshaped to the player's body, waistband 2.7 cm higher |
+| Champion Lower MultiCam Black | Champion Lower | print on the cloth, with the cloth and material values of the TIGR; no signs on the knee pads, belt, knee pads and boots 15% darker |
+| Champion Lower Black | Champion Lower | the same in plain black, slightly warmer against the blue of the game's reflections (`reflect_tint`) |
+| Tactical Shorts (Clean) | shorts that no trader sells | no tattoos, no blood, cloth in the shade of Instructor II, socks with three black stripes and no print, shoes 30% darker |
 
 ## Prices that differ from the original
 

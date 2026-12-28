@@ -31,6 +31,7 @@ CLOTH = {"_Specularness": 1.0, "_ReflectColor": 0.18, "_SpecVals": (1.1, 2.0), "
 TAKEDOWN = {"_Specularness": 1.25, "_Glossness": 1.0, "_ReflectColor": 0.34, "_SpecVals": (1.1, 2.0), "_DefVals": (0.85, 0.7)}  # Hazard 4 Takedown (Black), its complete material
 BLACK = {"_Specularness": 1.0, "_Glossness": 0.73, "_ReflectColor": 0.2, "_SpecVals": (1.1, 2.0), "_DefVals": (0.55, 0.7)}  # Oakley Mechanism (Black), its complete material: the standard black
 TIGR = {"_Specularness": 1.58, "_Glossness": 1.0, "_ReflectColor": 0.24, "_SpecVals": (1.1, 2.0), "_DefVals": (0.8, 0.7)}  # BEAR TIGR (top), its complete material
+TIGR_NEUTRAL = {**TIGR, "reflect_tint": (1.0175, 1.0, 0.9675)}  # the reflected sky of the game's cubemap is blue (linear 40:47:64); a quarter of the full correction (1.07, 1.0, 0.87)
 LEGIONNAIRE_MC = {"_Specularness": 1.0, "_Glossness": 1.0, "_ReflectColor": 0.24, "_SpecVals": (1.1, 2.0), "_DefVals": (0.9, 0.7)}  # USEC Legionnaire MC (pants), its complete material
 HELMET = {"_ReflectColor": 0.27}  # less than light paint
 CLOTHING = {"_ReflectColor": 0.3}
@@ -83,6 +84,10 @@ PIECES = {
     "predator_multicam_black": (PREFABS + "top_boss_blackknight_quest.bundle", NOTHING, ()),  # skin has the same material
     "predator_multicam_black_arms": (HANDS + "hands_boss_blackknight_quest/hands_boss_blackknight_quest.skin.bundle", NOTHING, ()),
     "bear_senezh_multicam_black": (PREFABS + "pants_bear_sso.bundle", TIGR, ()),  # cloth redrawn like the BEAR TIGR: colour, normal and gloss
+    # Cloth redrawn like the BEAR TIGR, plain knee pads, darker belt, pads and boots: colour, normal and gloss
+    "champion_lower_multicam_black": (PREFABS + "pants_arena_champion.bundle", TIGR, ()),
+    "champion_lower_black": (PREFABS + "pants_arena_champion.bundle", TIGR_NEUTRAL, ()),
+    "tactical_shorts": (PREFABS + "pants_bp_bd_shorts.bundle", NOTHING, ()),  # unused in the game; no tattoos, striped socks, clean darker shoes
     "usec_standard_multicam_black": (PREFABS + "pants_usec_cryeac.bundle", LEGIONNAIRE_MC, ()),  # cloth redrawn like the USEC Legionnaire MC pants: colour, normal and gloss
 }
 NAMED = {
@@ -110,7 +115,7 @@ def set_surface(tree, surface, gloss_median):
     floats, colours = dict(saved["m_Floats"]), dict(saved["m_Colors"])
     exact = "_DefVals" in surface
     reflection = surface["_ReflectColor"] if exact else min(surface["_ReflectColor"], colours["_ReflectColor"]["r"])
-    colours["_ReflectColor"].update(r=reflection, g=reflection, b=reflection)
+    colours["_ReflectColor"].update({c: reflection * t for c, t in zip("rgb", surface.get("reflect_tint", (1.0, 1.0, 1.0)))})
     if "gloss" in surface:
         floats["_Specularness"] = surface["_Specularness"]
         floats["_Glossness"] = min(surface["gloss"] / gloss_median, 2.0)

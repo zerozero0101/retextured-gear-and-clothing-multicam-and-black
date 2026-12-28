@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.4.0
+
+New clothing, sold by Ragman at loyalty level 3 and level 30 for 2,000,000 roubles each:
+
+- Champion Lower MultiCam Black and Champion Lower Black: the camo version matches the TIGR MultiCam Black. The white signs on the knee pads are gone, and the belt, knee pads and boots are 15% darker.
+- Tactical Shorts (Clean): shorts that are in the game files but can't be obtained. No tattoos, no blood on the cloth and shoes, a cleaner black that goes with the Instructor II, white socks with three black stripes, and darker shoes.
+
+New looks:
+
+- Black backpacks (Blackjack 50, Trooper 35, 6Sh118): 20% lighter.
+- Black armor (6B45, CPC MOD.1, Osprey MK4A, Stich Defense mod.2): cloth and straps 15% lighter. Buckles, magazines and other gear are unchanged.
+
+Deep shadows and creases stay as dark as before.
+
 ## 1.3.0
 
 New gear:
