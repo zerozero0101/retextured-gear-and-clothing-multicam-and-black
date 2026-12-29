@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.4.1
+
+Fixed:
+
+- The mod didn't load on SPT 5.0.0, because version 1.4.0 was built for 5.0.1. It is now built for 5.0.0, which 5.0.1 accepts too.
+
+Compatibility:
+
+- The armored rigs (6B45 assault, CPC MOD.1, Osprey MK4A, Stich Defense mod.2) now follow SVM's option to wear armored rigs together with body armor. Without that option nothing changes.
+
+The gear and clothing are the same as in 1.4.0.
+
 ## 1.4.0
 
 New clothing, sold by Ragman at loyalty level 3 and level 30 for 2,000,000 roubles each:

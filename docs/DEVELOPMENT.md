@@ -70,6 +70,8 @@ Ids are made from `--key`. Never change those, profiles store the ids.
 
 ## Build
 
+Build against the oldest supported server (SPT 5.0.0, the `SptRuntime` path in the project file). A mod built against a newer server does not load on an older one.
+
     dotnet build src -c Release
     python tools\build_stich_mod2_bundle.py --spt C:\SPT
     python tools\build_multicam_black_bundles.py --spt C:\SPT

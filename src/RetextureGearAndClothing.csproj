@@ -7,11 +7,11 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <OutputType>Library</OutputType>
-    <Version>1.4.0</Version>
+    <Version>1.4.1</Version>
     <GenerateDependencyFile>false</GenerateDependencyFile>
     <DebugType>None</DebugType>
-    <!-- Installed SPT 5 server, only read as a reference -->
-    <SptRuntime Condition="'$(SptRuntime)' == ''">E:\SPT\SPT_Runtime</SptRuntime>
+    <!-- An SPT 5.0.0 server, only read as a reference. Always the OLDEST supported version: a mod built against 5.0.1 does not load on 5.0.0 -->
+    <SptRuntime Condition="'$(SptRuntime)' == ''">D:\SPT-Projects\_test_server_7979</SptRuntime>
   </PropertyGroup>
 
   <ItemGroup>

@@ -75,6 +75,7 @@ public class ItemLoader(
     {
         var id = file.Item.Id;
         RequireBundle(file.Item.Properties?.Prefab?.Path);
+        FollowArmorRule(file);
         var result = customItemService.CreateItem(
             new NewItemDetails
             {
@@ -109,6 +110,22 @@ public class ItemLoader(
         // For the player only: no scav case, airdrops, daily quests or cultist circle, and no PMC loot
         itemConfig.RewardItemBlacklist.Add(id);
         pmcConfig.GlobalLootBlacklist.Add(id);
+    }
+
+    /// <summary>
+    ///     An armored rig can be worn with body armor if its original can. Mods that change this, like SVM, have already run and
+    ///     did not see this mod's items. A rig that is allowed in its own file stays allowed.
+    /// </summary>
+    private void FollowArmorRule(GearFile file)
+    {
+        if (
+            file.Item.Properties is { BlocksArmorVest: true } properties
+            && templates.Items.TryGetValue(file.CopyOf, out var original)
+            && original.Properties?.BlocksArmorVest == false
+        )
+        {
+            properties.BlocksArmorVest = false;
+        }
     }
 
     /// <summary>
