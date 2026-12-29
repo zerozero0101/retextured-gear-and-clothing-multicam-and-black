@@ -7,11 +7,13 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <OutputType>Library</OutputType>
-    <Version>1.4.1</Version>
+    <Version>1.5.0</Version>
     <GenerateDependencyFile>false</GenerateDependencyFile>
     <DebugType>None</DebugType>
-    <!-- An SPT 5.0.0 server, only read as a reference. Always the OLDEST supported version: a mod built against 5.0.1 does not load on 5.0.0 -->
-    <SptRuntime Condition="'$(SptRuntime)' == ''">D:\SPT-Projects\_test_server_7979</SptRuntime>
+    <!-- The oldest SPT version this mod supports, the same as in SptVersion in ModMetadata.cs. The mod is built against the
+         files of that server: it then loads on that version and on newer ones, but never on older ones -->
+    <OldestSpt>5.0.0</OldestSpt>
+    <SptRuntime Condition="'$(SptRuntime)' == ''">D:\SPT-Projects\_reference\spt5\server-$(OldestSpt)</SptRuntime>
   </PropertyGroup>
 
   <ItemGroup>
@@ -19,8 +21,21 @@
     <Reference Include="SPTarkov.Common" HintPath="$(SptRuntime)\SPTarkov.Common.dll" Private="false" />
     <Reference Include="SPTarkov.DI" HintPath="$(SptRuntime)\SPTarkov.DI.dll" Private="false" />
     <Reference Include="SPTarkov.Server.Core" HintPath="$(SptRuntime)\SPTarkov.Server.Core.dll" Private="false" />
-    <Reference Include="SPTarkov.Server.Web" HintPath="$(SptRuntime)\SPTarkov.Server.Web.dll" Private="false" />
     <Reference Include="SemanticVersioning" HintPath="$(SptRuntime)\SemanticVersioning.dll" Private="false" />
   </ItemGroup>
+
+  <!-- Stops the build when the server files or ModMetadata.cs don't agree with the versions above -->
+  <Target Name="CheckVersions" BeforeTargets="ResolveAssemblyReferences">
+    <PropertyGroup>
+      <Metadata>$([System.IO.File]::ReadAllText('$(MSBuildProjectDirectory)/ModMetadata.cs'))</Metadata>
+    </PropertyGroup>
+    <Error Condition="!$(Metadata.Contains('SptVersion { get; init; } = new(&quot;~$(OldestSpt)&quot;)'))" Text="SptVersion in ModMetadata.cs must be ~$(OldestSpt)" />
+    <Error Condition="!$(Metadata.Contains(' Version { get; init; } = new(&quot;$(Version)&quot;)'))" Text="Version in ModMetadata.cs must be $(Version)" />
+    <Error Condition="!Exists('$(SptRuntime)/SPTarkov.Server.Core.dll')" Text="No SPT $(OldestSpt) server files in $(SptRuntime)" />
+    <GetAssemblyIdentity AssemblyFiles="$(SptRuntime)/SPTarkov.Common.dll;$(SptRuntime)/SPTarkov.DI.dll;$(SptRuntime)/SPTarkov.Server.Core.dll">
+      <Output TaskParameter="Assemblies" ItemName="SptFile" />
+    </GetAssemblyIdentity>
+    <Error Condition="'%(SptFile.Version)' != '$(OldestSpt).0'" Text="The server files in $(SptRuntime) are version %(SptFile.Version), but the mod must be built against $(OldestSpt)" />
+  </Target>
 
 </Project>

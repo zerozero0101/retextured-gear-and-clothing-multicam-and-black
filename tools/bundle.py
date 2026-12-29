@@ -34,8 +34,9 @@ def write_texture(tex, pixels):
         level = np.pad(level, ((0, -h % 4), (0, -w % 4), (0, 0)), "edge")
         encoded, _ = image_to_texture2d(Image.fromarray(level, "RGBA"), TextureFormat.BC7)
         data += encoded
-        if h > 1:
-            pixels = pixels.reshape(h // 2, 2, w // 2, 2, 4).mean((1, 3))
+        if h > 1 or w > 1:
+            down, across = min(h, 2), min(w, 2)
+            pixels = pixels.reshape(h // down, down, w // across, across, 4).mean((1, 3))
     tex.image_data = data
     tex.m_CompleteImageSize = len(data)
     tex.m_TextureFormat = TextureFormat.BC7

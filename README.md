@@ -1,14 +1,20 @@
 # Retextured Gear and Clothing - Multicam and Black
 
-A server mod for SPT 5.0 that adds 38 pieces of gear and 13 pieces of clothing, mostly in MultiCam Black and plain black.
+A server mod for SPT 5.0 that adds 38 pieces of gear and 15 pieces of clothing, mostly in MultiCam Black and plain black.
 
 **This mod is purely cosmetic and fictional. LARP to your heart's content and don't take it too seriously.**
 
 Every piece is a new item with the original's stats, slots and size. The originals are untouched.
 
-Below are some previews of the gear. The pictures are renders of the mod's models and textures, not screenshots from a raid. **The light in the game is different, try it in-game.**
+The first picture has in-game screenshots, the others are renders of the mod's models and textures. **The light in the game is different from the renders, try it in-game.**
+
+![In-game screenshots](docs/images/ingame.jpg)
+
+<details>
+<summary>Body armor</summary>
 
 ![Body armor](docs/images/body-armor.jpg)
+</details>
 
 <details>
 <summary>Helmets and helmet parts</summary>
@@ -111,6 +117,8 @@ Ragman sells all of it:
 | Champion Lower MultiCam Black | 3 | 30 | 2,000,000 roubles | |
 | Champion Lower Black | 3 | 30 | 2,000,000 roubles | |
 | Tactical Shorts (Clean) | 3 | 30 | 2,000,000 roubles | |
+| Grizzly Thermal | 3 | 30 | 2,500,000 roubles | |
+| URON Thermal | 3 | 30 | 2,000,000 roubles | |
 | Predator Upper MultiCam Black | 4 | 42 | 50,000 dollars | achievement Snowball |
 
 Clothing is available for either faction.

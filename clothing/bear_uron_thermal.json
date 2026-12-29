@@ -1,0 +1,108 @@
+{
+  "name": "BEAR URON Thermal",
+  "description": "Combat pants",
+  "suite": {
+    "_id": "6b2b9a0068a3de36146176dd",
+    "_name": "bear_kit_lower_windshirt_bear_uron_thermal",
+    "_parent": "5cd944d01388ce000a659df9",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "DefaultBearLowerSuite",
+      "Name": "DefaultBearLowerSuite",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [
+        "eod_tue_edition",
+        "unheard_edition",
+        "unheard_steam_edition"
+      ],
+      "ShopCustomizationUrl": "",
+      "ShortName": "DefaultBearLowerSuite",
+      "Side": [
+        "Bear",
+        "Usec"
+      ],
+      "Game": [
+        "arena",
+        "regular"
+      ],
+      "DisableForMannequin": false,
+      "Feet": "6b2b9a002fe96247e4c22d03"
+    },
+    "_proto": "5cd946231388ce000d572fe3"
+  },
+  "models": [
+    {
+      "_id": "6b2b9a002fe96247e4c22d03",
+      "_name": "bear_lower_ops_windshirt_bear_uron_thermal",
+      "_parent": "5cc0869814c02e000a4cad94",
+      "_type": "Item",
+      "_props": {
+        "AvailableAsDefault": false,
+        "Description": "DefaultBeerFeet",
+        "Name": "DefaultBeerFeet",
+        "ProfileVersions": [],
+        "ProfileVersionsIgnoresSide": [
+          "eod_tue_edition",
+          "unheard_edition",
+          "unheard_steam_edition"
+        ],
+        "ShopCustomizationUrl": "",
+        "ShortName": "DefaultBeerFeet",
+        "Side": [
+          "Bear",
+          "Usec"
+        ],
+        "BodyPart": "Feet",
+        "IntegratedArmorVest": false,
+        "Prefab": {
+          "path": "assets/content/characters/retexture_gear_and_clothing/bear_uron_thermal.bundle",
+          "rcid": ""
+        },
+        "WatchPosition": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "WatchPrefab": {
+          "path": "",
+          "rcid": ""
+        },
+        "WatchRotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "_proto": "5cc085bb14c02e000e67a5c5"
+    }
+  ],
+  "traderOffer": {
+    "tid": "5ac3b934156ae10c4430e83c",
+    "isActive": true,
+    "isHiddenInPVE": false,
+    "externalObtain": false,
+    "internalObtain": true,
+    "requirements": {
+      "loyaltyLevel": 3,
+      "profileLevel": 30,
+      "standing": 0,
+      "skillRequirements": [],
+      "questRequirements": [],
+      "achievementRequirements": [],
+      "itemRequirements": [
+        {
+          "id": null,
+          "count": 2000000,
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "onlyFunctional": true,
+          "type": "ItemRequirement"
+        }
+      ],
+      "requiredTid": "5ac3b934156ae10c4430e83c",
+      "prestigeLevel": 0
+    },
+    "_id": "6b2b9a00b86fc2b434e219f8",
+    "suiteId": "6b2b9a0068a3de36146176dd"
+  }
+}

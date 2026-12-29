@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.5.0
+
+New clothing, sold by Ragman at loyalty level 3 and level 30:
+
+- Grizzly Thermal: the thermal shirt in neutral dark grey instead of blue, without the dirt on the cloth and gloves. 2,500,000 roubles.
+- URON Thermal: pants made to go with it, in the same grey, with the shirt's mesh above the knees and on the back of the waist, a darker belt and dark shoes. 2,000,000 roubles.
+
+New look:
+
+- Trooper 35 (Black): the lower half is no longer darker than the top.
+
 ## 1.4.1
 
 Fixed:

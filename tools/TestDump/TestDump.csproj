@@ -5,7 +5,7 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <GenerateDependencyFile>false</GenerateDependencyFile>
-    <SptRuntime Condition="'$(SptRuntime)' == ''">E:\SPT\SPT_Runtime</SptRuntime>
+    <SptRuntime Condition="'$(SptRuntime)' == ''">D:\SPT-Projects\_reference\spt5\server-5.0.0</SptRuntime>
   </PropertyGroup>
   <ItemGroup>
     <FrameworkReference Include="Microsoft.AspNetCore.App" />

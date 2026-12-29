@@ -88,6 +88,8 @@ PIECES = {
     "champion_lower_multicam_black": (PREFABS + "pants_arena_champion.bundle", TIGR, ()),
     "champion_lower_black": (PREFABS + "pants_arena_champion.bundle", TIGR_NEUTRAL, ()),
     "tactical_shorts": (PREFABS + "pants_bp_bd_shorts.bundle", NOTHING, ()),  # unused in the game; no tattoos, striped socks, clean darker shoes
+    "bear_grizzly_thermal": (PREFABS + "tshirt_bear_termo.bundle", NOTHING, ()),  # blue mesh in dark grey, brown dirt cleaned
+    "bear_grizzly_thermal_arms": (HANDS + "hands_bear_termo/hands_bear_termo.skin.bundle", NOTHING, ()),
     "usec_standard_multicam_black": (PREFABS + "pants_usec_cryeac.bundle", LEGIONNAIRE_MC, ()),  # cloth redrawn like the USEC Legionnaire MC pants: colour, normal and gloss
 }
 NAMED = {
