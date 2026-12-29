@@ -84,6 +84,7 @@ Build against the oldest supported server (SPT 5.0.0, the `SptRuntime` path in t
     python tools\build_usec_bundles.py --spt C:\SPT
     python tools\build_instructor_bundles.py --spt C:\SPT
     python tools\build_boss_jeans_bundle.py --spt C:\SPT
+    python tools\build_uron_thermal_bundle.py --spt C:\SPT
 
 The Python commands need UnityPy, Pillow, numpy and scipy. They write `dist\bundles` and `dist\bundles.json`.
 
