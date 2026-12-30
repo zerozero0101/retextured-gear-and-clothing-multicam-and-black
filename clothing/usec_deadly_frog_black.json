@@ -1,0 +1,152 @@
+{
+  "name": "USEC Deadly Black Frog",
+  "description": "Sherpa jacket",
+  "suite": {
+    "_id": "6b2b9a00869c66c066c9a7a4",
+    "_name": "usec_kit_upper_deadly_frog_usec_deadly_frog_black",
+    "_parent": "5cd944ca1388ce03a44dc2a4",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "DefaultUsecUpperSuite",
+      "Name": "DefaultUsecUpperSuite",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [
+        "eod_tue_edition",
+        "unheard_edition",
+        "unheard_steam_edition"
+      ],
+      "ShopCustomizationUrl": "",
+      "ShortName": "DefaultUsecUpperSuite",
+      "Side": [
+        "Bear",
+        "Usec"
+      ],
+      "Game": [
+        "regular",
+        "arena"
+      ],
+      "Body": "6b2b9a0091c5a94908f3bdfa",
+      "Hands": "6b2b9a00d610cd14ee9a0fa2"
+    },
+    "_proto": "5cde9ec17d6c8b04723cf479"
+  },
+  "models": [
+    {
+      "_id": "6b2b9a0091c5a94908f3bdfa",
+      "_name": "usec_upper_deadly_frog_usec_deadly_frog_black",
+      "_parent": "5cc0868e14c02e000c6bea68",
+      "_type": "Item",
+      "_props": {
+        "AvailableAsDefault": false,
+        "Description": "DefaultUsecBody",
+        "Name": "DefaultUsecBody",
+        "ProfileVersions": [],
+        "ProfileVersionsIgnoresSide": [
+          "eod_tue_edition",
+          "unheard_edition",
+          "unheard_steam_edition"
+        ],
+        "ShopCustomizationUrl": "",
+        "ShortName": "DefaultUsecBody",
+        "Side": [
+          "Bear",
+          "Usec"
+        ],
+        "BodyPart": "Body",
+        "IntegratedArmorVest": false,
+        "Prefab": {
+          "path": "assets/content/characters/retexture_gear_and_clothing/usec_deadly_frog_black.bundle",
+          "rcid": ""
+        },
+        "WatchPosition": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "WatchPrefab": {
+          "path": "",
+          "rcid": ""
+        },
+        "WatchRotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "_proto": "5cde95d97d6c8b647a3769b0"
+    },
+    {
+      "_id": "6b2b9a00d610cd14ee9a0fa2",
+      "_name": "usec_hands_deadly_frog_usec_deadly_frog_black",
+      "_parent": "5cc086a314c02e000c6bea69",
+      "_type": "Item",
+      "_props": {
+        "AvailableAsDefault": false,
+        "Description": "DefaultUsecHands",
+        "Name": "DefaultUsecHands",
+        "ProfileVersions": [],
+        "ProfileVersionsIgnoresSide": [
+          "eod_tue_edition",
+          "unheard_edition",
+          "unheard_steam_edition"
+        ],
+        "ShopCustomizationUrl": "",
+        "ShortName": "DefaultUsecHands",
+        "Side": [
+          "Bear",
+          "Usec"
+        ],
+        "BodyPart": "Hands",
+        "IntegratedArmorVest": false,
+        "Prefab": {
+          "path": "assets/content/hands/retexture_gear_and_clothing/usec_deadly_frog_black_arms.skin.bundle",
+          "rcid": ""
+        },
+        "WatchPosition": {
+          "x": -0.0805,
+          "y": -0.00675,
+          "z": -0.04166
+        },
+        "WatchPrefab": {
+          "path": "",
+          "rcid": ""
+        },
+        "WatchRotation": {
+          "x": 4.175096,
+          "y": -172.2915,
+          "z": -178.331
+        }
+      },
+      "_proto": "5cde95fa7d6c8b04737c2d13"
+    }
+  ],
+  "traderOffer": {
+    "tid": "5ac3b934156ae10c4430e83c",
+    "isActive": true,
+    "isHiddenInPVE": false,
+    "externalObtain": false,
+    "internalObtain": true,
+    "requirements": {
+      "loyaltyLevel": 3,
+      "profileLevel": 30,
+      "standing": 0,
+      "skillRequirements": [],
+      "questRequirements": [],
+      "achievementRequirements": [],
+      "itemRequirements": [
+        {
+          "id": null,
+          "count": 2500000,
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "onlyFunctional": true,
+          "type": "ItemRequirement"
+        }
+      ],
+      "requiredTid": "5ac3b934156ae10c4430e83c",
+      "prestigeLevel": 0
+    },
+    "_id": "6b2b9a009ca7f410df5e6c52",
+    "suiteId": "6b2b9a00869c66c066c9a7a4"
+  }
+}

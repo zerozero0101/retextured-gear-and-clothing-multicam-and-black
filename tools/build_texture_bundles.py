@@ -83,6 +83,11 @@ PIECES = {
     "bear_tigr_multicam_black_arms": (HANDS + "hands_bear_tiger/hands_bear_tiger.bundle", NOTHING, ()),
     "predator_multicam_black": (PREFABS + "top_boss_blackknight_quest.bundle", NOTHING, ()),  # skin has the same material
     "predator_multicam_black_arms": (HANDS + "hands_boss_blackknight_quest/hands_boss_blackknight_quest.skin.bundle", NOTHING, ()),
+    "usec_deadly_frog_black": (PREFABS + "top_usec_deadly_frog.bundle", NOTHING, ()),  # wool keeps the game's surface; darker zippers and an armband like the Predator's
+    "usec_deadly_frog_black_arms": (HANDS + "hands_usec_deadly_frog/hands_usec_deadly_frog.skin.bundle", NOTHING, ()),
+    "usec_legionnaire_pants_black": (PREFABS + "pants_usec_raider_multicam.bundle", NOTHING, ()),  # plain black, brown toe caps, olive laces
+    "tushonka_jersey_black": (PREFABS + "tshirt_bear_telnik.bundle", NOTHING, ()),  # plain black, three stripes, chest logo, name and 01 on the back
+    "tushonka_jersey_black_arms": (HANDS + "hands_bear_telnik/hands_bear_telnik.skin.bundle", NOTHING, ()),
     "bear_senezh_multicam_black": (PREFABS + "pants_bear_sso.bundle", TIGR, ()),  # cloth redrawn like the BEAR TIGR: colour, normal and gloss
     # Cloth redrawn like the BEAR TIGR, plain knee pads, darker belt, pads and boots: colour, normal and gloss
     "champion_lower_multicam_black": (PREFABS + "pants_arena_champion.bundle", TIGR, ()),

@@ -41,6 +41,9 @@ The stats come from the original at the time a file was made and don't follow la
 | Tactical Shorts (Clean) | shorts that no trader sells | no tattoos, no blood, cloth in the shade of Instructor II, socks with three black stripes and no print, shoes 30% darker |
 | Grizzly Thermal | Grizzly upper | blue mesh in neutral dark grey, no dirt on cloth and gloves, reflections as weak as those of the URON pants |
 | URON Thermal | URON pants | neutral grey, the shirt's mesh above the knees and on the back of the waist, darker belt, shine of the shirt, shoes of the SRVV pants made darker (`tools/build_uron_thermal_bundle.py`) |
+| Deadly Black Frog | Deadly Frog (jacket) | wool in plain black, pocket and collar lining dark grey, zippers and armband like the map armband of the Predator Upper, undershirt and ring dark olive drab; in first person the wool is darker and less shiny |
+| Black Legionnaire | Legionnaire MultiCam (pants) | plain black cloth, holster straps worn like the harness, buckles nearly black, boots black with brown leather, olive laces and matte rubber |
+| Tushonka Jersey | Telnik (shirt) | plain black, three white stripes, own logo on the chest, name and number on the back, placed by position on the 3D model; fonts Alfa Slab One and Sofia Sans Condensed (SIL Open Font License) |
 
 ## Prices that differ from the original
 
@@ -49,6 +52,7 @@ The stats come from the original at the time a file was made and don't follow la
 - PVS-31A (Red Fiction): the offers of our GPNVG-18, set by hand. No trader sells the original.
 - ULACH: Ragman's offer (209,300 roubles) set by hand, next to the original's offer from Ref.
 - Predator Upper: without the standing the original asks for (`--no-standing`).
+- Tushonka Jersey: free at loyalty level 1, needs the achievement What Not To Wear. `achievementRequirements` and the empty `itemRequirements` are set by hand in its file.
 - CPC MOD.1: Ragman's offer (314,700 roubles) set by hand, next to the original's offer from Ref.
 - Gzhel-K: price of the 6B45 body armor (EMR).
 - Titan Aramid: offer of the Ops-Core FAST MT Super High Cut helmet (Urban Tan).

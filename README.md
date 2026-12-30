@@ -1,6 +1,8 @@
-# Retextured Gear and Clothing - Multicam and Black
+# Retextured Gear and Clothing - Multicam Black and Black
 
-A server mod for SPT 5.0 that adds 38 pieces of gear and 15 pieces of clothing, mostly in MultiCam Black and plain black.
+A server mod for SPT 5.0 that adds 38 pieces of gear and 18 pieces of clothing, mostly in multicam black and plain black.
+
+Most of the work was made by an AI Agent, directed and approved by me.
 
 **This mod is purely cosmetic and fictional. LARP to your heart's content and don't take it too seriously.**
 
@@ -40,27 +42,34 @@ The first picture has in-game screenshots, the others are renders of the mod's m
 ![Clothing](docs/images/clothing.jpg)
 </details>
 
-## Install
-
-Extract the zip into your SPT folder.
-
-It needs SPT 5.0.x and no other mods. To update, delete the old `RetextureGearAndClothing` folder first.
-
 ## What to expect
 
-- **For the player only.** No loot pool changes, no bot loadout changes.
-- **Helmet parts can be mixed.** A new helmet part fits wherever its original fits, and the new helmets take the original parts.
-- **White phosphor night vision.** The GPNVG-18 (Black) has a white phosphor image instead of green, with a little less noise and a thinner dark edge.
-- **Red lenses, just for fun.** The PVS-31A (Red Fiction) has red coated lenses and a red glow on the face. The image stays white phosphor, also with less noise and a thinner dark edge.
-- **Quests** that ask for an original item don't accept the copy.
+- **For the player only:** No loot pool changes, no bot loadout changes.
+- **Plate and attachments compatibility:** If it fits in the original, it fits in the version of this mod.
+- **No task compatibility:** The items in this mod can’t be used to complete “handing over” or “place this gear at this place” tasks.
+- **White phosphor NVG:** The GPNVG-18 (Black) has a white phosphor image and glow on the face instead of green.
+- **Red lenses NVG, just for fun:** The PVS-31A (Red Fiction) has red coated lenses and a red glow on the face. The image is white phosphor, like the original. Red hue vision didn’t seem fun at night.
+
+## Install
+
+- Extract the zip into your SPT folder. It needs SPT 5.0.x and no other mods.
+- To update, **delete** the old `RetextureGearAndClothing` folder first.
+
+## Uninstall
+
+- Change your clothing to anything but the clothing in this mod.
+- Delete the gear of this mod from your stash, insurance and gear presets.
+- Delete the folder `RetextureGearAndClothing`.
 
 ## Where to get the gear
 
-LL is the loyalty level you need with the trader. No offer needs a quest. Most prices and barters are those of the original item.
+- Availability rules the same as the original item.
+- If the item is sold for cash and has a barter, the barter was not implemented to not clutter the vendor. Exception: Altyn Faceshield Multicam
+- Some Ref-only items were made available in regular vendors. Check the list below.
 
 | Item | Sold |
 |---|---|
-| 6B43 Zabralo-Sh body armor (MultiCam Black) | Prapor LL4: 2 x Topographic survey maps + 1 x Phase control relay, 3 per restock, without its plates; Ref LL4: 187.53 GP coins, 1 per restock |
+| 6B43 Zabralo-Sh body armor (MultiCam Black) | Prapor LL4: 2 x Topographic survey maps + 1 x Phase control relay, 3 per restock, without its plates; Ref LL4: 187 GP coins, 1 per restock |
 | 6B45 armored rig (Assault, MultiCam Black) | Flea Market; Prapor LL4: 114,999 roubles, 2 per restock, without its plates |
 | 6B45 body armor (Black) | Flea Market; Prapor LL4: 104,323 roubles, 2 per restock, without front and back plate |
 | 6B45 body armor (MultiCam Black) | Flea Market; Prapor LL4: 104,323 roubles, 2 per restock, without front and back plate |
@@ -68,23 +77,23 @@ LL is the loyalty level you need with the trader. No offer needs a quest. Most p
 | 6Sh118 raid backpack (MultiCam Black) | Prapor LL4: 1 x Cyclon rechargeable battery + 2 x Military gyrotachometer, 1 per restock |
 | Altyn helmet cover (MultiCam Black) | Flea Market; Ragman LL4: 73,227 roubles, 3 per restock |
 | Altyn helmet face shield (MultiCam Black) | Flea Market; Ragman LL4: 4 x Piece of plexiglass, 3 per restock; Ragman LL4: 6 dogtags of level 20+, 3 per restock |
-| Ars Arma CPC MOD.1 plate carrier (Black) | Flea Market; Ragman LL4: 314,700 roubles, 1 per restock; Ref LL4: 69.79 GP coins, 2 per restock |
-| Ars Arma CPC MOD.1 plate carrier (MultiCam Black) | Flea Market; Ragman LL4: 314,700 roubles, 1 per restock; Ref LL4: 69.79 GP coins, 2 per restock |
-| Atlant Armour Titan Aramid helmet (MultiCam Black) | Peacekeeper LL4: 1,055.99 dollars, 2 per restock |
+| Ars Arma CPC MOD.1 plate carrier (Black) | Flea Market; Ragman LL4: 314,700 roubles, 1 per restock; Ref LL4: 69 GP coins, 2 per restock |
+| Ars Arma CPC MOD.1 plate carrier (MultiCam Black) | Flea Market; Ragman LL4: 314,700 roubles, 1 per restock; Ref LL4: 69 GP coins, 2 per restock |
+| Atlant Armour Titan Aramid helmet (MultiCam Black) | Peacekeeper LL4: 1,055 dollars, 2 per restock |
 | BNTI Gzhel-K body armor (MultiCam Black) | Flea Market; Ragman LL4: 104,323 roubles, 2 per restock |
 | BlackRock chest rig (Black) | Flea Market; Ragman LL4: 56,573 roubles, 6 per restock |
 | BlackRock chest rig (MultiCam Black) | Flea Market; Ragman LL4: 56,573 roubles, 6 per restock |
 | CQC Osprey MK4A plate carrier (Protection, Black) | Flea Market; Peacekeeper LL4: 3 x SAS drive, 1 per restock |
 | CQC Osprey MK4A plate carrier (Protection, MultiCam Black) | Flea Market; Peacekeeper LL4: 3 x SAS drive, 1 per restock |
 | Diamond Age Bastion helmet (MultiCam Black) | Flea Market; Ragman LL3: 82,768 roubles, 2 per restock |
-| Galvion Caiman Hybrid Ballistic Applique (MultiCam Black) | Ref LL4: 12.6 GP coins, 2 per restock |
-| Galvion Caiman Hybrid Ballistic Mandible Guard (MultiCam Black) | Ref LL4: 6.29 GP coins, 2 per restock |
-| Galvion Caiman Hybrid helmet (MultiCam Black) | Ref LL4: 16.25 GP coins, 2 per restock |
-| HighCom Striker ULACH IIIA helmet (MultiCam Black) | Ragman LL4: 209,300 roubles, 2 per restock; Ref LL4: 28.85 GP coins, 2 per restock |
+| Galvion Caiman Hybrid Ballistic Applique (MultiCam Black) | Ref LL4: 12 GP coins, 2 per restock |
+| Galvion Caiman Hybrid Ballistic Mandible Guard (MultiCam Black) | Ref LL4: 7 GP coins, 2 per restock |
+| Galvion Caiman Hybrid helmet (MultiCam Black) | Ref LL4: 16 GP coins, 2 per restock |
+| HighCom Striker ULACH IIIA helmet (MultiCam Black) | Ragman LL4: 209,300 roubles, 2 per restock; Ref LL4: 28 GP coins, 2 per restock |
 | IOTV Gen4 body armor (Full Protection Kit, MultiCam Black) | Flea Market; Ragman LL4: 1 x VPX Flash Storage Module, 2 per restock, without its plates |
 | IOTV Gen4 body armor (High Mobility Kit, MultiCam Black) | Flea Market; Ragman LL4: 316,500 roubles, 2 per restock |
-| L3Harris GPNVG-18 night vision goggles (Black) | Peacekeeper LL4: 1,851.62 dollars, 1 per restock; Ref LL3: 71.29 GP coins, 2 per restock |
-| L3Harris PVS-31A (Red Fiction) | Peacekeeper LL4: 1,851.62 dollars, 1 per restock; Ref LL3: 71.29 GP coins, 2 per restock |
+| L3Harris GPNVG-18 night vision goggles (Black) | Peacekeeper LL4: 1,851 dollars, 1 per restock; Ref LL3: 71 GP coins, 2 per restock |
+| L3Harris PVS-31A (Red Fiction) | Peacekeeper LL4: 1,851 dollars, 1 per restock; Ref LL3: 71 GP coins, 2 per restock |
 | Mystery Ranch Blackjack 50 backpack (Black) | Ragman LL4: 1 x VPX Flash Storage Module, 1 per restock |
 | Mystery Ranch Blackjack 50 backpack (MultiCam Black) | Ragman LL4: 1 x VPX Flash Storage Module, 1 per restock |
 | NPP KlASS Condor glasses (Black) | Flea Market; Prapor LL4: 21,216 roubles, 2 per restock |
@@ -101,7 +110,9 @@ LL is the loyalty level you need with the trader. No offer needs a quest. Most p
 
 ## Where to get the clothing
 
-Ragman sells all of it:
+- Clothing is available for both factions.
+
+Ragman -> Services:
 
 | Clothing | Loyalty level | Player level | Price | Also needs |
 |---|---|---|---|---|
@@ -119,9 +130,12 @@ Ragman sells all of it:
 | Tactical Shorts (Clean) | 3 | 30 | 2,000,000 roubles | |
 | Grizzly Thermal | 3 | 30 | 2,500,000 roubles | |
 | URON Thermal | 3 | 30 | 2,000,000 roubles | |
-| Predator Upper MultiCam Black | 4 | 42 | 50,000 dollars | achievement Snowball |
+| Deadly Black Frog | 3 | 30 | 2,500,000 roubles | |
+| Black Legionnaire | 3 | 30 | 2,000,000 roubles | |
+| Tushonka Jersey | 1 | 1 | Free | What Not To Wear Achievement |
+| Predator Upper MultiCam Black | 4 | 42 | 50,000 dollars | Snowball Achievement |
 
-Clothing is available for either faction.
+- Observation: Thermal only means its a thermal fleece to keep the body warm in the cold, **it doesn’t affect how it is seen in thermal vision or thermal scopes**.
 
 ## For developers
 

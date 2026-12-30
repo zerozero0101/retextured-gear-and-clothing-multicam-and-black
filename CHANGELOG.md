@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.6.0
+
+New clothing, sold by Ragman at loyalty level 3 and level 30:
+
+- Deadly Black Frog: the wool jacket in plain black, with a dark grey pocket and collar lining, black zippers and a dark olive drab undershirt. 2,500,000 roubles.
+- Black Legionnaire: pants in plain black to go with it, with worn black straps, dark buckles, brown leather and olive laces on the boots. 2,000,000 roubles.
+
+Easter egg:
+
+- Tushonka Jersey: a black football jersey with a very angry can of tushonka. It's free at Ragman, but only with the achievement "What Not To Wear".
+
+Fixed:
+
+- Predator Upper MultiCam Black: some leftovers of the original camo under the left arm, on the edges of a few parts and on the arms in first person.
+
 ## 1.5.0
 
 New clothing, sold by Ragman at loyalty level 3 and level 30:

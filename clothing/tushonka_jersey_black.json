@@ -1,0 +1,146 @@
+{
+  "name": "Tushonka Jersey",
+  "description": "Football jersey",
+  "suite": {
+    "_id": "6b2b9a00c12b468ac00f8fa4",
+    "_name": "bear_kit_upper_telnik_tushonka_jersey_black",
+    "_parent": "5cd944ca1388ce03a44dc2a4",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "DefaultBearLowerSuite",
+      "Name": "DefaultBearLowerSuite",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [
+        "eod_tue_edition",
+        "unheard_edition",
+        "unheard_steam_edition"
+      ],
+      "ShopCustomizationUrl": "",
+      "ShortName": "DefaultBearLowerSuite",
+      "Side": [
+        "Bear",
+        "Usec"
+      ],
+      "Game": [
+        "regular",
+        "arena"
+      ],
+      "Body": "6b2b9a002ec80c408162ec36",
+      "Hands": "6b2b9a00c18b3d74bad57ebf"
+    },
+    "_proto": "5cd946231388ce000d572fe3"
+  },
+  "models": [
+    {
+      "_id": "6b2b9a002ec80c408162ec36",
+      "_name": "bear_upper_telnik_tushonka_jersey_black",
+      "_parent": "5cc0868e14c02e000c6bea68",
+      "_type": "Item",
+      "_props": {
+        "AvailableAsDefault": false,
+        "Description": "DeafaultBearBody",
+        "Name": "DeafaultBearBody",
+        "ProfileVersions": [],
+        "ProfileVersionsIgnoresSide": [
+          "eod_tue_edition",
+          "unheard_edition",
+          "unheard_steam_edition"
+        ],
+        "ShopCustomizationUrl": "",
+        "ShortName": "DeafaultBearBody",
+        "Side": [
+          "Bear",
+          "Usec"
+        ],
+        "BodyPart": "Body",
+        "IntegratedArmorVest": false,
+        "Prefab": {
+          "path": "assets/content/characters/retexture_gear_and_clothing/tushonka_jersey_black.bundle",
+          "rcid": ""
+        },
+        "WatchPosition": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "WatchPrefab": {
+          "path": "",
+          "rcid": ""
+        },
+        "WatchRotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "_proto": "5cc0858d14c02e000c6bea66"
+    },
+    {
+      "_id": "6b2b9a00c18b3d74bad57ebf",
+      "_name": "bear_hands_telnik_tushonka_jersey_black",
+      "_parent": "5cc086a314c02e000c6bea69",
+      "_type": "Item",
+      "_props": {
+        "AvailableAsDefault": false,
+        "Description": "DefaultBearHands",
+        "Name": "DefaultBearHands",
+        "ProfileVersions": [],
+        "ProfileVersionsIgnoresSide": [
+          "eod_tue_edition",
+          "unheard_edition",
+          "unheard_steam_edition"
+        ],
+        "ShopCustomizationUrl": "",
+        "ShortName": "DefaultBearHands",
+        "Side": [
+          "Bear",
+          "Usec"
+        ],
+        "BodyPart": "Hands",
+        "IntegratedArmorVest": false,
+        "Prefab": {
+          "path": "assets/content/hands/retexture_gear_and_clothing/tushonka_jersey_black_arms.skin.bundle",
+          "rcid": ""
+        },
+        "WatchPosition": {
+          "x": -0.074,
+          "y": -0.00218,
+          "z": 0.03263
+        },
+        "WatchPrefab": {
+          "path": "assets/content/hands/bear/bear_watch.bundle",
+          "rcid": ""
+        },
+        "WatchRotation": {
+          "x": -1.907593,
+          "y": -5.286865,
+          "z": 0.3482491
+        }
+      },
+      "_proto": "5cc0876314c02e000c6bea6b"
+    }
+  ],
+  "traderOffer": {
+    "tid": "5ac3b934156ae10c4430e83c",
+    "isActive": true,
+    "isHiddenInPVE": false,
+    "externalObtain": false,
+    "internalObtain": true,
+    "requirements": {
+      "loyaltyLevel": 1,
+      "profileLevel": 1,
+      "standing": 0,
+      "skillRequirements": [],
+      "questRequirements": [],
+      "achievementRequirements": [
+        "65140ab8ec10ff011f17cc10"
+      ],
+      "itemRequirements": [],
+      "requiredTid": "5ac3b934156ae10c4430e83c",
+      "prestigeLevel": 0
+    },
+    "_id": "6b2b9a00bdc58e37ecb321c5",
+    "suiteId": "6b2b9a00c12b468ac00f8fa4"
+  }
+}
