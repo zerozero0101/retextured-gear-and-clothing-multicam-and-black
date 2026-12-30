@@ -69,7 +69,7 @@ The first picture has in-game screenshots, the others are renders of the mod's m
 
 | Item | Sold |
 |---|---|
-| 6B43 Zabralo-Sh body armor (MultiCam Black) | Prapor LL4: 2 x Topographic survey maps + 1 x Phase control relay, 3 per restock, without its plates; Ref LL4: 187 GP coins, 1 per restock |
+| 6B43 Zabralo-Sh body armor (MultiCam Black) | Prapor LL4: 2 x Topographic survey maps + 1 x Phase control relay, 3 per restock, without its plates; Ref LL4: 188 GP coins, 1 per restock |
 | 6B45 armored rig (Assault, MultiCam Black) | Flea Market; Prapor LL4: 114,999 roubles, 2 per restock, without its plates |
 | 6B45 body armor (Black) | Flea Market; Prapor LL4: 104,323 roubles, 2 per restock, without front and back plate |
 | 6B45 body armor (MultiCam Black) | Flea Market; Prapor LL4: 104,323 roubles, 2 per restock, without front and back plate |
@@ -77,23 +77,23 @@ The first picture has in-game screenshots, the others are renders of the mod's m
 | 6Sh118 raid backpack (MultiCam Black) | Prapor LL4: 1 x Cyclon rechargeable battery + 2 x Military gyrotachometer, 1 per restock |
 | Altyn helmet cover (MultiCam Black) | Flea Market; Ragman LL4: 73,227 roubles, 3 per restock |
 | Altyn helmet face shield (MultiCam Black) | Flea Market; Ragman LL4: 4 x Piece of plexiglass, 3 per restock; Ragman LL4: 6 dogtags of level 20+, 3 per restock |
-| Ars Arma CPC MOD.1 plate carrier (Black) | Flea Market; Ragman LL4: 314,700 roubles, 1 per restock; Ref LL4: 69 GP coins, 2 per restock |
-| Ars Arma CPC MOD.1 plate carrier (MultiCam Black) | Flea Market; Ragman LL4: 314,700 roubles, 1 per restock; Ref LL4: 69 GP coins, 2 per restock |
-| Atlant Armour Titan Aramid helmet (MultiCam Black) | Peacekeeper LL4: 1,055 dollars, 2 per restock |
+| Ars Arma CPC MOD.1 plate carrier (Black) | Flea Market; Ragman LL4: 314,700 roubles, 1 per restock; Ref LL4: 70 GP coins, 2 per restock |
+| Ars Arma CPC MOD.1 plate carrier (MultiCam Black) | Flea Market; Ragman LL4: 314,700 roubles, 1 per restock; Ref LL4: 70 GP coins, 2 per restock |
+| Atlant Armour Titan Aramid helmet (MultiCam Black) | Peacekeeper LL4: 1,056 dollars, 2 per restock |
 | BNTI Gzhel-K body armor (MultiCam Black) | Flea Market; Ragman LL4: 104,323 roubles, 2 per restock |
 | BlackRock chest rig (Black) | Flea Market; Ragman LL4: 56,573 roubles, 6 per restock |
 | BlackRock chest rig (MultiCam Black) | Flea Market; Ragman LL4: 56,573 roubles, 6 per restock |
 | CQC Osprey MK4A plate carrier (Protection, Black) | Flea Market; Peacekeeper LL4: 3 x SAS drive, 1 per restock |
 | CQC Osprey MK4A plate carrier (Protection, MultiCam Black) | Flea Market; Peacekeeper LL4: 3 x SAS drive, 1 per restock |
 | Diamond Age Bastion helmet (MultiCam Black) | Flea Market; Ragman LL3: 82,768 roubles, 2 per restock |
-| Galvion Caiman Hybrid Ballistic Applique (MultiCam Black) | Ref LL4: 12 GP coins, 2 per restock |
+| Galvion Caiman Hybrid Ballistic Applique (MultiCam Black) | Ref LL4: 13 GP coins, 2 per restock |
 | Galvion Caiman Hybrid Ballistic Mandible Guard (MultiCam Black) | Ref LL4: 7 GP coins, 2 per restock |
-| Galvion Caiman Hybrid helmet (MultiCam Black) | Ref LL4: 16 GP coins, 2 per restock |
-| HighCom Striker ULACH IIIA helmet (MultiCam Black) | Ragman LL4: 209,300 roubles, 2 per restock; Ref LL4: 28 GP coins, 2 per restock |
+| Galvion Caiman Hybrid helmet (MultiCam Black) | Ref LL4: 17 GP coins, 2 per restock |
+| HighCom Striker ULACH IIIA helmet (MultiCam Black) | Ragman LL4: 209,300 roubles, 2 per restock; Ref LL4: 29 GP coins, 2 per restock |
 | IOTV Gen4 body armor (Full Protection Kit, MultiCam Black) | Flea Market; Ragman LL4: 1 x VPX Flash Storage Module, 2 per restock, without its plates |
 | IOTV Gen4 body armor (High Mobility Kit, MultiCam Black) | Flea Market; Ragman LL4: 316,500 roubles, 2 per restock |
-| L3Harris GPNVG-18 night vision goggles (Black) | Peacekeeper LL4: 1,851 dollars, 1 per restock; Ref LL3: 71 GP coins, 2 per restock |
-| L3Harris PVS-31A (Red Fiction) | Peacekeeper LL4: 1,851 dollars, 1 per restock; Ref LL3: 71 GP coins, 2 per restock |
+| L3Harris GPNVG-18 night vision goggles (Black) | Peacekeeper LL4: 1,852 dollars, 1 per restock; Ref LL3: 72 GP coins, 2 per restock |
+| L3Harris PVS-31A (Red Fiction) | Peacekeeper LL4: 1,852 dollars, 1 per restock; Ref LL3: 72 GP coins, 2 per restock |
 | Mystery Ranch Blackjack 50 backpack (Black) | Ragman LL4: 1 x VPX Flash Storage Module, 1 per restock |
 | Mystery Ranch Blackjack 50 backpack (MultiCam Black) | Ragman LL4: 1 x VPX Flash Storage Module, 1 per restock |
 | NPP KlASS Condor glasses (Black) | Flea Market; Prapor LL4: 21,216 roubles, 2 per restock |
@@ -135,7 +135,7 @@ Ragman -> Services:
 | Tushonka Jersey | 1 | 1 | Free | What Not To Wear Achievement |
 | Predator Upper MultiCam Black | 4 | 42 | 50,000 dollars | Snowball Achievement |
 
-- Observation: Thermal only means its a thermal fleece to keep the body warm in the cold, **it doesn’t affect how it is seen in thermal vision or thermal scopes**.
+- Observation: Thermal only means it’s a thermal fleece to keep the body warm in the cold, **it doesn’t affect how it is seen in thermal vision or thermal scopes**.
 
 ## For developers
 
