@@ -1,6 +1,6 @@
 # Retextured Gear and Clothing - Multicam Black and Black
 
-A server mod for SPT 5.0 that adds 38 pieces of gear and 18 pieces of clothing, mostly in multicam black and plain black.
+A server mod for SPT 5.0 that adds 38 pieces of gear and 19 pieces of clothing, mostly in multicam black and plain black.
 
 Most of the work was made by an AI Agent, directed and approved by me.
 
@@ -134,6 +134,7 @@ Ragman -> Services:
 | Black Legionnaire | 3 | 30 | 2,000,000 roubles | |
 | Tushonka Jersey | 1 | 1 | Free | What Not To Wear Achievement |
 | Predator Upper MultiCam Black | 4 | 42 | 50,000 dollars | Snowball Achievement |
+| N-2C Aviator Jacket | 4 | 42 | 50,000 dollars | Who Dares Wins Achievement |
 
 - Observation: Thermal only means it’s a thermal fleece to keep the body warm in the cold, **it doesn’t affect how it is seen in thermal vision or thermal scopes**.
 

@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.7.0
+
+New clothing:
+
+- N-2C Aviator Jacket: a black winter jacket with a pale fur hood, matte black zippers and buttons, a dark blue shirt and black gloves, also on the arms in first person. 50,000 dollars at Ragman, loyalty level 4 and level 42, with the achievement "Who Dares Wins".
+
+New look:
+
+- Tushonka Jersey: the number on the back is now 10.
+
 ## 1.6.0
 
 New clothing, sold by Ragman at loyalty level 3 and level 30:

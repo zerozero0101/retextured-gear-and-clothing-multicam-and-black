@@ -1,0 +1,154 @@
+{
+  "name": "N-2C Aviator Jacket",
+  "description": "Winter jacket",
+  "suite": {
+    "_id": "6b2b9a0065581b3556ee0940",
+    "_name": "usec_kit_upper_wedge_jacket",
+    "_parent": "5cd944ca1388ce03a44dc2a4",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "DefaultUsecUpperSuite",
+      "Name": "DefaultUsecUpperSuite",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [
+        "eod_tue_edition",
+        "unheard_edition",
+        "unheard_steam_edition"
+      ],
+      "ShopCustomizationUrl": "",
+      "ShortName": "DefaultUsecUpperSuite",
+      "Side": [
+        "Bear",
+        "Usec"
+      ],
+      "Game": [
+        "regular",
+        "arena"
+      ],
+      "Body": "6b2b9a00afb3397c2982bfda",
+      "Hands": "6b2b9a00d4967ed75f83ddc3"
+    },
+    "_proto": "5cde9ec17d6c8b04723cf479"
+  },
+  "models": [
+    {
+      "_id": "6b2b9a00afb3397c2982bfda",
+      "_name": "usec_upper_wedge_jacket",
+      "_parent": "5cc0868e14c02e000c6bea68",
+      "_type": "Item",
+      "_props": {
+        "AvailableAsDefault": false,
+        "Description": "DefaultUsecBody",
+        "Name": "DefaultUsecBody",
+        "ProfileVersions": [],
+        "ProfileVersionsIgnoresSide": [
+          "eod_tue_edition",
+          "unheard_edition",
+          "unheard_steam_edition"
+        ],
+        "ShopCustomizationUrl": "",
+        "ShortName": "DefaultUsecBody",
+        "Side": [
+          "Bear",
+          "Usec"
+        ],
+        "BodyPart": "Body",
+        "IntegratedArmorVest": false,
+        "Prefab": {
+          "path": "assets/content/characters/retexture_gear_and_clothing/wedge_jacket.bundle",
+          "rcid": ""
+        },
+        "WatchPosition": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "WatchPrefab": {
+          "path": "",
+          "rcid": ""
+        },
+        "WatchRotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "_proto": "5cde95d97d6c8b647a3769b0"
+    },
+    {
+      "_id": "6b2b9a00d4967ed75f83ddc3",
+      "_name": "usec_hands_wedge_jacket",
+      "_parent": "5cc086a314c02e000c6bea69",
+      "_type": "Item",
+      "_props": {
+        "AvailableAsDefault": false,
+        "Description": "DefaultUsecHands",
+        "Name": "DefaultUsecHands",
+        "ProfileVersions": [],
+        "ProfileVersionsIgnoresSide": [
+          "eod_tue_edition",
+          "unheard_edition",
+          "unheard_steam_edition"
+        ],
+        "ShopCustomizationUrl": "",
+        "ShortName": "DefaultUsecHands",
+        "Side": [
+          "Bear",
+          "Usec"
+        ],
+        "BodyPart": "Hands",
+        "IntegratedArmorVest": false,
+        "Prefab": {
+          "path": "assets/content/hands/retexture_gear_and_clothing/wedge_jacket_arms.skin.bundle",
+          "rcid": ""
+        },
+        "WatchPosition": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "WatchPrefab": {
+          "path": "",
+          "rcid": ""
+        },
+        "WatchRotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "_proto": "5cde95fa7d6c8b04737c2d13"
+    }
+  ],
+  "traderOffer": {
+    "tid": "5ac3b934156ae10c4430e83c",
+    "isActive": true,
+    "isHiddenInPVE": false,
+    "externalObtain": false,
+    "internalObtain": true,
+    "requirements": {
+      "loyaltyLevel": 4,
+      "profileLevel": 42,
+      "standing": 0,
+      "skillRequirements": [],
+      "questRequirements": [],
+      "achievementRequirements": [
+        "6a11d98a1e4337ff1d0a6dbe"
+      ],
+      "itemRequirements": [
+        {
+          "id": null,
+          "count": 50000,
+          "_tpl": "5696686a4bdc2da3298b456a",
+          "onlyFunctional": false,
+          "type": "ItemRequirement"
+        }
+      ],
+      "requiredTid": "5ac3b934156ae10c4430e83c",
+      "prestigeLevel": 0
+    },
+    "_id": "6b2b9a0053c4ce65f93d8eb3",
+    "suiteId": "6b2b9a0065581b3556ee0940"
+  }
+}

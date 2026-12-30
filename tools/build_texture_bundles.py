@@ -33,6 +33,7 @@ BLACK = {"_Specularness": 1.0, "_Glossness": 0.73, "_ReflectColor": 0.2, "_SpecV
 TIGR = {"_Specularness": 1.58, "_Glossness": 1.0, "_ReflectColor": 0.24, "_SpecVals": (1.1, 2.0), "_DefVals": (0.8, 0.7)}  # BEAR TIGR (top), its complete material
 TIGR_NEUTRAL = {**TIGR, "reflect_tint": (1.0175, 1.0, 0.9675)}  # the reflected sky of the game's cubemap is blue (linear 40:47:64); a quarter of the full correction (1.07, 1.0, 0.87)
 LEGIONNAIRE_MC = {"_Specularness": 1.0, "_Glossness": 1.0, "_ReflectColor": 0.24, "_SpecVals": (1.1, 2.0), "_DefVals": (0.9, 0.7)}  # USEC Legionnaire MC (pants), its complete material
+WEDGE = {"_Specularness": 1.4, "_Glossness": 1.0, "_ReflectColor": 0.277, "_SpecVals": (1.1, 2.0), "_DefVals": (0.9, 0.7)}  # Wedge's jacket, its complete material
 HELMET = {"_ReflectColor": 0.27}  # less than light paint
 CLOTHING = {"_ReflectColor": 0.3}
 NOTHING = {}
@@ -86,7 +87,9 @@ PIECES = {
     "usec_deadly_frog_black": (PREFABS + "top_usec_deadly_frog.bundle", NOTHING, ()),  # wool keeps the game's surface; darker zippers and an armband like the Predator's
     "usec_deadly_frog_black_arms": (HANDS + "hands_usec_deadly_frog/hands_usec_deadly_frog.skin.bundle", NOTHING, ()),
     "usec_legionnaire_pants_black": (PREFABS + "pants_usec_raider_multicam.bundle", NOTHING, ()),  # plain black, brown toe caps, olive laces
-    "tushonka_jersey_black": (PREFABS + "tshirt_bear_telnik.bundle", NOTHING, ()),  # plain black, three stripes, chest logo, name and 01 on the back
+    "wedge_jacket": (PREFABS + "top_boss_wedge.bundle", NOTHING, ()),  # pale fur, black zippers, blue shirt, black gloves
+    "wedge_jacket_arms": (HANDS + "hands_wild_bomber/hands_wild_bomber.skin.bundle", WEDGE, ()),  # there are no arms of this jacket: the bomber's, painted like it, with the glove
+    "tushonka_jersey_black": (PREFABS + "tshirt_bear_telnik.bundle", NOTHING, ()),  # plain black, three stripes, chest logo, name and 10 on the back
     "tushonka_jersey_black_arms": (HANDS + "hands_bear_telnik/hands_bear_telnik.skin.bundle", NOTHING, ()),
     "bear_senezh_multicam_black": (PREFABS + "pants_bear_sso.bundle", TIGR, ()),  # cloth redrawn like the BEAR TIGR: colour, normal and gloss
     # Cloth redrawn like the BEAR TIGR, plain knee pads, darker belt, pads and boots: colour, normal and gloss
